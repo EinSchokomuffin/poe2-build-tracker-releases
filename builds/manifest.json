@@ -4,23 +4,23 @@
     {
       "id": "glacial-cascade",
       "name": "Glacial Cascade",
-      "sha256": "4624a11001b455aff51b861d7cc5c76d31aaf250909d70e283c88c02194033b0",
-      "size": 65040,
-      "minAppVersion": "0.2.0"
+      "sha256": "f9c8074766f14651868aeadf3af8e50e71babeca7f00e8ae4a5025af0b21782b",
+      "size": 66674,
+      "minAppVersion": "0.3.0"
     },
     {
       "id": "infernal-bear",
       "name": "Infernal Bear",
-      "sha256": "3ef50425ca6483a37e069f4497088fb359525a9d78da5f1a6f04d447034b5b70",
-      "size": 80697,
-      "minAppVersion": "0.2.0"
+      "sha256": "e16e28deb2ea604035dd18387cc781cf31d6b1efbf68b46edc8aa57d1226a717",
+      "size": 81806,
+      "minAppVersion": "0.3.0"
     },
     {
       "id": "shield-wall-smith",
       "name": "Shield Wall Smith (Warrior)",
-      "sha256": "09feabc92f25d9c39686d2639c4386f42e4c47315fa24e81c5c3f82ef904132f",
-      "size": 59920,
-      "minAppVersion": "0.2.0"
+      "sha256": "abea5e6bb93df61ee5d0b24cc7f4acdd29afd3fd90e9856cc7ffaffb49180f28",
+      "size": 61719,
+      "minAppVersion": "0.3.0"
     }
   ]
 }

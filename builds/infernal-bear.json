@@ -3037,7 +3037,18 @@
         },
         "minimums": {
           "life": 40
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "mustHave": [
+          "life"
+        ]
       },
       "helmet": {
         "weights": {
@@ -3053,7 +3064,18 @@
         },
         "minimums": {
           "life": 30
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "mustHave": [
+          "life"
+        ]
       },
       "gloves": {
         "weights": {
@@ -3071,7 +3093,18 @@
         },
         "minimums": {
           "life": 30
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "mustHave": [
+          "life"
+        ]
       },
       "boots": {
         "weights": {
@@ -3088,7 +3121,19 @@
         "minimums": {
           "life": 30,
           "moveSpeed": 10
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "mustHave": [
+          "life",
+          "moveSpeed"
+        ]
       },
       "ringLeft": {
         "weights": {
@@ -3105,7 +3150,10 @@
         },
         "minimums": {
           "life": 30
-        }
+        },
+        "mustHave": [
+          "life"
+        ]
       },
       "ringRight": {
         "weights": {
@@ -3122,7 +3170,10 @@
         },
         "minimums": {
           "life": 30
-        }
+        },
+        "mustHave": [
+          "life"
+        ]
       },
       "amulet": {
         "weights": {
@@ -3137,7 +3188,15 @@
           "coldRes": 2,
           "lightningRes": 2
         },
-        "minimums": {}
+        "minimums": {},
+        "stages": [
+          {
+            "fromLevel": 50,
+            "mustHave": [
+              "meleeLevels"
+            ]
+          }
+        ]
       },
       "belt": {
         "weights": {
@@ -3151,7 +3210,10 @@
         },
         "minimums": {
           "life": 40
-        }
+        },
+        "mustHave": [
+          "life"
+        ]
       },
       "jewel": {
         "weights": {

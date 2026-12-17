@@ -2287,7 +2287,20 @@
         "extraWeights": {
           "extraDamage": 8,
           "attackSpeed": 3
-        }
+        },
+        "bases": [
+          "Forge Maul",
+          "Studded Greatclub",
+          "Warpick"
+        ],
+        "stages": [
+          {
+            "fromLevel": 22,
+            "mustHave": [
+              "meleeLevels"
+            ]
+          }
+        ]
       },
       "weapon2": {
         "weights": {
@@ -2300,7 +2313,14 @@
           "life": 0.5,
           "str": 0.3
         },
-        "minimums": {}
+        "minimums": {},
+        "defence": [
+          "armour"
+        ],
+        "bases": [
+          "Effigial Tower Shield",
+          "Heraldric Tower Shield"
+        ]
       },
       "body": {
         "weights": {
@@ -2316,7 +2336,19 @@
         },
         "minimums": {
           "life": 40
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "bases": [
+          "Iron Cuirass",
+          "Warlord Cuirass"
+        ]
       },
       "helmet": {
         "weights": {
@@ -2331,7 +2363,15 @@
         },
         "minimums": {
           "life": 30
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ]
       },
       "gloves": {
         "weights": {
@@ -2357,7 +2397,25 @@
           "flatFire": 3.5,
           "flatCold": 3.5,
           "flatLightning": 3.5
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          },
+          {
+            "fromLevel": 65,
+            "mustHave": [
+              "life"
+            ]
+          }
+        ],
+        "bases": [
+          "Riveted Mitts",
+          "Massive Mitts"
+        ]
       },
       "boots": {
         "weights": {
@@ -2374,7 +2432,21 @@
         "minimums": {
           "life": 30,
           "moveSpeed": 10
-        }
+        },
+        "stages": [
+          {
+            "fromLevel": 15,
+            "defence": [
+              "armour"
+            ]
+          }
+        ],
+        "bases": [
+          "Vaal Greaves"
+        ],
+        "mustHave": [
+          "moveSpeed"
+        ]
       },
       "ringLeft": {
         "weights": {
@@ -2398,7 +2470,10 @@
           "flatCold": 3.5,
           "flatLightning": 3.5,
           "attackSpeed": 6
-        }
+        },
+        "bases": [
+          "Ruby Ring"
+        ]
       },
       "ringRight": {
         "weights": {
@@ -2422,7 +2497,10 @@
           "flatCold": 3.5,
           "flatLightning": 3.5,
           "attackSpeed": 6
-        }
+        },
+        "bases": [
+          "Ruby Ring"
+        ]
       },
       "amulet": {
         "weights": {
@@ -2438,7 +2516,18 @@
           "coldRes": 2,
           "lightningRes": 2
         },
-        "minimums": {}
+        "minimums": {},
+        "bases": [
+          "Gold Amulet"
+        ],
+        "stages": [
+          {
+            "fromLevel": 65,
+            "mustHave": [
+              "meleeLevels"
+            ]
+          }
+        ]
       },
       "belt": {
         "weights": {
@@ -2453,7 +2542,13 @@
         },
         "minimums": {
           "life": 40
-        }
+        },
+        "bases": [
+          "Rawhide Belt"
+        ],
+        "mustHave": [
+          "life"
+        ]
       },
       "jewel": {
         "weights": {

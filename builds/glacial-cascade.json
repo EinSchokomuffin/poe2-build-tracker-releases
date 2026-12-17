@@ -2436,7 +2436,23 @@
           "critDamage": 1,
           "shockMagnitude": 2,
           "freezeBuildup": 2
-        }
+        },
+        "bases": [
+          "Pelt Mantle",
+          "Mail Vestments",
+          "Scout's Vest",
+          "Corsair Vest",
+          "Runner Vest"
+        ],
+        "stages": [
+          {
+            "fromLevel": 28,
+            "defence": [
+              "evasion",
+              "energyShield"
+            ]
+          }
+        ]
       },
       "helmet": {
         "weights": {
@@ -2475,7 +2491,23 @@
           "critDamage": 1,
           "shockMagnitude": 2,
           "freezeBuildup": 2
-        }
+        },
+        "bases": [
+          "Soldier Greathelm",
+          "Cultist Crown",
+          "Hunter Hood",
+          "Corsair Cap",
+          "Narrow Hood"
+        ],
+        "stages": [
+          {
+            "fromLevel": 28,
+            "defence": [
+              "evasion",
+              "energyShield"
+            ]
+          }
+        ]
       },
       "gloves": {
         "weights": {
@@ -2515,7 +2547,22 @@
           "critDamage": 1,
           "shockMagnitude": 2,
           "freezeBuildup": 2
-        }
+        },
+        "bases": [
+          "Riveted Mitts",
+          "Aged Cuffs",
+          "Spined Bracers",
+          "Refined Bracers"
+        ],
+        "stages": [
+          {
+            "fromLevel": 28,
+            "defence": [
+              "evasion",
+              "energyShield"
+            ]
+          }
+        ]
       },
       "boots": {
         "weights": {
@@ -2555,7 +2602,25 @@
           "critDamage": 1,
           "shockMagnitude": 2,
           "freezeBuildup": 2
-        }
+        },
+        "bases": [
+          "Rough Greaves",
+          "Lizardscale Boots",
+          "Bound Boots",
+          "Leatherplate Boots"
+        ],
+        "stages": [
+          {
+            "fromLevel": 28,
+            "defence": [
+              "evasion",
+              "energyShield"
+            ]
+          }
+        ],
+        "mustHave": [
+          "moveSpeed"
+        ]
       },
       "ringLeft": {
         "weights": {
@@ -2595,7 +2660,10 @@
           "freezeBuildup": 2,
           "evasionPct": 1.5,
           "energyShieldPct": 1
-        }
+        },
+        "bases": [
+          "Iron Ring"
+        ]
       },
       "ringRight": {
         "weights": {
@@ -2635,7 +2703,10 @@
           "freezeBuildup": 2,
           "evasionPct": 1.5,
           "energyShieldPct": 1
-        }
+        },
+        "bases": [
+          "Iron Ring"
+        ]
       },
       "amulet": {
         "weights": {
@@ -2677,7 +2748,13 @@
           "freezeBuildup": 2,
           "evasionPct": 1.5,
           "energyShieldPct": 1
-        }
+        },
+        "bases": [
+          "Amber Amulet"
+        ],
+        "mustHave": [
+          "meleeLevels"
+        ]
       },
       "belt": {
         "weights": {
@@ -2718,7 +2795,10 @@
           "freezeBuildup": 2,
           "evasionPct": 1.5,
           "energyShieldPct": 1
-        }
+        },
+        "bases": [
+          "Heavy Belt"
+        ]
       },
       "jewel": {
         "weights": {
