@@ -5,7 +5,14 @@
     "className": "Druid",
     "ascendancy": "Shaman",
     "source": "https://www.poebuilds.net/builds/druida/ancestral-bear",
-    "patch": "1.0"
+    "patch": "1.0",
+    "tags": [
+      "Nahkampf",
+      "Feuer",
+      "Verwandlung",
+      "Rüstung"
+    ],
+    "summary": "Druide in Bärengestalt: Maul baut Rage auf, Rampage und Walking Calamity setzen sie in Feuer-Flächenschaden um. Viel Rüstung und Leben, Berserk und War Banner für Bosse."
   },
   "ascendancyOrder": [
     62523,
@@ -3027,7 +3034,8 @@
           "fireDamage": 1.5,
           "stunBuildup": 0.5,
           "shapeshiftBonus": 4,
-          "ailmentMagnitude": 1
+          "ailmentMagnitude": 1,
+          "maxRage": 4
         }
       },
       "body": {

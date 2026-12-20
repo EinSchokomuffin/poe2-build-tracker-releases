@@ -5,7 +5,14 @@
     "className": "Witch",
     "ascendancy": "Infernalist",
     "source": "https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/174aeb80-8204-4c95-9377-108bb7c641b5",
-    "patch": "1.0"
+    "patch": "1.0",
+    "author": "marksan013",
+    "tags": [
+      "Minions",
+      "Feuer",
+      "Rüstung"
+    ],
+    "summary": "Hexe mit Skelett-Armee, Infernal Hound und Spectres. Szepter mit Minion-Level und Präsenz-Schaden, Turmschild und viel Leben für die eigene Verteidigung."
   },
   "ascendancyOrder": [
     17754,

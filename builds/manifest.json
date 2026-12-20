@@ -2,46 +2,1089 @@
   "format": 1,
   "builds": [
     {
+      "id": "0-3-lightning-speed-deadeye-leveling-marty",
+      "name": "1.0: ICE SHOT Deadeye Ranger Build",
+      "sha256": "a7619a48618b5308cde5859ab7337766931cba2e9a5c08a5123c77b3e61efc8f",
+      "size": 43757,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "acidic-concoction-pathfinder",
+      "name": "Ky's Poison Blade Vortex Pathfinder Level 1 to Endgame",
+      "sha256": "be88d60e3397b9f0a704145beb3d182a7ccea2e319853997607b42d36e1e3f78",
+      "size": 74080,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "allie-s-trapper-starting-guide",
+      "name": "Allie's Spacebar Only Str Stacking Autobomber Infiltrator!",
+      "sha256": "466990b60cccba9121d98feaf89dfb9f525955e2f0dda53f5c48ce6c25b87bbd",
+      "size": 64968,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ancestral-shadow-bells-martial-artist",
+      "name": "Ancestral Shadow Bells Martial Artist",
+      "sha256": "484dddecc7b61e8fb4c225355c814569c57b10f728f2b97bd95d902df6e4aa0e",
+      "size": 67450,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "animeprincess-stormweaver-sorc-league-starter",
+      "name": "SPARK COMET Stormweaver – Complete League Starter Guide (Level 1 to En",
+      "sha256": "471ca4f5575386ab477f5f74da8287a046f1016ebae748111cbbf723574f6971",
+      "size": 61316,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "anthonys-vampire-queen",
+      "name": "Blood Mage Forever - Seasonal Guide",
+      "sha256": "acda665b8f48c821368776c6b40c12fa979cb843efda763c357e72c55760f212",
+      "size": 55421,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "aoelena-s-spiritwalker-boss-tamer",
+      "name": "AoElena’s Boss Baddie Build (T6+)",
+      "sha256": "a33b05389f13fdcbb01fdacbad4ca31366ed780c4d75a706128e81bd4f5b33a1",
+      "size": 51114,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "arc-gemling-path-of-ky",
+      "name": "Ky's 1 Button Arc Totems Gemling Legionnaire [ LeagueStart to Endgame]",
+      "sha256": "6fecba697ef93fa9bff70119756f344ecb8fa9e052dfca336e894296faccb926",
+      "size": 99276,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "arctic-wolf-druid-screamheart",
+      "name": "SHRED Oracle Druid Build League Starter for 1.0",
+      "sha256": "d38981602a2d1159b0abb0c8ffd295c1bb9fdb073fec124d0c80440306fd13a4",
+      "size": 50070,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "avatar-of-fire-smith-of-kitava-lexd",
+      "name": "1.0 Shield Wall + Avatar of Fire Smith of Kitava Build",
+      "sha256": "fcaf3eede4d35ed19c6f0254f643d1fc6d279efff28aa55046dc18d8aec7af73",
+      "size": 68432,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ballcano-bloodmage-endgame-annihilator",
+      "name": "PhazePlays BALLCANO — Ball Lightning + Volcano Endgame Annihilator | B",
+      "sha256": "0099c2e5bb7d05fc227a49dfa4f04b25dd777e58aa9d1d6b952a487376cf6313",
+      "size": 61065,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "balrog-fire-bear-smith",
+      "name": "BALROG - (1* button) Fire Bear Fury of the King Kitava",
+      "sha256": "95629fb8b39f87982bb967cee19f90edf2ca423da4ec118893e1a25f3ea3ea1e",
+      "size": 60978,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "bear-druid-build-league-starter-to-endgame",
+      "name": "Shaman BEAR Druid Build - League Starter to Endgame",
+      "sha256": "58ef9f62921f478a5052aa95f425f8a6fd5af60d35144dbcd1a7b303efbd86db",
+      "size": 62402,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "big-daddy-deadeye-crossbow-levelling",
+      "name": "Deadeye Xbow Leveling by Bigdaddy - Full Guide, League Starter to Endg",
+      "sha256": "f2f9e22542b7f96dc95235ad5fc629ffc349d57d405f57fa56374284a9b51f77",
+      "size": 53984,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "bigdaddys-auto-shock-witchhunter",
+      "name": "Mercenary Xbow Leveling by Bigdaddy - Full Guide, League Starter to En",
+      "sha256": "e80282f6b04378736bf270843689545f0c530c680122f65c6c603f7099161292",
+      "size": 53728,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "bigducks-duelist-cyclone",
+      "name": "Echoing Strikes Cyclone | Endgame BLASTING",
+      "sha256": "f61c8b64dd9aaddd223a41343a1d670d84be41033d7780d274e91ab48f278a90",
+      "size": 57939,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "blazeworks-tv-fire-cyclone-smith-of-kitava",
+      "name": "SSF Fire Spin2Win Smith of Kitava - Campaign & Endgame Build Guide",
+      "sha256": "7bf6d8f9800b2a67e0fdabbf949441541e6a878d29ce8a7350ab925175b973e8",
+      "size": 62087,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "camaroni-n-cheese-navira-s-frozen-popcorn",
+      "name": "Cold Disciple of Varashta Leaguestarter Guide",
+      "sha256": "c223b12ed553dc8f5d85c7d20801507a516d1c1ab77f4b529e8f535791b277d8",
+      "size": 53569,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "carnarius-behemoth-aftershock-armour-stacking-titan",
+      "name": "Behemoth - Aftershock/Armour Stacking Titan",
+      "sha256": "17bf79f8813fb1007e4f661652753826add2ef392423d99ed85b5549f776ceb8",
+      "size": 62048,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "chaos-dagger-chayula-shade-master",
+      "name": "Chayula Chaos Dagger Master of Shades",
+      "sha256": "2cfa13b1239248fb4af6d54c166aabc692f0a33c5a6f22cf5a952903b7265802",
+      "size": 69980,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "chaos-dot-lich-starter-deadrabbit",
+      "name": "ED Contagion Lich League Starter (Level 1 to Endgame)",
+      "sha256": "2afadeb3cf02502a1146af46f0e53b5ee082fdebbe24c32b0b3802856385abb2",
+      "size": 58527,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "chrononova-campaign-guide-operatorotter",
+      "name": "S Tier - ChronoNova Campaign Guide",
+      "sha256": "7895e43cd5b32d9b04a61536d6ebd79b0a07e6949f50e4e2ff61af26c3caf02b",
+      "size": 63230,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "coc-spark-comet-recoup-infernalist-by-ignatius",
+      "name": "Comprehensive CoC Frostbolt/Spark Comet Recoup Infernalist - by Ignati",
+      "sha256": "ae2e865e25f4d6074a49f8379766df65014e0c29d381f0a619100632bfe7d838",
+      "size": 71707,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "cold-cast-on-crit-archmage-paintmaster",
+      "name": "CoA Comet Chronomancer",
+      "sha256": "9db22e91da806d786b7207dfae9e1304fa38c701b39e0febcf51769f3b9a056d",
+      "size": 54203,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "cold-caster-chronomancer-ky",
+      "name": "Ky's Cold Caster Chronomancer - Leaguestart to Endgame",
+      "sha256": "6fde321aa310bdd64f11912c2048f12df21acaf3621d624f0a5612c82b081f80",
+      "size": 66496,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "comet-disciple-of-varashta",
+      "name": "CoA Comet Disciple of Varashta",
+      "sha256": "acb51ce0473c03694594a384eaad0cc78fd3d5d2b63cee46f252741378bd4202",
+      "size": 52593,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "companion-huntress-league-starter",
+      "name": "Zoo Companion Huntress - League Starter",
+      "sha256": "4f5bad44786998df041ef4920c7939299e7a5f46dfd1d45f5963a90e531045f3",
+      "size": 60632,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "cyclone-armour-break-warbringer-warrior-build-league-starter",
+      "name": "Cyclone / Explosive Armour Breaker - Warbringer Warrior Build - League",
+      "sha256": "0ca67a8e360dbc7b17ae42bdf8eabd7131f83846d4e93dea0e68e2f27f217a75",
+      "size": 57055,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "cyclone-duelist-build-leveling-starter",
+      "name": "Cyclone / Charged Slash - Master At Arms Duelist Build - League Starte",
+      "sha256": "bdf56d1bfd44a13c25ee13ee53eaac54e20053ede36480b90b735aae1349e69d",
+      "size": 61067,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "deadrabbit-crossbow-lich",
+      "name": "ED Contagion Campaign Leveling Guide",
+      "sha256": "acddeb0ae58c720be219c8939d0946122aaae46c63d35f934de2ba6da0133b49",
+      "size": 49358,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "deadrabbit-grenades-gemling-league-starter",
+      "name": "Grenades Gemling League Starter (Level 1 to Endgame)",
+      "sha256": "8ab80a8af0b5c98f16daf06682ce298dab927c146989f7d6e9b756fdfd1efeb4",
+      "size": 62178,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "deadrabbit-spellcaster-druid",
+      "name": "Plants Oracle League Starter (Level 1 to Endgame)",
+      "sha256": "d072631bca394623e7d2f959fe7aa6d75488c63657b94bfd4ea8d31edb585ea5",
+      "size": 60602,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
+      "name": "Definitiv Guide to Varashta Sorceress - Nerfed, but still strong!",
+      "sha256": "5d7d7c713f20a022f7a795eea9807d1ec1a3b6c379c38e53801d5e95318ef098",
+      "size": 62829,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "djinn-sorceress-leveling",
+      "name": "Djinn Sorceress Leveling Guide",
+      "sha256": "ca0770c1e7098ad505c4c261c46e82e19c2644f79fcacd3150e43f69338509b2",
+      "size": 46548,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "dreamcore-bear-slams-titan",
+      "name": "Ancestral Bear Titan",
+      "sha256": "691b0f0b9325d9c47e5ecdb201d050e23bb3b8ca0da8c56d9c999590227a40d6",
+      "size": 67740,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "druid-oracle-wolf-leveling-guide",
+      "name": "Wolf Oracle Levelling",
+      "sha256": "b6002212427f32b7e493fc849b694cb87f2c68a08b5f707c0504d6f4f4c0d07b",
+      "size": 42782,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "earthquake-leveling-guide",
+      "name": "Warrior EARTHQUAKE Leveling Guide",
+      "sha256": "9b08fda418152f8c26c54dee481099058cacfe6d065f1ad031347a3d14a74d43",
+      "size": 42333,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "earthshatter-warrior-league-starter",
+      "name": "Ulf's EARTHSHATTER League Starter & Endgame (94% Block)",
+      "sha256": "f7f75542b0f8b325e06108765169af1fa6daed8d129e4591ca15b1a45a8b161b",
+      "size": 78063,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "edc-blackflame-infernalist-league-starter-to-endgame",
+      "name": "ED Contagion Infernalist League Starter (Level 1 to Endgame)",
+      "sha256": "ec6cea9dc7ee1d203ec892f2eb06e32cfea083e84daba8b792897195391a0e99",
+      "size": 61261,
+      "minAppVersion": "0.6.0"
+    },
+    {
       "id": "essence-drain-lich",
       "name": "Essence Drain Contagion Lich (Witch)",
-      "sha256": "a16d48fb14966d645aa774303caf690ded43a82085dd2a0660162ff08137ff51",
-      "size": 55632,
-      "minAppVersion": "0.5.3"
+      "sha256": "51f1d9d26b43cfb6cfac772cb777cba931faeba62031b9757edf69dfbbfaf48e",
+      "size": 56833,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "everseen-hollow-form-shield-wall-martial-artist",
+      "name": "Hollow Form Shield Wall Martial Artist (Hardcore Viable)",
+      "sha256": "306825ab3f1fa8b80b2f93ffb77fe7d2a591110947925e9c8e3bbfbd75b8da4c",
+      "size": 87748,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "exfluent-budget-gemling-flameblast",
+      "name": "Gemling flameblast on budget for all content",
+      "sha256": "22d9cefdd72cd0203cea1d9e4ca2ad968cd8a3c84261f57c7783246c8d43fc76",
+      "size": 46560,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "fgkorbyn21-eviscerate-duelist",
+      "name": "Flash Step Eviscerate Duelist - Full Guide + Breakdown - WiP",
+      "sha256": "958f0406fd34e7e4af36447a077d71175803944b2980b07d66d4b87cbaa60a85",
+      "size": 69763,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "firebringer-league-start-woolie",
+      "name": "Woolie's FIREBRINGER",
+      "sha256": "67260cbc6b31ad5a2bd873ce739b313155247370a886dda54f2cdcc23b461e2f",
+      "size": 51721,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "flame-of-hope-deadeye",
+      "name": "Flame of Hope Ice Shot Deadeye",
+      "sha256": "8f332d1ffcc76130c3f757860d98eceaa317bc913e0d11d56a282e0055750383",
+      "size": 53522,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "frost-wolf-shaman-leveling",
+      "name": "1.0 Frost Wolf Leveling and Endgame Build",
+      "sha256": "7f5d4e183751cb4fb2e1196aef5d32f0baa401ba4131493cc223107ea5fecfc4",
+      "size": 48768,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "fubgun-deadeye-leveling",
+      "name": "Lightning Arrow Deadeye leveling Guide by Fubgun",
+      "sha256": "8c188649c80266ab63abeba7f8ba5984447cb14a342bd67e5d954d44d8a3f606",
+      "size": 51627,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "fubgun-flameblast-oil-grenade",
+      "name": "0.5.5 Fubgun Flameblast Oil Grenade",
+      "sha256": "6567b4db8fb469a0271b2f17fa687171057ba3f5e3a0d4480a8febc1088d37d5",
+      "size": 71270,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "funkeh-chicken-demon-form-infernalist",
+      "name": "Uncapped Demon Form - Plants - Infernalist League Starter",
+      "sha256": "796e490cb64b2850362025ff6d52945ad51bfc9574513584fbb07541091818ad",
+      "size": 73950,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "gl1tched-boss-nuker-crossbow",
+      "name": "GL1TCH3D's Sekhemas League Starter",
+      "sha256": "d9b2118b767cc83c7a345d8edef4dfd235ad95ff8c90534390a010d6a07b43e5",
+      "size": 52336,
+      "minAppVersion": "0.6.0"
     },
     {
       "id": "glacial-cascade",
       "name": "Glacial Cascade",
-      "sha256": "41e6e2e30a13d0067a4b6f6d3e57054d664d97977247a6c4e4df3a989d0a788f",
-      "size": 67530,
-      "minAppVersion": "0.5.3"
+      "sha256": "21e763d9d5341b876a76ed541c0bd527b6406da2fa06e8f9d74522e97720936c",
+      "size": 67827,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "god-slayer-minions-mattjestic",
+      "name": "FASTEST 1.0 Infernalist SPD LEVELING 1-35-70+ Paths",
+      "sha256": "4f57f02ada2f6f1c8384a0eab742e46c26e86886085b93608dda28248e6d0270",
+      "size": 60578,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "huntress-leveling-build-spud-the-king",
+      "name": "OP Lightning Spear [0.5 League Starter]",
+      "sha256": "90341ce2e6f062c31fe8883a671f5dab5ea15ad87610058ff9ae52e0b5798438",
+      "size": 57947,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ice-martial-artist-monk-medieval-marty",
+      "name": "1.0: Ice Martial Artist Monk",
+      "sha256": "67d2da9ebb2f9bc9e2b381f4f3640bdeb5b339a22208cf6d4c1ed5d3108b8a05",
+      "size": 46671,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ice-shot-deadeye",
+      "name": "Fubgun Ice Shot Deadeye",
+      "sha256": "cb2f562fc305a7e7ea041ef38c2bd7d4d77b95144dc438b8e0749e83ebcbd91f",
+      "size": 57700,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ice-shot-deadeye-leveling-guide",
+      "name": "Ice Shot Deadeye Leveling Guide by Fubgun",
+      "sha256": "6bf40ea524e219dcc18786276e55e5ee4e36527a807b894fe255a41d3e1335cf",
+      "size": 54335,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ignatius-spark-stormweaver",
+      "name": "Comprehensive Spark Stormweaver Guide - League Start to End Game - by ",
+      "sha256": "5d53afc9c670caab64096056f76d3c45c3121c465793cec7d2c2c5584526f854",
+      "size": 69073,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "incinerate-frostflame-nova-oil-grenade-chronomancer",
+      "name": "- Incinerate Chronomancer - Comprehensive Guide - by Ignatius",
+      "sha256": "aef3bed41946312cc3dddbc90865ebcb71f3b01e040285b3c0f8bba6cf29ac28",
+      "size": 65133,
+      "minAppVersion": "0.6.0"
     },
     {
       "id": "infernal-bear",
       "name": "Infernal Bear",
-      "sha256": "dd84f715f3b2e6fe293a84860db971d730593dea844ee1aed880e1b6f13aa1e5",
-      "size": 83671,
-      "minAppVersion": "0.5.3"
+      "sha256": "a2e8d36ccfe86504b7dcff424277fb9b941eed7bea0d2e384fe2e1cf1d87c44a",
+      "size": 83979,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "infiltrator-traps-imexile",
+      "name": "Chayula Trap leveling imexile",
+      "sha256": "12daa80c15d700631fa1a9018fc3255f0a530eb9e361dfba769d9fad583ec8bf",
+      "size": 50027,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "innerblaze-bleed-werewolf-amazon",
+      "name": "Bleed WereWolf Amazon - A Bloody Cool Build! - Final Update - 27th Jan",
+      "sha256": "d268a66aea891373ccad068046213c7dfdaf7d88b5f869dd5fd138f33bec400e",
+      "size": 71700,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "jorgen-warrior-levelling",
+      "name": "Generic Warrior Campaign Leveling Guide [in-progress]",
+      "sha256": "3ffe6ebe91e0c39d4a9a6d760e0e5d2700f65f4f25ad6f1a2013400bd039449b",
+      "size": 50650,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "josiahyeet-lightning-xbox-leveling-guide",
+      "name": "Permafrost League Starter Witch Hunter/Tactician",
+      "sha256": "73c7ee394fba827ccb5d190be329cac396c66071c9340777e7f2250e8ba6f294",
+      "size": 54940,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "lazy-exile-shadow-eclipse-assassin-league-starter",
+      "name": "Shadow Eclipse Assassin League Starter to End Game",
+      "sha256": "e141ebbe9b49668508f35b531dd1ecd3fb62041b0aed8abd6255b89fedf4631c",
+      "size": 60685,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "lenek-flaming-warrior",
+      "name": "Flaming Warrior - Armageddon Sunder 1.0",
+      "sha256": "680368053c60fd54b0f0cf63847b62e6ef7745a6ab4fc4e133b851de8a6f5ce1",
+      "size": 67975,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "lightning-arrow-farmer-fubgun",
+      "name": "Fubgun Lightning Arrow Deadeye",
+      "sha256": "cf01d08ce61d8430d8dd120e43b8da2038ac36b0801cfb58977af81573168ba4",
+      "size": 58931,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "lightning-caster-leveling",
+      "name": "SPARK/COMET Spellslinger Guide by Bigdaddy - Full Guide, League Starte",
+      "sha256": "a343e08a6f5987235e1235612d654551f44208d3c06469cd1312429d8c723c40",
+      "size": 53747,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "lightning-leveling-mrronit",
+      "name": "MrRonit's Ice Strike Levelling + Endgame (Hollow Palm - Budget Friendl",
+      "sha256": "d3f9f09ae13f2100d84383384b39c0108c32d90a7efdf976853b8f79be5e9f63",
+      "size": 57230,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "martial-artist-league-starter-scorpius",
+      "name": "Spin to Win Martial Artist Monk Leveling & Endgame Guide",
+      "sha256": "5371fba172fa54fe55d6874a94fd88ae58efd31810f228f093a4b478a12b67dc",
+      "size": 66153,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "martial-artist-monk-build-league-starter-to-endgame",
+      "name": "WHIRLING Trinity Martial Artist Monk Build - League Starter to Endgame",
+      "sha256": "aa4eff38ace6174300c1f7e8d054320b056e48b8a118221862ea11e57bcac1d5",
+      "size": 66555,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "mattjestic-multigaming-spirit-walker-levelling",
+      "name": "FASTEST 1.0 Spirit Walker SPD LEVELING 1-35-70+ Paths",
+      "sha256": "143a19bda4045788cd8df296c935535a15b90fdd5b4129a53b1eff160e9eab94",
+      "size": 52832,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "mattjestic-squire-knight-build",
+      "name": "NEW 1900+ STR  Squire & Knight Level + Endgame  Build",
+      "sha256": "886f13a8a7fc2535d44033ee7be0beef8850264f57ce99118f7fd9ce655e857c",
+      "size": 85150,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-boneshatter-titan-leveling",
+      "name": "Boneshatter Titan Leveling + Endgame",
+      "sha256": "3a8a0d32351612e8c435707d944d3c45ea3a3d0da487c58bb59221580517556f",
+      "size": 50542,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-boneshatter-warbringer-leveling",
+      "name": "Boneshatter Warbringer Leveling + Endgame",
+      "sha256": "739af4cde33b7826fdc7a1fadcb697033de8c1a73e4167576fb588b6f05ad498",
+      "size": 50652,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-charged-slash-eviscerate-knight",
+      "name": "Zizaran Charged Dash / Eviscerate Knight",
+      "sha256": "aba57ae22c861641abd41e166ebe712ac167bbae226269ab2da76eb063ffb0b3",
+      "size": 55449,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-disciple-of-varashta-minion",
+      "name": "Disciple of Varashta Minion Djinn Leveling and Endgame",
+      "sha256": "507b468b4e38f826dc6524dc2a184afac4fcf776a12b94b945a467e1aa652975",
+      "size": 58608,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-eclipse-blade-of-night-assassin",
+      "name": "Eclipse Blade of Night Assassin",
+      "sha256": "5aa63ec641e7f059392e51a57a5997ea13e35a21706c9de54e90900890db3be2",
+      "size": 55312,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-essence-drain-lich",
+      "name": "Havoc Essence Drain Lich Build Guide",
+      "sha256": "cc15e22fed91e1ff660de611b2e9ce4ede5ba95a098b169cc8e747f1b1cf0f8b",
+      "size": 56156,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-essence-drain-lich-leveling",
+      "name": "Havoc Essence Drain Contagion Lich Leveling Build Guide",
+      "sha256": "2021553efd515938b712d43581b25f4726b627a81bccf47197bd59bca9e34ad3",
+      "size": 52115,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-falling-thunder-martial-artist",
+      "name": "Milkybk's Falling Thunder Martial Artist",
+      "sha256": "655c48deb2f2af334f9deb1e40ff7c2959f9d339016d2563e6653161dd766e56",
+      "size": 50697,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-frostbolt-cast-on-crit-comet-oracle",
+      "name": "Frostbolt Cast On Crit Oracle",
+      "sha256": "7ebd8dc9d3a4af4fe39f653acf9392a879238b16fbadfd603b580e735cf9bbc9",
+      "size": 44328,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-glacial-lance-deadeye",
+      "name": "aer0's Glacial Lance Deadeye",
+      "sha256": "d6f757059bd01665f65a5e3cde028f9c43d71f504775753809cb6fcd41342c43",
+      "size": 53148,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-ice-shot-amazon",
+      "name": "aer0's Ice Shot Amazon",
+      "sha256": "92ff947acb25e063685a1aa889a654b0b899619f50d5cfa8d4401aa3ad407813",
+      "size": 54488,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-ice-shot-deadeye",
+      "name": "aer0's Ice Shot Deadeye",
+      "sha256": "36cd0541a08299d7e89bf43d6122ad7815376ff33d7325d4ed379e5b7a56b3ce",
+      "size": 51208,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lightning-arrow-deadeye",
+      "name": "Tuna's Lightning Arrow Deadeye",
+      "sha256": "08757786fb908fc38466ecbb403cfc8020dbf0b3aadf5d21ba803b21c416f70b",
+      "size": 50706,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lightning-arrow-deadeye-leveling",
+      "name": "Havoc Lightning Arrow Deadeye Leveling Build Guide",
+      "sha256": "c08da356a28031455b195935c9e310043c90bab80a357fbbd3cb2486667e67ed",
+      "size": 49710,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lightning-minion-acolyte-of-chayula",
+      "name": "Lightning Minion Acolyte of Chayula Leveling and Endgame",
+      "sha256": "525da45fad4cd5489f12441b375309e63b397d95d53b30d8ec37b1f7787f89b3",
+      "size": 56430,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lightning-minion-shaman",
+      "name": "Lightning Minion Shaman Leveling and Endgame",
+      "sha256": "4771c85f596cacaf46eaf413a3ae3da2a2b314593374bb3122ff15de4fba6bd9",
+      "size": 55678,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lightning-spear-amazon",
+      "name": "Lightning Spear Amazon",
+      "sha256": "73a27845cd4961cf3b533e3d3a6cb8433a62cf37b894eff5e78997f0fc86405e",
+      "size": 54173,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-lunar-assault-werewolf-oracle",
+      "name": "Lunar Assault Werewolf Oracle",
+      "sha256": "cb46b25fed6e99a472904ab2f61c4b7cfefefeed4c9908d11ce6752ba0672bef",
+      "size": 47550,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-minion-army-acolyte-of-chayula",
+      "name": "Minion Army Acolyte of Chayula Leveling and Endgame",
+      "sha256": "d314b50a8564dc8095bf0cd248dacc14f7ab18ccd828b71075922d98c4e2babd",
+      "size": 56363,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-minion-army-infernalist",
+      "name": "Minion Army Infernalist Leveling and Endgame",
+      "sha256": "7ac49df6e59ff2510c09c51a3f3d27d2d5d6b5faff6a09905cb38981f468f93d",
+      "size": 54188,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-minion-army-lich",
+      "name": "Minion Army Lich Leveling and Endgame",
+      "sha256": "459351b6627843678b664c634be5c0ec8cd2bd758261c67df1a7a650c8825d0a",
+      "size": 54617,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-minion-army-shaman",
+      "name": "Minion Army Shaman Leveling and Endgame",
+      "sha256": "caf67392b9107d21061c01f14c4410e543282475ac1d7158d82ec90c0df44b4b",
+      "size": 55787,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-minion-army-spirit-walker",
+      "name": "Minion Army Spirit Walker Leveling and Endgame",
+      "sha256": "13057b4c351026ea9023b6db8dff4ab271b72a4b8641661925ff3ef02a04b7d7",
+      "size": 52379,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-poisonburst-arrow-pathfinder",
+      "name": "Poisonburst Arrow Pathfinder",
+      "sha256": "33c4cf83c014d955ce6265ca9760f7292382f62f68b0f57c6db7279481c04477",
+      "size": 51007,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-spear-huntress-leveling",
+      "name": "ZiggyD's Bleed Spear Amazon Leveling",
+      "sha256": "61ee1dea34e0c9060f52a74543fe2a6ef03e11aa43ff42704e578cf3d8fc3bae",
+      "size": 49545,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-storm-mage-lich",
+      "name": "Lightning Minion Lich Leveling and Endgame",
+      "sha256": "a85419d9e9eebc54617ce23797985c15452ce667b86fd03b6e63b539b014c18e",
+      "size": 53987,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-stormblast-bolts-tactician",
+      "name": "Stormblast Bolts Tactician League Starter",
+      "sha256": "1be7223f092135c413f88d336df1160ecd4f7795aea90f6f57ab357fd6723e80",
+      "size": 48677,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-the-dagger-shadow-leveling",
+      "name": "ZIGGYD's Dagger Assassin Shadow Beginner-Friendly Leveling Build",
+      "sha256": "6e2bdfaa6dd39539153c0e64b25c597ce0922175da0d0d8b5ea68468a50e03c5",
+      "size": 57296,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-the-shapeshift-druid-leveling",
+      "name": "ZiggyD's Shapeshift Leveling Druid",
+      "sha256": "6c97f5228dd83aea9ca70695a4241ca89fc9294c4cefebf5e7c7503d5d12e163",
+      "size": 56333,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-thorns-ritualist",
+      "name": "Thorns Ritualist",
+      "sha256": "fe78e95ac3f5d945425afac7096d9d23ea1e87f2f2d593d626555b4522b9199a",
+      "size": 67003,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "maxroll-walking-calamity-shaman",
+      "name": "Walking Calamity Shaman Levelling + Endgame",
+      "sha256": "f82f87f8a894ee17a82afab2a35a019e775b16c30c3b3aa41739a3ff54cbe0eb",
+      "size": 47412,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "melee-chronomancer",
+      "name": "*100% Crit Shrine Stacker Chronomancer!",
+      "sha256": "7143b421e9013a567ca6e2ce53eb916620bfbc041ec516dbdb3f83f9ab68dadc",
+      "size": 46727,
+      "minAppVersion": "0.6.0"
     },
     {
       "id": "minion-army-infernalist",
       "name": "Minion Army Infernalist (Witch)",
-      "sha256": "5343032e9c6383754da91a391d96599ec00c11a3ee27d8414653893ad9aef6a0",
-      "size": 64779,
-      "minAppVersion": "0.5.3"
+      "sha256": "14ebade5186b4f12601b4bece9ec2cc0bb78736f3a028fa400ff2fc1e706ce5b",
+      "size": 65051,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "mordarim-sorceress-ice-nova-snap",
+      "name": "S-TIER ICE NOVA SNAP Sorceress IS BUSTED! Autopilot Easy Mode - Snap D",
+      "sha256": "a653d86478e93cdbf25371cab9322e25e3a88ec67416bd369f5242239d10e799",
+      "size": 52873,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "nickziri-pathfinder-explosive-concoction",
+      "name": "1 Button Beginner Friendly Explosive Concoction Pathfinder",
+      "sha256": "3cfe53bd1c213ff1616427c126726ecfe47575215dad1437296d45b04530db44",
+      "size": 60976,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "one-shot-monk-leveling",
+      "name": "ONE SHOT Monk Leveling [PoE2 0.5 League Starter]",
+      "sha256": "81cd15aac621fdc2fba68acffd0e5c2b1205ba0b8df7178919caa6334f12847c",
+      "size": 54021,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "operatorotter-varashta-coea-arcnova",
+      "name": "Varashta CoEA ArcNova: T1 Waystone -> T15 Delirium",
+      "sha256": "1b7e3449ae8557983b13ad940811fa6bd608b75dd299a5b86181fa0bde7a9f0e",
+      "size": 54609,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-grenade-mercenary",
+      "name": "1.0 Grenade Mercenary",
+      "sha256": "d86fb14a9be0cbcc1f86fb334eeeb9387a9b4f4adea657b13fe5f5282a3a8500",
+      "size": 49488,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-huntress-companion",
+      "name": "1.0 Spear Huntress + Companions",
+      "sha256": "2f01fd976077da88a4ca412a82bd18352fea487d5aae474e6f3ccf134038cc93",
+      "size": 48387,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-minion-witch",
+      "name": "1.0 Minion Witch (WIP)",
+      "sha256": "42518ad42207add93350f7c5e5d9f2ff76b4338dfe80eab7453f2b8d51c29faa",
+      "size": 49694,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-monk-martial-artist",
+      "name": "1.0 Monk Martial Artist (WIP)",
+      "sha256": "d48f01e095f95b046d5e61f20ec5f94f2a1b1cdf1c0309c9c0234965ad6a1466",
+      "size": 50926,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-ranger-levelling",
+      "name": "1.0 Ranger Leveling Guide - P4wnyhof",
+      "sha256": "034c3dc019d3287366eaed3982fa68c1d7a888b03c4e820c5a6544f14cb095b3",
+      "size": 48538,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-storm-sorceress",
+      "name": "1.0 Storm Sorceress (WIP)",
+      "sha256": "ef54370f22e079bb6ba6837e572fc02c53096eb856fde7e856669360b3fee125",
+      "size": 51747,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-totem-druid",
+      "name": "1.0 Bear Druid Totem Slammer",
+      "sha256": "24ab99ab482e2acff5d3ae62cd5c76258c52218a9cd019fef5911ccd27e80a03",
+      "size": 49754,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "p4wnyhof-wyvern-druid-starter",
+      "name": "1.0 Wyvern Druid Starter",
+      "sha256": "e3240e72c45975ea4e6bdf1a1241c1b0fca545c3ca10163a8da8a48306316acd",
+      "size": 50046,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "perma-eclipse-shades-acolyte-of-chayula-league-starter",
+      "name": "Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)",
+      "sha256": "979cbc9953e894c00c7ef7b527d7c3438cc98b487173c2e427d233ed0cf6b003",
+      "size": 62549,
+      "minAppVersion": "0.6.0"
     },
     {
       "id": "pet-elephant-spirit-walker",
       "name": "Pet Elephant Infernal Legion (Huntress)",
-      "sha256": "27ba2508d6de4e34f13caad92d1b1293fd5ab68cb4f06bc2f571ca2abc557dd7",
-      "size": 44896,
-      "minAppVersion": "0.5.3"
+      "sha256": "dbe280191cbc91a7401a39086aeb1e418eeca086c47266c5c9e6fa3a074ffa5d",
+      "size": 45153,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "pin-to-win-blazeworks",
+      "name": "SSF Pin2Win Grenades Tactician -  Campaign & Endgame Build Guide",
+      "sha256": "cb78579f76b840c35defc4117c890668f394a353a467fa238f2fbc451d510c18",
+      "size": 63686,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "plant-oracle-druid",
+      "name": "Scorps Ultimate Plants Leveling Build",
+      "sha256": "4d08e4c88d5dbc399bd7780c3bf40b2ec6f895383052836da3f7d2734f18dfec",
+      "size": 53644,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "plant-oracle-druid-leveling-build-guide",
+      "name": "Raxx's 1.0 Plant Oracle Druid Leveling Build Guide",
+      "sha256": "fe0865fb434d55cefd2859bf08014828c79da0941ab2f8795bdddd6ccf56ef29",
+      "size": 52842,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "pohx-shatter-tactician",
+      "name": "Pohx's Permafrost SSF Witchhunter",
+      "sha256": "3f4ad681771c2b8e5ff4bef65cde34b5f231e70e40cd1606385d0d0850fb1442",
+      "size": 71285,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "poisonburst-arrow-pathfinder-leveling",
+      "name": "Poison Pathfinder League Start Build (Leveling & Endgame)",
+      "sha256": "e9e091bf8f9aa7f33734a3033a4e64a946926d537b3538b005d7e5dcf970b4a8",
+      "size": 55552,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "pueget2-shadow-league-starter",
+      "name": "ONE BUTTON Whirling Blades - League Start to Endgame",
+      "sha256": "e16479fe15efdaac53356cc8ebed2a42b70a3e3ae452fe719f1d5cad7b95839a",
+      "size": 68401,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "radiant-grief-righteous-fire-ritualist",
+      "name": "Radiant Grief Ritualist - Leveling & End Game",
+      "sha256": "a549185d822c737aa30cf33e6ebb684f6fa5498365463d72834891b4d9600b79",
+      "size": 68755,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ronarray-minion-lich",
+      "name": "Chaos ED + Contagion LICH Build - Full Guide - League Starter to Endga",
+      "sha256": "f9048c0f44e5cf1050fd440ef2d44653124b1615d28f20241c6a7b7691d46858",
+      "size": 51782,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "ruetoo-tactician-mirage",
+      "name": "1.0 Tactician Buff stacker",
+      "sha256": "fb466aa49600ff116d17e5d6c92f48c5c38239afa19c3d361624dfd674e29b33",
+      "size": 70113,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "sargetwo-the-best-monk-leveling-guide",
+      "name": "The Best Monk Leveling for 1.0",
+      "sha256": "5260a09f2b26ed2af1e80dc13850e8b9f6ea3c99527bafd145fc34d2770d2d76",
+      "size": 53800,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "scorpius-shadow-league-starter",
+      "name": "Perma Eclipse Dagger Assassin Leveling & Endgame Guide",
+      "sha256": "1b57309c4c51e18704c8d7685d629db3f55af9ac0c522a96537a6e18efca64ae",
+      "size": 63546,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "screamhearts-shadow-daggers-build-guide",
+      "name": "1 SHOT T16 BOSSES! Shadow/Daggers League Starter for 1.0",
+      "sha256": "64c2113d4128475a61e16403ddea926e420c171e5eaaa5fd3aca6f79958e0562",
+      "size": 64348,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "shadow-daggers-league-starter",
+      "name": "The ULTIMATE Shadow Leveling Build",
+      "sha256": "443752cf9f068fdf452138714528d0c249baef226f6601a11b343adcf237e418",
+      "size": 64264,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "shadow-league-starter-leveling-guide",
+      "name": "Shadow leveling Guide by Fubgun",
+      "sha256": "2dd18c8666efb3c61f413101de285df93d6db553b3687da46669c292f08bb4a7",
+      "size": 46046,
+      "minAppVersion": "0.6.0"
     },
     {
       "id": "shield-wall-smith",
       "name": "Shield Wall Smith (Warrior)",
-      "sha256": "5e27a229d9d61707785e73099a4dcc02ee357c697a264b63729fc27ac2d812b8",
-      "size": 62964,
-      "minAppVersion": "0.5.3"
+      "sha256": "5d01df9a2bd74ddab0d56a130f5dd9619d5efa98c4e2f54093543d1ad166f3f2",
+      "size": 63244,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "siahz-s-perma-eclipse-shadow-league-starter",
+      "name": "SiahZ's Perma Eclipse Shadow Assassin League Starter",
+      "sha256": "f68c2845be45827109667cca993328627712e9fe1545f0464204b88ed9a8c2ac",
+      "size": 72984,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "skadoosh-sand-disk-master-at-arms",
+      "name": "The Roaming Sandstorm, 0-Button* Sandblast RF",
+      "sha256": "1d8e0f226b749f1fcfd0bf6f1cf37e1720693ae0718ad113adfa26822a37ce27",
+      "size": 62034,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "slam-warrior-leveling-build",
+      "name": "Slam Titan (Leveling & Endgame)",
+      "sha256": "9fb7d6cd8253448092c62c74f0ad11bb1d99fb3d094b85f0c45ad4cf99d8de96",
+      "size": 60119,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "slice2win-eviscerate-deadeye-campaign-and-endgame-build-guide",
+      "name": "Eviscerate Deadeye Samurai - Campaign & Endgame Build Guide",
+      "sha256": "22d4febebc773e90bcaeb3a68bf1191e97264d734de2d753a3db24e50b2e32e0",
+      "size": 56307,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "smith-of-kitava-earthquaker-negron-technology",
+      "name": "Negron Tech's 0.5 Smith of Kitava Bleedquake Build (Needs Works To Fix",
+      "sha256": "768e2f42b83b6d3092343e12657ab773d9ad2dab9b3c8a30d93afa2b9382655b",
+      "size": 59269,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "sorceress-league-starter-leveling-guide",
+      "name": "Sorc leveling Guide by Fubgun",
+      "sha256": "a9e7200f0e8a9a1153ed88d1237c7179c71de00d2a2beb74caa805e74d1885b7",
+      "size": 47395,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "spud-the-king-hollow-palm-technique-ice-monk-levelling",
+      "name": "EASY ICE Monk Leveling [1.0] League Starter + Hollow Palm Technique",
+      "sha256": "ef06c8e81b110fd2de212203f40d2d86e37cf1e7e33a24eb2d6b4100630010ef",
+      "size": 51805,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "spud-the-king-shadow-league-starter",
+      "name": "BOSS MELTING Shadow League Starter [1.0] - Poison Assassin Daggers",
+      "sha256": "9892ff6f25c1fb12084aa10bf98aae889d8495171154988cfc1b340f640a083f",
+      "size": 58828,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "spud-the-king-varashta-minion-league-starter",
+      "name": "EASY Varashta Minion League Starter [1.0] Infinite ICE FRACTURING",
+      "sha256": "b7942ad6d8a8fb3bc429f2224a84d028caa5bf3b2c32c65eee24a5bb14b84d26",
+      "size": 50345,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "spud-the-king-warrior-leveling-build",
+      "name": "ONE SHOT Warrior Leveling [1.0]  EASY League Starter",
+      "sha256": "da15395ea976606414ebcadede3a99f04bd41fb251d19e5e87d9a1921442c71f",
+      "size": 57806,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "stampede-warrior-kingkongor",
+      "name": "Stampede Titan + Boss Melter - Budget Friendly -Full Screen Clear and ",
+      "sha256": "e0de4d416354cf9c5dd761ebcf420449eb875846d6ce51e0c7a99980892c18c2",
+      "size": 61281,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "strength-stacking-squire-knight",
+      "name": "Jorgen's Strength Stacking Squire Knight",
+      "sha256": "88dc2f5a9797f05ab97a3f97a5fb3027319d8c0de2ae6c55c957e1ba4dadd636",
+      "size": 88177,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "supporting-fire-only-tact-one-button-king",
+      "name": "Supporting Fire Only Tact - One Button King",
+      "sha256": "52450e1a2fc8102dbe376341f6827c880c786ebcd53bf7c5b6f03c1ee85c9e99",
+      "size": 70739,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "tesdey-cyclone-knight-duelist-starter",
+      "name": "🌪️Cyclone Knight🌪️ — Blood & Sand + Tri-Elemental",
+      "sha256": "320dbbe3cfe5084ec148cdfb25d0932eef89778ffa07a61bcad2c37abc71dddc",
+      "size": 56339,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "titan-bear-league-starter",
+      "name": "Ulf's Titan BEAR League Starter",
+      "sha256": "f0efa574cfbecd7cb02e1634344c151dee4e4e658bd52f5e47bb110a9d6bdee6",
+      "size": 45546,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "tri-s-buttonshredder-wolfazon",
+      "name": "Tri's BUTTONSHREDDER Wolfazon",
+      "sha256": "6e997e213eb5100e87a1149451dc407a893b621b6349dad774b2285fb04c8730",
+      "size": 65096,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "varashta-levelling",
+      "name": "Varashta Levelling",
+      "sha256": "400f466c0026a8695826894262f5429d42f6fe0fdcf4918d43ccf9a7a3d7b444",
+      "size": 47869,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "viper-strike-contagion-chayula-kevlar-peterson",
+      "name": "Chayula Poison Daggers - Act One to Maps Build Guide [WIP]",
+      "sha256": "c3954f54623a6f9ea66894f8b91c1192ae2e4286832d08cc4499b000b455248e",
+      "size": 52136,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "warbringer-shield-wall-lexd",
+      "name": "The Winter Warbringer Shield Wall Build feat. Vestige of Darkness",
+      "sha256": "0ff3e380f8fd47027d9d3a546eaa70d9a4521710d8fb68f4887c0c3b0360829c",
+      "size": 67692,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "woolie-cyclone-duelist",
+      "name": "Woolie's SWORDSPINNER (BIG UPDATE)",
+      "sha256": "debc3f250a511313db7ac470ad589a4f4b269fda3c27af1c65e88298fc5b8454",
+      "size": 56076,
+      "minAppVersion": "0.6.0"
+    },
+    {
+      "id": "woolie-run-n-gun-witch-hunter",
+      "name": "Woolie's Run n Gun Witchhunter (Leaguestart viable)",
+      "sha256": "7e545c8608df7285a068866c80c3765a57b445bf23a148bce39287f888cb1153",
+      "size": 63262,
+      "minAppVersion": "0.6.0"
     }
   ]
 }

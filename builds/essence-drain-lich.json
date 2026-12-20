@@ -5,7 +5,14 @@
     "className": "Witch",
     "ascendancy": "Lich",
     "source": "https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/bea77e6c-8077-476a-a659-3aba2862a1b0",
-    "patch": "1.0"
+    "patch": "1.0",
+    "author": "marksan013",
+    "tags": [
+      "Zauber",
+      "Chaos",
+      "Energy Shield"
+    ],
+    "summary": "Hexe mit Chaos-Zaubern: Contagion verteilt Essence Drain über ganze Gruppen, Dark Effigy und Despair für Bosse. Energy Shield als Verteidigung, Lich mit Eternal Life."
   },
   "ascendancyOrder": [
     33570,
@@ -2000,7 +2007,7 @@
         "extraWeights": {
           "mana": 0.2,
           "extraDamage": 5,
-          "castSpeed": 4,
+          "castSpeed": 3,
           "spellDamage": 1.5,
           "chaosDamage": 2,
           "spellLevels": 150,
@@ -2009,9 +2016,7 @@
           "curseMagnitude": 1.5,
           "witheredMagnitude": 1.5,
           "curseLevels": 30,
-          "physSpellLevels": 20,
-          "spellCritChance": 0.3,
-          "spellCritDamage": 0.3
+          "physSpellLevels": 40
         }
       },
       "weapon2": {
@@ -2028,13 +2033,12 @@
           "Antler Focus"
         ],
         "extraWeights": {
-          "energyShield": 0.5,
-          "castSpeed": 4,
+          "energyShield": 1,
+          "castSpeed": 2.5,
           "spellDamage": 1.5,
           "chaosDamage": 2,
           "spellLevels": 120,
-          "curseMagnitude": 1,
-          "spellCritChance": 0.3
+          "curseMagnitude": 1
         }
       },
       "body": {
@@ -2049,9 +2053,6 @@
           "dex": 0.3
         },
         "minimums": {},
-        "defence": [
-          "energyShield"
-        ],
         "bases": [
           "Sacramental Robe",
           "Hexer's Robe"
@@ -2060,8 +2061,21 @@
           "stunThreshold": 0.05,
           "mana": 0.2,
           "energyShield": 0.8,
-          "esRecharge": 0.5
-        }
+          "esRecharge": 0.5,
+          "armour": 0.06
+        },
+        "stages": [
+          {
+            "fromLevel": 46,
+            "extraWeights": {
+              "energyShield": 1.5,
+              "armour": 0
+            },
+            "defence": [
+              "energyShield"
+            ]
+          }
+        ]
       },
       "helmet": {
         "weights": {
@@ -2075,16 +2089,26 @@
           "dex": 0.3
         },
         "minimums": {},
-        "defence": [
-          "energyShield"
-        ],
         "extraWeights": {
           "stunThreshold": 0.05,
           "mana": 0.2,
           "energyShield": 0.8,
           "rarity": 0.15,
-          "esRecharge": 0.5
-        }
+          "esRecharge": 0.5,
+          "armour": 0.06
+        },
+        "stages": [
+          {
+            "fromLevel": 46,
+            "extraWeights": {
+              "energyShield": 1.5,
+              "armour": 0
+            },
+            "defence": [
+              "energyShield"
+            ]
+          }
+        ]
       },
       "gloves": {
         "weights": {
@@ -2098,9 +2122,6 @@
           "dex": 0.3
         },
         "minimums": {},
-        "defence": [
-          "energyShield"
-        ],
         "bases": [
           "Gold Gloves"
         ],
@@ -2110,10 +2131,22 @@
           "mana": 0.2,
           "energyShield": 0.8,
           "rarity": 0.15,
-          "lifeOnKill": 0.3,
           "manaOnKill": 0.4,
-          "esRecharge": 0.5
-        }
+          "esRecharge": 0.5,
+          "armour": 0.06
+        },
+        "stages": [
+          {
+            "fromLevel": 46,
+            "extraWeights": {
+              "energyShield": 1.5,
+              "armour": 0
+            },
+            "defence": [
+              "energyShield"
+            ]
+          }
+        ]
       },
       "boots": {
         "weights": {
@@ -2130,9 +2163,6 @@
         "minimums": {
           "moveSpeed": 10
         },
-        "defence": [
-          "energyShield"
-        ],
         "mustHave": [
           "moveSpeed"
         ],
@@ -2144,8 +2174,21 @@
           "mana": 0.2,
           "energyShield": 0.8,
           "rarity": 0.15,
-          "esRecharge": 0.5
-        }
+          "esRecharge": 0.5,
+          "armour": 0.06
+        },
+        "stages": [
+          {
+            "fromLevel": 46,
+            "extraWeights": {
+              "energyShield": 1.5,
+              "armour": 0
+            },
+            "defence": [
+              "energyShield"
+            ]
+          }
+        ]
       },
       "ringLeft": {
         "weights": {
@@ -2164,10 +2207,9 @@
           "manaRegen": 0.3,
           "mana": 0.3,
           "spellDamage": 1.2,
-          "chaosDamage": 1.5,
+          "chaosDamage": 2.5,
           "castSpeed": 3,
           "rarity": 0.15,
-          "lifeOnKill": 0.3,
           "manaOnKill": 0.4
         }
       },
@@ -2188,10 +2230,9 @@
           "manaRegen": 0.3,
           "mana": 0.3,
           "spellDamage": 1.2,
-          "chaosDamage": 1.5,
+          "chaosDamage": 2.5,
           "castSpeed": 3,
           "rarity": 0.15,
-          "lifeOnKill": 0.3,
           "manaOnKill": 0.4
         }
       },
@@ -2220,14 +2261,14 @@
           }
         ],
         "extraWeights": {
-          "energyShieldPct": 2,
-          "energyShield": 0.8,
+          "energyShieldPct": 3,
+          "energyShield": 1.2,
           "spellDamage": 1.5,
-          "castSpeed": 3,
+          "castSpeed": 2.5,
           "spellLevels": 120,
-          "lifeRecoup": 3,
           "rarity": 0.15,
-          "manaPct": 1.5
+          "manaPct": 1.5,
+          "chaosSpellLevels": 150
         }
       },
       "belt": {
@@ -2241,10 +2282,19 @@
         "minimums": {},
         "extraWeights": {
           "stunThreshold": 0.05,
-          "energyShield": 0.5,
+          "energyShield": 0.8,
           "mana": 0.3,
-          "flaskRecovery": 0.3
-        }
+          "armour": 0.06
+        },
+        "stages": [
+          {
+            "fromLevel": 46,
+            "extraWeights": {
+              "energyShield": 1.5,
+              "armour": 0
+            }
+          }
+        ]
       },
       "jewel": {
         "weights": {

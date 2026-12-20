@@ -5,7 +5,13 @@
     "className": "Huntress",
     "ascendancy": "Spirit Walker",
     "source": "https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/165607d0-0835-4e6c-a604-ef6acce7bd02",
-    "patch": "1.0"
+    "patch": "1.0",
+    "tags": [
+      "Minions",
+      "Begleiter",
+      "Energy Shield"
+    ],
+    "summary": "Jägerin mit gezähmtem Elefanten als Begleiter, verstärkt durch Infernal Legion, dazu Skelette, Spectre und Wolf Pack. Der Guide zeigt nur das Endgame-Setup."
   },
   "ascendancyOrder": [
     56489,

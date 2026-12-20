@@ -5,7 +5,15 @@
     "className": "Warrior",
     "ascendancy": "Smith of Kitava",
     "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-    "patch": "1.0"
+    "patch": "1.0",
+    "author": "lundburgerr",
+    "tags": [
+      "Nahkampf",
+      "Schild",
+      "Stun",
+      "Rüstung"
+    ],
+    "summary": "Krieger mit Streitkolben und Turmschild: Boneshatter und Shield Wall setzen auf Heavy Stun, Smith of Kitava gibt Rüstung und Feuer-Waffeneffekte."
   },
   "ascendancyOrder": [
     9988,

@@ -1,0 +1,3126 @@
+{
+  "meta": {
+    "id": "radiant-grief-righteous-fire-ritualist",
+    "name": "Radiant Grief Ritualist - Leveling & End Game",
+    "className": "Huntress",
+    "ascendancy": "Ritualist",
+    "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+    "patch": "1.0",
+    "summary": "Ritualist mit Withering Presence und Contagion. 5 Stufen von „Act 1“ bis „T16s“, Verteidigung vor allem Rüstung.",
+    "video": "https://www.youtube.com/watch?v=yLJYn9OEFok",
+    "author": "KallTorak",
+    "tags": [
+      "Zauber",
+      "Chaos",
+      "Rüstung"
+    ]
+  },
+  "ascendancyOrder": [
+    34785,
+    7068,
+    37046,
+    62804,
+    4891,
+    18280
+  ],
+  "treeStages": [
+    {
+      "id": "act-1",
+      "label": "Act 1",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        4313,
+        6789,
+        7628,
+        7721,
+        9164,
+        13241,
+        14340,
+        14997,
+        16725,
+        17029,
+        18882,
+        21280,
+        22049,
+        22795,
+        25513,
+        26092,
+        26324,
+        26532,
+        26786,
+        27726,
+        27950,
+        28050,
+        28370,
+        28992,
+        30047,
+        30123,
+        32416,
+        32561,
+        34210,
+        35234,
+        36629,
+        41646,
+        41657,
+        42781,
+        44659,
+        45992,
+        46023,
+        47363,
+        47856,
+        48670,
+        49657,
+        51825,
+        51921,
+        52392,
+        54232,
+        55429,
+        56651,
+        58109,
+        60505,
+        63526,
+        64939,
+        34785,
+        58574
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        7628,
+        13241,
+        14340,
+        16725,
+        18882,
+        21280,
+        26786,
+        28050,
+        28370,
+        30047,
+        36629,
+        41646,
+        44659,
+        48670,
+        49657,
+        51921,
+        54232,
+        58109,
+        60505,
+        63526
+      ],
+      "estLevel": 1
+    },
+    {
+      "id": "act-3-6",
+      "label": "Act 3 - 6",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        2864,
+        3446,
+        7716,
+        8510,
+        10423,
+        10909,
+        11275,
+        11392,
+        11786,
+        12245,
+        12293,
+        13030,
+        13279,
+        13326,
+        13828,
+        15182,
+        15507,
+        15522,
+        16484,
+        16489,
+        17118,
+        17348,
+        17717,
+        18157,
+        18923,
+        20504,
+        20874,
+        21274,
+        21762,
+        24367,
+        24630,
+        26786,
+        26952,
+        27082,
+        27296,
+        28101,
+        28304,
+        28982,
+        29447,
+        31746,
+        31903,
+        32845,
+        33452,
+        36298,
+        37258,
+        37612,
+        38814,
+        39298,
+        39884,
+        40918,
+        41012,
+        42250,
+        43867,
+        44487,
+        45137,
+        48401,
+        48568,
+        51213,
+        51561,
+        52125,
+        52669,
+        52746,
+        52836,
+        53719,
+        54148,
+        54282,
+        54818,
+        55188,
+        55449,
+        55802,
+        56608,
+        56806,
+        56978,
+        58713,
+        58814,
+        59661,
+        59777,
+        59785,
+        61976,
+        62341,
+        62498,
+        3223,
+        7068,
+        34785,
+        58574
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        2864,
+        3446,
+        10909,
+        13279,
+        15182,
+        15507,
+        16484,
+        16489,
+        17118,
+        18923,
+        20874,
+        21274,
+        21762,
+        26786,
+        27082,
+        27296,
+        28304,
+        28982,
+        31903,
+        37258,
+        37612,
+        38814,
+        39298,
+        42250,
+        48401,
+        48568,
+        51561,
+        52125,
+        53719,
+        54282,
+        54818,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61976,
+        62498
+      ],
+      "estLevel": 33
+    },
+    {
+      "id": "mid-game",
+      "label": "Mid Game",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        440,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        3446,
+        5728,
+        6133,
+        7716,
+        7960,
+        8493,
+        8510,
+        9796,
+        10423,
+        10909,
+        11275,
+        11525,
+        11786,
+        12245,
+        12293,
+        13030,
+        13326,
+        13828,
+        14439,
+        14540,
+        15507,
+        15522,
+        16484,
+        16489,
+        16845,
+        17118,
+        17348,
+        17717,
+        18157,
+        18923,
+        20874,
+        21213,
+        21274,
+        21387,
+        21762,
+        24367,
+        24630,
+        24912,
+        26786,
+        26952,
+        27082,
+        27296,
+        28101,
+        28175,
+        28304,
+        28982,
+        29447,
+        29611,
+        31290,
+        31903,
+        32474,
+        32764,
+        32885,
+        33838,
+        36298,
+        37258,
+        37905,
+        38814,
+        38876,
+        39298,
+        39884,
+        40918,
+        41768,
+        42250,
+        44487,
+        44707,
+        45137,
+        45599,
+        47931,
+        48401,
+        48568,
+        49256,
+        51213,
+        51561,
+        52125,
+        52669,
+        52746,
+        53030,
+        53329,
+        53719,
+        54099,
+        54148,
+        54282,
+        54785,
+        55188,
+        55449,
+        55802,
+        55888,
+        56608,
+        56978,
+        57571,
+        58713,
+        58814,
+        59661,
+        59777,
+        59785,
+        60735,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471,
+        64724,
+        64747,
+        3223,
+        7068,
+        11776,
+        34785,
+        37046,
+        58149,
+        58574,
+        62804
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        3446,
+        8493,
+        10909,
+        15507,
+        16484,
+        16489,
+        16845,
+        17118,
+        18923,
+        20874,
+        21274,
+        21387,
+        21762,
+        26786,
+        27082,
+        27296,
+        28175,
+        28304,
+        28982,
+        29611,
+        31903,
+        32474,
+        37258,
+        38814,
+        38876,
+        39298,
+        41768,
+        42250,
+        47931,
+        48401,
+        48568,
+        51561,
+        52125,
+        53719,
+        54099,
+        54282,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471
+      ],
+      "estLevel": 65
+    },
+    {
+      "id": "easy-t15s",
+      "label": "Easy T15s",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        440,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        3446,
+        5728,
+        6133,
+        7716,
+        7960,
+        8493,
+        8510,
+        9796,
+        10423,
+        10909,
+        11275,
+        11525,
+        11786,
+        12245,
+        12293,
+        13030,
+        13326,
+        13828,
+        14439,
+        14540,
+        15507,
+        15522,
+        16484,
+        16489,
+        16845,
+        17118,
+        17348,
+        17717,
+        18157,
+        18923,
+        20874,
+        21213,
+        21274,
+        21387,
+        21762,
+        24367,
+        24630,
+        24912,
+        26786,
+        26952,
+        27082,
+        27296,
+        28101,
+        28175,
+        28304,
+        28982,
+        29447,
+        29611,
+        31290,
+        31903,
+        32474,
+        32764,
+        32885,
+        33838,
+        36298,
+        37258,
+        37905,
+        38814,
+        38876,
+        39298,
+        39884,
+        40918,
+        41768,
+        42250,
+        44487,
+        44707,
+        45137,
+        45599,
+        47931,
+        48401,
+        48568,
+        49256,
+        51213,
+        51561,
+        52125,
+        52669,
+        52746,
+        53030,
+        53329,
+        53719,
+        54099,
+        54148,
+        54282,
+        54785,
+        55188,
+        55449,
+        55802,
+        55888,
+        56608,
+        56978,
+        57571,
+        58713,
+        58814,
+        59661,
+        59777,
+        59785,
+        60735,
+        61490,
+        61976,
+        62310,
+        62313,
+        62498,
+        63114,
+        64471,
+        64724,
+        64747,
+        3223,
+        7068,
+        11776,
+        34785,
+        37046,
+        58149,
+        58574,
+        62804
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        3446,
+        8493,
+        10909,
+        15507,
+        16484,
+        16489,
+        16845,
+        17118,
+        18923,
+        20874,
+        21274,
+        21387,
+        21762,
+        26786,
+        27082,
+        27296,
+        28175,
+        28304,
+        28982,
+        29611,
+        31903,
+        32474,
+        37258,
+        38814,
+        38876,
+        39298,
+        41768,
+        42250,
+        47931,
+        48401,
+        48568,
+        51561,
+        52125,
+        53719,
+        54099,
+        54282,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471
+      ],
+      "estLevel": 65
+    },
+    {
+      "id": "t16s",
+      "label": "T16s",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        440,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        3446,
+        5728,
+        6133,
+        7716,
+        7960,
+        8493,
+        8510,
+        10909,
+        11275,
+        11392,
+        11525,
+        11786,
+        12245,
+        12293,
+        13030,
+        13326,
+        13828,
+        13856,
+        14439,
+        15507,
+        15522,
+        16484,
+        16489,
+        16878,
+        17348,
+        17702,
+        17717,
+        17885,
+        18073,
+        18157,
+        18496,
+        18923,
+        19794,
+        20874,
+        20952,
+        21111,
+        21387,
+        21762,
+        23630,
+        24367,
+        24630,
+        24912,
+        24922,
+        26786,
+        26952,
+        27082,
+        27296,
+        28175,
+        28304,
+        28823,
+        28982,
+        29447,
+        29611,
+        31746,
+        31903,
+        32474,
+        32845,
+        32885,
+        33099,
+        33838,
+        34201,
+        35987,
+        36298,
+        37258,
+        38463,
+        38876,
+        39884,
+        40918,
+        41012,
+        41768,
+        42250,
+        44487,
+        44707,
+        45137,
+        45599,
+        47931,
+        48401,
+        48568,
+        49256,
+        49952,
+        51048,
+        51213,
+        51561,
+        51868,
+        52125,
+        52669,
+        52746,
+        53030,
+        53329,
+        53719,
+        54099,
+        54148,
+        54282,
+        54785,
+        55188,
+        55449,
+        55802,
+        55888,
+        56608,
+        56978,
+        58713,
+        58814,
+        59303,
+        59661,
+        59777,
+        59785,
+        60735,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471,
+        64724,
+        64747,
+        3223,
+        4891,
+        7068,
+        18280,
+        34785,
+        37972,
+        58574,
+        60859
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        3446,
+        8493,
+        10909,
+        15507,
+        16484,
+        16489,
+        17702,
+        18923,
+        20874,
+        20952,
+        21387,
+        21762,
+        24922,
+        26786,
+        27082,
+        27296,
+        28175,
+        28304,
+        28982,
+        29611,
+        31903,
+        32474,
+        34201,
+        37258,
+        38463,
+        38876,
+        41768,
+        42250,
+        47931,
+        48401,
+        48568,
+        51048,
+        51561,
+        52125,
+        53719,
+        54099,
+        54282,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471
+      ],
+      "estLevel": 65
+    },
+    {
+      "id": "act-2",
+      "label": "Act 2",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        1140,
+        1773,
+        2847,
+        8510,
+        10423,
+        10909,
+        12245,
+        12293,
+        13030,
+        13828,
+        15507,
+        16484,
+        16489,
+        17118,
+        17717,
+        18923,
+        21274,
+        24367,
+        26786,
+        26952,
+        28101,
+        36298,
+        36325,
+        38814,
+        39298,
+        40918,
+        42250,
+        43867,
+        48401,
+        48568,
+        51213,
+        52125,
+        52746,
+        54148,
+        54282,
+        55449,
+        55802,
+        56608,
+        56978,
+        58713,
+        58814,
+        59661,
+        61976
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        2847,
+        10909,
+        15507,
+        16484,
+        16489,
+        17118,
+        18923,
+        21274,
+        26786,
+        38814,
+        39298,
+        42250,
+        48401,
+        48568,
+        52125,
+        54282,
+        55802,
+        56608,
+        56978,
+        58814,
+        61976
+      ],
+      "estLevel": 16,
+      "alternative": true
+    },
+    {
+      "id": "early-maps",
+      "label": "Early Maps",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        2864,
+        3446,
+        7716,
+        8510,
+        10423,
+        10909,
+        11275,
+        11433,
+        11786,
+        12245,
+        12293,
+        13030,
+        13279,
+        13326,
+        13828,
+        15182,
+        15507,
+        15522,
+        16484,
+        16489,
+        17118,
+        17348,
+        17717,
+        18157,
+        18923,
+        20504,
+        20874,
+        21274,
+        21762,
+        24367,
+        24630,
+        26786,
+        26952,
+        27082,
+        27296,
+        28101,
+        28304,
+        29447,
+        31903,
+        36298,
+        36325,
+        37258,
+        37612,
+        38814,
+        39298,
+        39884,
+        40918,
+        42250,
+        43867,
+        44487,
+        44753,
+        45137,
+        48401,
+        48568,
+        51213,
+        51561,
+        52125,
+        52669,
+        52746,
+        52836,
+        53719,
+        54148,
+        54282,
+        54818,
+        55188,
+        55449,
+        55802,
+        55931,
+        56608,
+        56806,
+        56978,
+        58713,
+        58814,
+        59661,
+        59777,
+        59785,
+        61976,
+        62034,
+        62313,
+        62341,
+        62498,
+        3223,
+        7068,
+        34785,
+        58574
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        2864,
+        3446,
+        10909,
+        13279,
+        15182,
+        15507,
+        16484,
+        16489,
+        17118,
+        18923,
+        20874,
+        21274,
+        21762,
+        26786,
+        27082,
+        27296,
+        28304,
+        31903,
+        37258,
+        37612,
+        38814,
+        39298,
+        42250,
+        48401,
+        48568,
+        51561,
+        52125,
+        53719,
+        54282,
+        54818,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61976,
+        62498
+      ],
+      "estLevel": 65,
+      "alternative": true
+    },
+    {
+      "id": "afk-simu",
+      "label": "AFK Simu",
+      "link": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "nodes": [
+        55,
+        440,
+        1140,
+        1200,
+        1773,
+        2617,
+        2847,
+        3446,
+        5728,
+        6133,
+        7960,
+        8493,
+        8510,
+        10681,
+        10909,
+        11094,
+        11275,
+        11392,
+        11525,
+        12245,
+        12293,
+        13030,
+        13326,
+        13828,
+        13856,
+        14439,
+        15507,
+        15522,
+        16484,
+        16489,
+        16878,
+        17348,
+        17702,
+        17717,
+        17885,
+        18073,
+        18496,
+        18923,
+        19794,
+        20874,
+        20952,
+        21111,
+        21387,
+        21762,
+        23630,
+        24367,
+        24630,
+        24912,
+        24922,
+        26786,
+        26952,
+        27082,
+        27296,
+        28175,
+        28304,
+        28823,
+        28982,
+        29611,
+        31746,
+        31903,
+        32474,
+        32845,
+        32885,
+        33099,
+        33402,
+        33838,
+        34201,
+        34483,
+        36298,
+        37258,
+        38463,
+        38876,
+        39884,
+        40918,
+        41012,
+        41768,
+        42250,
+        44487,
+        44707,
+        45137,
+        45599,
+        47931,
+        48401,
+        48568,
+        49256,
+        49952,
+        51048,
+        51213,
+        51561,
+        51868,
+        52125,
+        52669,
+        52746,
+        53030,
+        53329,
+        53719,
+        54099,
+        54148,
+        54282,
+        54785,
+        55188,
+        55449,
+        55802,
+        55888,
+        56608,
+        56978,
+        58125,
+        58713,
+        58814,
+        59303,
+        59661,
+        59777,
+        59785,
+        60735,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471,
+        64724,
+        64747,
+        3223,
+        4891,
+        7068,
+        18280,
+        34785,
+        37972,
+        58574,
+        60859
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        1140,
+        1200,
+        2847,
+        3446,
+        8493,
+        10909,
+        15507,
+        16484,
+        16489,
+        17702,
+        18923,
+        20874,
+        20952,
+        21387,
+        21762,
+        24922,
+        26786,
+        27082,
+        27296,
+        28175,
+        28304,
+        28982,
+        29611,
+        31903,
+        32474,
+        34201,
+        37258,
+        38463,
+        38876,
+        41768,
+        42250,
+        47931,
+        48401,
+        48568,
+        51048,
+        51561,
+        52125,
+        53719,
+        54099,
+        54282,
+        55802,
+        56608,
+        56978,
+        58814,
+        59777,
+        59785,
+        61490,
+        61976,
+        62498,
+        63114,
+        64471
+      ],
+      "estLevel": 65,
+      "alternative": true
+    }
+  ],
+  "gems": [
+    {
+      "id": "withering-presence",
+      "skill": "Withering Presence",
+      "supports": [
+        "Prolonged Duration II",
+        "Chaos Mastery"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": ""
+    },
+    {
+      "id": "contagion",
+      "skill": "Contagion",
+      "supports": [
+        "Magnified Area II",
+        "Unleash",
+        "Swift Affliction II",
+        "Rapid Casting II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": ""
+    },
+    {
+      "id": "radiance",
+      "skill": "Radiance",
+      "supports": [
+        "Scouring Flame",
+        "Swift Affliction II",
+        "Fire Mastery",
+        "Ignite III",
+        "Eternal Flame II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 33,
+      "note": ""
+    },
+    {
+      "id": "blasphemy",
+      "skill": "Blasphemy",
+      "supports": [
+        "Despair",
+        "Magnified Area II",
+        "Heightened Curse",
+        "Ritualistic Curse",
+        "Hex Bloom"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 33,
+      "note": ""
+    },
+    {
+      "id": "the-stars-answer",
+      "skill": "The Stars Answer",
+      "supports": [],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "raise-shield",
+      "skill": "Raise Shield",
+      "supports": [],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "blazing-glare",
+      "skill": "Blazing Glare",
+      "supports": [
+        "Magnified Area II",
+        "Elemental Focus",
+        "Cooldown Recovery II",
+        "Zenith II",
+        "Controlled Destruction"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "charged-slash",
+      "skill": "Charged Slash",
+      "supports": [
+        "Elemental Armament I",
+        "Chain I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "earthrend",
+      "skill": "Earthrend",
+      "supports": [
+        "Upheaval",
+        "Galvanising Blades I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "sand-scour",
+      "skill": "Sand Scour",
+      "supports": [
+        "Rage I",
+        "Rapid Attacks I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "frost-bomb",
+      "skill": "Frost Bomb",
+      "supports": [
+        "Potent Exposure"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "intimidate",
+      "skill": "Intimidate",
+      "supports": [],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "incinerate",
+      "skill": "Incinerate",
+      "supports": [
+        "Searing Flame III",
+        "Ignite III",
+        "Burgeon II",
+        "Considered Casting",
+        "Fire Attunement"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 33,
+      "note": "Leveling-Skill bis „Easy T15s“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "elemental-weakness",
+      "skill": "Elemental Weakness",
+      "supports": [
+        "Heightened Curse",
+        "Unleash",
+        "Magnified Area II",
+        "Prolonged Duration II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 33,
+      "note": "Leveling-Skill bis „Easy T15s“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "pounce",
+      "skill": "Pounce",
+      "supports": [
+        "Holy Descent"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": "Leveling-Skill bis „Mid Game“, danach nicht mehr im Setup des Guides."
+    }
+  ],
+  "gear": [
+    {
+      "slot": "body",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Rusted Cuirass: +40 to maximum Life, +16% to Cold Resistance, +11% to Lightning Resistance."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game",
+          "summary": "Ornate Plate: +31% to Fire Resistance, +187 to Armour, +32% of Armour also applies to Elemental Damage, 101% increased Armour, 60% reduced Poison Duration on you."
+        },
+        {
+          "id": "easy-t15s",
+          "label": "Easy T15s",
+          "summary": "Ornate Plate: +35% to Fire Resistance, +221 to Armour, 110% increased Armour, +37% of Armour also applies to Elemental Damage, 56% reduced Poison Duration on you, +47 to Spirit."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Abyssal Cuirass: +296 to Armour, 108% increased Armour, +32 to Strength, +40% to Cold Resistance, +42% of Armour also applies to Elemental Damage, +188 to maximum Life."
+        }
+      ]
+    },
+    {
+      "slot": "body",
+      "tiers": [
+        {
+          "id": "unique-blackbraid",
+          "label": "ab Act 3 - 6",
+          "summary": "Unique Blackbraid."
+        }
+      ],
+      "unique": "Blackbraid"
+    },
+    {
+      "slot": "helmet",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Rusted Greathelm: +10 to maximum Life, +6% to Cold Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "helmet",
+      "tiers": [
+        {
+          "id": "unique-radiant-grief",
+          "label": "ab Act 3 - 6",
+          "summary": "Unique Radiant Grief."
+        }
+      ],
+      "unique": "Radiant Grief"
+    },
+    {
+      "slot": "gloves",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Stocky Mitts: +30 to maximum Life, +11% to Cold Resistance, Adds 2 to 4 Physical Damage to Attacks."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game",
+          "summary": "Adherent Cuffs: +84 to Armour, +25 to maximum Energy Shield, +148 to maximum Life, +97 to maximum Mana, +39% to Cold Resistance, +40% to Lightning Resistance, +15 to Strength and Dexterity."
+        },
+        {
+          "id": "easy-t15s",
+          "label": "Easy T15s",
+          "summary": "Adherent Cuffs: +140 to maximum Life, +36% to Cold Resistance, +36% to Lightning Resistance, +69 to maximum Mana, +72 to Armour, +22 to maximum Energy Shield, +9 to Strength and Dexterity."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Ornate Mitts: 96% increased Armour, +136 to maximum Life, 15% increased Rarity of Items found, +43% to Cold Resistance, +42% to Lightning Resistance, +163 to Armour."
+        }
+      ]
+    },
+    {
+      "slot": "gloves",
+      "tiers": [
+        {
+          "id": "unique-candlemaker",
+          "label": "ab Act 3 - 6",
+          "summary": "Unique Candlemaker."
+        }
+      ],
+      "unique": "Candlemaker"
+    },
+    {
+      "slot": "boots",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Rough Greaves: +30 to maximum Life, +11% to Fire Resistance, 10% increased Movement Speed."
+        },
+        {
+          "id": "act-3-6",
+          "label": "Act 3 - 6",
+          "summary": "Monument Greaves: +11% to Lightning Resistance, 20% increased Movement Speed."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game bis Easy T15s",
+          "summary": "Bulwark Greaves: 30% increased Movement Speed, +158 to maximum Life, +21% to Lightning Resistance, 2.2 Life Regeneration per second, +178 to Stun Threshold, 69% increased Armour."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Tasalian Greaves: 51% reduced Shock duration on you, 35% increased Movement Speed, +159 to Armour, +32 to Strength, 92% increased Armour, +32% to Lightning Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "ringLeft",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Iron Ring: +20 to maximum Life, +11% to Cold Resistance, Adds 2 to 4 Physical Damage to Attacks."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game bis Easy T15s",
+          "summary": "Gold Ring: 32% increased Fire Damage, +109 to maximum Life, +123 to maximum Mana, +13 to all Attributes, 20% increased Mana Regeneration Rate, 15% increased Light Radius, +31% to Cold Resistance."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Prismatic Ring: 37% increased Fire Damage, +192 to Evasion Rating, +133 to maximum Life, +19% to Lightning Resistance, 22% increased Mana Regeneration Rate, 18% increased Light Radius, +30% to Fire Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "ringRight",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Ruby Ring: +20 to maximum Life, +11% to Fire Resistance, +11% to Lightning Resistance."
+        },
+        {
+          "id": "act-3-6",
+          "label": "Act 3 - 6",
+          "summary": "Ring."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Gold Ring: Adds 22 to 35 Cold damage to Attacks, 39% increased Fire Damage, +127 to maximum Life, +30% to Cold Resistance, 21% increased Mana Regeneration Rate, 18% increased Light Radius, +18% to Chaos Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "ringRight",
+      "tiers": [
+        {
+          "id": "unique-blackflame",
+          "label": "ab Mid Game",
+          "summary": "Unique Blackflame: 15% increased Mana Regeneration Rate, Ignite you inflict deals Chaos Damage instead of Fire Damage, 97% increased Ignite Magnitude, 60% reduced Ignite Duration on Enemies, Withered you inflict also increases Fire Hit Damage Taken, Withered does not expire on Enemies Ignited by you."
+        }
+      ],
+      "unique": "Blackflame"
+    },
+    {
+      "slot": "amulet",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Crimson Amulet: +30 to maximum Life, +11% to Cold Resistance, +9 to Strength."
+        },
+        {
+          "id": "act-3-6",
+          "label": "Act 3 - 6",
+          "summary": "Gold Amulet."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game",
+          "summary": "Lapis Amulet: +100 to maximum Life, +21% to Fire Resistance, +16% to Cold Resistance, 3% increased maximum Life, 13% of Damage taken Recouped as Life."
+        }
+      ]
+    },
+    {
+      "slot": "amulet",
+      "tiers": [
+        {
+          "id": "unique-fireflower",
+          "label": "ab Easy T15s",
+          "summary": "Unique Fireflower: 13% increased Rarity of Items found, +5 to Level of all Fire Skills, 32% increased Mana Regeneration Rate, Take 125 Fire Damage when you Ignite an Enemy."
+        }
+      ],
+      "unique": "Fireflower"
+    },
+    {
+      "slot": "belt",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Linen Belt: +40 to maximum Life, +11% to Fire Resistance, +16% to Cold Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "belt",
+      "tiers": [
+        {
+          "id": "unique-solerais-radiance",
+          "label": "ab Act 3 - 6",
+          "summary": "Unique Solerai's Radiance."
+        }
+      ],
+      "unique": "Solerai's Radiance"
+    },
+    {
+      "slot": "lifeFlask",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Medium Life Flask: 23% increased Charges gained."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game bis T16s",
+          "summary": "Ultimate Life Flask: 60% increased Amount Recovered, 49% increased Charges gained."
+        }
+      ]
+    },
+    {
+      "slot": "manaFlask",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "Act 1",
+          "summary": "Medium Mana Flask."
+        },
+        {
+          "id": "mid-game",
+          "label": "Mid Game bis T16s",
+          "summary": "Ultimate Mana Flask: Gains 0.20 Charges per Second, 44% increased Amount Recovered."
+        }
+      ]
+    },
+    {
+      "slot": "charm1",
+      "tiers": [
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Ruby Charm: Also grants 495 Guard, 49% increased Charges gained."
+        }
+      ]
+    },
+    {
+      "slot": "charm1",
+      "tiers": [
+        {
+          "id": "unique-forsaken-bangle",
+          "label": "ab Mid Game",
+          "summary": "Unique Forsaken Bangle: 16% increased Duration, 50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect."
+        }
+      ],
+      "unique": "Forsaken Bangle"
+    },
+    {
+      "slot": "charm2",
+      "tiers": [
+        {
+          "id": "mid-game",
+          "label": "Mid Game bis Easy T15s",
+          "summary": "Thawing Charm: Recover 88 Mana when Used, 25% increased Charges gained."
+        },
+        {
+          "id": "t16s",
+          "label": "T16s",
+          "summary": "Ruby Charm: Gains 0.25 Charges per Second, Recover 350 Life when Used."
+        }
+      ]
+    }
+  ],
+  "route": [
+    {
+      "act": 1,
+      "steps": [
+        {
+          "id": "a1-riverbank",
+          "text": "The Riverbank betreten",
+          "kind": "travel",
+          "areaId": "G1_1"
+        },
+        {
+          "id": "a1-miller",
+          "text": "The Bloated Miller besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-town",
+          "text": "Clearfell Encampment erreichen",
+          "kind": "travel",
+          "areaId": "G1_town"
+        },
+        {
+          "id": "a1-clearfell",
+          "text": "Clearfell betreten",
+          "kind": "travel",
+          "areaId": "G1_2"
+        },
+        {
+          "id": "a1-beira",
+          "text": "Beira of the Rotten Pack besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-cold",
+          "text": "Head of the Winter Wolf benutzen: +10 % Kälte-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a1-mud",
+          "text": "Mud Burrow betreten",
+          "kind": "travel",
+          "areaId": "G1_3"
+        },
+        {
+          "id": "a1-devourer",
+          "text": "The Devourer besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-grelwood",
+          "text": "The Grelwood betreten",
+          "kind": "travel",
+          "areaId": "G1_4"
+        },
+        {
+          "id": "a1-brambleghast",
+          "text": "The Brambleghast besiegen (Areagne, Forgotten Witch optional)",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-tangle",
+          "text": "The Grim Tangle betreten",
+          "kind": "travel",
+          "areaId": "G1_6"
+        },
+        {
+          "id": "a1-ervig",
+          "text": "Ervig, the Rotten Druid besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-vale",
+          "text": "The Red Vale betreten",
+          "kind": "travel",
+          "areaId": "G1_5"
+        },
+        {
+          "id": "a1-rust-king",
+          "text": "The Rust King besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-cemetery",
+          "text": "Cemetery of the Eternals betreten",
+          "kind": "travel",
+          "areaId": "G1_7"
+        },
+        {
+          "id": "a1-tomb",
+          "text": "Tomb of the Consort betreten",
+          "kind": "travel",
+          "areaId": "G1_9"
+        },
+        {
+          "id": "a1-asinia",
+          "text": "Asinia, the Praetor's Consort besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-mausoleum",
+          "text": "Mausoleum of the Praetor betreten",
+          "kind": "travel",
+          "areaId": "G1_8"
+        },
+        {
+          "id": "a1-draven",
+          "text": "Draven, the Eternal Praetor besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-hunting",
+          "text": "Hunting Grounds betreten",
+          "kind": "travel",
+          "areaId": "G1_11"
+        },
+        {
+          "id": "a1-crowbell",
+          "text": "The Crowbell besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-crowbell-points",
+          "text": "Belohnung für The Crowbell: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a1-farmlands",
+          "text": "Ogham Farmlands betreten",
+          "kind": "travel",
+          "areaId": "G1_13_1"
+        },
+        {
+          "id": "a1-lute-points",
+          "text": "Una's Lute zu Una in der Stadt bringen: Book of Specialisation, +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a1-village",
+          "text": "Ogham Village betreten",
+          "kind": "travel",
+          "areaId": "G1_13_2"
+        },
+        {
+          "id": "a1-executioner",
+          "text": "The Executioner besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-ramparts",
+          "text": "The Manor Ramparts betreten",
+          "kind": "travel",
+          "areaId": "G1_14"
+        },
+        {
+          "id": "a1-freythorn",
+          "text": "Freythorn betreten",
+          "kind": "travel",
+          "areaId": "G1_12"
+        },
+        {
+          "id": "a1-king-mists",
+          "text": "The King in the Mists besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-spirit",
+          "text": "Gembloom Skull benutzen: +30 Spirit",
+          "kind": "reward"
+        },
+        {
+          "id": "a1-manor",
+          "text": "Ogham Manor betreten",
+          "kind": "travel",
+          "areaId": "G1_15"
+        },
+        {
+          "id": "a1-candlemass",
+          "text": "Candlemass, the Living Rite besiegen (Count Geonor)",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-life",
+          "text": "Candlemass' Essence benutzen: +20 maximales Leben",
+          "kind": "reward"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "steps": [
+        {
+          "id": "a2-outskirts",
+          "text": "Vastiri Outskirts betreten",
+          "kind": "travel",
+          "areaId": "G2_1"
+        },
+        {
+          "id": "a2-rathbreaker",
+          "text": "Rathbreaker besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-town",
+          "text": "The Ardura Caravan erreichen",
+          "kind": "travel",
+          "areaId": "G2_town"
+        },
+        {
+          "id": "a2-quarry",
+          "text": "Mawdun Quarry betreten",
+          "kind": "travel",
+          "areaId": "G2_10_1"
+        },
+        {
+          "id": "a2-mine",
+          "text": "Mawdun Mine betreten",
+          "kind": "travel",
+          "areaId": "G2_10_2"
+        },
+        {
+          "id": "a2-rudja",
+          "text": "Rudja, the Dread Engineer besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-traitor",
+          "text": "Traitor's Passage betreten",
+          "kind": "travel",
+          "areaId": "G2_2"
+        },
+        {
+          "id": "a2-balbala",
+          "text": "Balbala, the Traitor besiegen; Balbala's Barya einsammeln (Ascendancy-Trial)",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-gates",
+          "text": "The Halani Gates betreten",
+          "kind": "travel",
+          "areaId": "G2_3"
+        },
+        {
+          "id": "a2-jamanra-king",
+          "text": "Jamanra, the Risen King besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-keth",
+          "text": "Keth betreten",
+          "kind": "travel",
+          "areaId": "G2_4_1"
+        },
+        {
+          "id": "a2-kabala",
+          "text": "Kabala, Constrictor Queen besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-kabala-points",
+          "text": "Belohnung für Kabala: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a2-lost-city",
+          "text": "The Lost City betreten",
+          "kind": "travel",
+          "areaId": "G2_4_2"
+        },
+        {
+          "id": "a2-shrines",
+          "text": "Buried Shrines betreten",
+          "kind": "travel",
+          "areaId": "G2_4_3"
+        },
+        {
+          "id": "a2-azarian",
+          "text": "Azarian, the Forsaken Son besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-badlands",
+          "text": "Mastodon Badlands betreten",
+          "kind": "travel",
+          "areaId": "G2_5_1"
+        },
+        {
+          "id": "a2-bone-pits",
+          "text": "The Bone Pits betreten",
+          "kind": "travel",
+          "areaId": "G2_5_2"
+        },
+        {
+          "id": "a2-iktab",
+          "text": "Iktab, the Deathlord und Ekbab, Ancient Steed besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-valley",
+          "text": "Valley of the Titans betreten",
+          "kind": "travel",
+          "areaId": "G2_6"
+        },
+        {
+          "id": "a2-ancient-vows",
+          "text": "Kabala- und Sun-Clan-Relikt am Altar abgeben (Ancient Vows)",
+          "kind": "quest"
+        },
+        {
+          "id": "a2-buff-ancient-vows",
+          "text": "Ancient Vows: „30 % increased Charm Charges gained“ wählen (+1 Charm-Slot)",
+          "kind": "buff"
+        },
+        {
+          "id": "a2-grotto",
+          "text": "The Titan Grotto betreten",
+          "kind": "travel",
+          "areaId": "G2_7"
+        },
+        {
+          "id": "a2-zalmarath",
+          "text": "Zalmarath, the Colossus besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-deshar",
+          "text": "Deshar betreten",
+          "kind": "travel",
+          "areaId": "G2_8"
+        },
+        {
+          "id": "a2-deshar-points",
+          "text": "Quest Tradition's Toll (Final Letter an Shambrin): Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a2-mourning",
+          "text": "Path of Mourning betreten",
+          "kind": "travel",
+          "areaId": "G2_9_1"
+        },
+        {
+          "id": "a2-spires",
+          "text": "The Spires of Deshar betreten",
+          "kind": "travel",
+          "areaId": "G2_9_2"
+        },
+        {
+          "id": "a2-tor-gul",
+          "text": "Tor Gul, the Defiler besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-lightning",
+          "text": "Sisters of Garukhan Shrine: +10 % Blitz-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a2-dreadnought",
+          "text": "Dreadnought betreten",
+          "kind": "travel",
+          "areaId": "G2_12"
+        },
+        {
+          "id": "a2-jamanra-abom",
+          "text": "Jamanra, the Abomination besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-sekhemas",
+          "text": "Trial of the Sekhemas: erster Aufstieg (Guide: Level 20–30)",
+          "kind": "travel",
+          "areaId": "G2_13"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "steps": [
+        {
+          "id": "a3-marsh",
+          "text": "Sandswept Marsh betreten",
+          "kind": "travel",
+          "areaId": "G3_1"
+        },
+        {
+          "id": "a3-rootdredge",
+          "text": "Rootdredge besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-town",
+          "text": "Ziggurat Encampment erreichen",
+          "kind": "travel",
+          "areaId": "G3_town"
+        },
+        {
+          "id": "a3-jungle",
+          "text": "Jungle Ruins betreten",
+          "kind": "travel",
+          "areaId": "G3_3"
+        },
+        {
+          "id": "a3-silverfist",
+          "text": "Mighty Silverfist besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-silverfist-points",
+          "text": "Belohnung für Mighty Silverfist: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a3-venom",
+          "text": "The Venom Crypts betreten",
+          "kind": "travel",
+          "areaId": "G3_4"
+        },
+        {
+          "id": "a3-slithering",
+          "text": "Quest The Slithering Dead: Corpse-snake Venom holen und Servi in der Stadt geben",
+          "kind": "quest"
+        },
+        {
+          "id": "a3-buff-slithering",
+          "text": "The Slithering Dead: Blue Vial wählen (25 % increased Mana Regeneration)",
+          "kind": "buff"
+        },
+        {
+          "id": "a3-wetlands",
+          "text": "Chimeral Wetlands betreten",
+          "kind": "travel",
+          "areaId": "G3_5"
+        },
+        {
+          "id": "a3-xyclucian",
+          "text": "Xyclucian, the Chimera besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-machinarium",
+          "text": "Jiquani's Machinarium betreten",
+          "kind": "travel",
+          "areaId": "G3_6_1"
+        },
+        {
+          "id": "a3-blackjaw",
+          "text": "Blackjaw, the Remnant besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-fire",
+          "text": "The Flame Core: +10 % Feuer-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a3-sanctum",
+          "text": "Jiquani's Sanctum betreten",
+          "kind": "travel",
+          "areaId": "G3_6_2"
+        },
+        {
+          "id": "a3-zicoatl",
+          "text": "Zicoatl, Warden of the Core besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-bog",
+          "text": "The Azak Bog betreten",
+          "kind": "travel",
+          "areaId": "G3_7"
+        },
+        {
+          "id": "a3-ignagduk",
+          "text": "Ignagduk, the Bog Witch besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-spirit",
+          "text": "Schädel von Ignagduk benutzen: +30 Spirit und ein Spirit-Gem",
+          "kind": "reward"
+        },
+        {
+          "id": "a3-drowned",
+          "text": "The Drowned City betreten",
+          "kind": "travel",
+          "areaId": "G3_8"
+        },
+        {
+          "id": "a3-vault",
+          "text": "The Molten Vault betreten",
+          "kind": "travel",
+          "areaId": "G3_9"
+        },
+        {
+          "id": "a3-mektul",
+          "text": "Mektul, the Forgemaster besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-filth",
+          "text": "Apex of Filth betreten",
+          "kind": "travel",
+          "areaId": "G3_11"
+        },
+        {
+          "id": "a3-queen-filth",
+          "text": "The Queen of Filth besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-kopec",
+          "text": "Temple of Kopec betreten",
+          "kind": "travel",
+          "areaId": "G3_12"
+        },
+        {
+          "id": "a3-ketzuli",
+          "text": "Ketzuli, High Priest of the Sun besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-utzaal",
+          "text": "Utzaal betreten",
+          "kind": "travel",
+          "areaId": "G3_14"
+        },
+        {
+          "id": "a3-viper",
+          "text": "Viper Napuatzi besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-aggorat",
+          "text": "Aggorat betreten",
+          "kind": "travel",
+          "areaId": "G3_16"
+        },
+        {
+          "id": "a3-aggorat-points",
+          "text": "Sacrificial Heart am Altar opfern: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a3-chambers",
+          "text": "The Black Chambers betreten",
+          "kind": "travel",
+          "areaId": "G3_17"
+        },
+        {
+          "id": "a3-doryani",
+          "text": "Doryani, Royal Thaumaturge besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "steps": [
+        {
+          "id": "a4-town",
+          "text": "Kingsmarch erreichen",
+          "kind": "travel",
+          "areaId": "G4_town"
+        },
+        {
+          "id": "a4-kin",
+          "text": "Isle of Kin betreten",
+          "kind": "travel",
+          "areaId": "G4_1_1"
+        },
+        {
+          "id": "a4-blind-beast",
+          "text": "The Blind Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-warrens",
+          "text": "Volcanic Warrens betreten",
+          "kind": "travel",
+          "areaId": "G4_1_2"
+        },
+        {
+          "id": "a4-krutog",
+          "text": "Krutog, Lord of Kin besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-kedge",
+          "text": "Kedge Bay betreten",
+          "kind": "travel",
+          "areaId": "G4_2_1"
+        },
+        {
+          "id": "a4-journeys-end",
+          "text": "Journey's End betreten",
+          "kind": "travel",
+          "areaId": "G4_2_2"
+        },
+        {
+          "id": "a4-hartlin",
+          "text": "Captain Hartlin besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-dark-mists",
+          "text": "Quest Dark Mists (Omniphobia) für Tujen abschließen",
+          "kind": "quest"
+        },
+        {
+          "id": "a4-tujen-points",
+          "text": "Belohnung von Tujen: +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a4-whakapanu",
+          "text": "Whakapanu Island betreten",
+          "kind": "travel",
+          "areaId": "G4_3_1"
+        },
+        {
+          "id": "a4-great-white",
+          "text": "The Great White One besiegen; Shark Fin zu Kaimana bringen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-caverns",
+          "text": "Singing Caverns betreten",
+          "kind": "travel",
+          "areaId": "G4_3_2"
+        },
+        {
+          "id": "a4-diamora",
+          "text": "Diamora, Song of Death besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-eye",
+          "text": "Eye of Hinekora betreten",
+          "kind": "travel",
+          "areaId": "G4_4_1"
+        },
+        {
+          "id": "a4-mana",
+          "text": "Silent Hall finden und Respekt zollen: +5 % maximales Mana (unsicher)",
+          "kind": "reward"
+        },
+        {
+          "id": "a4-halls",
+          "text": "Halls of the Dead betreten",
+          "kind": "travel",
+          "areaId": "G4_4_2"
+        },
+        {
+          "id": "a4-buff-halls",
+          "text": "Halls of the Dead: +5 % Feuer-, Blitz-, Kälte-Widerstand wählen",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-ancestors",
+          "text": "Trial of the Ancestors betreten",
+          "kind": "travel",
+          "areaId": "G4_4_3"
+        },
+        {
+          "id": "a4-yama",
+          "text": "Yama the White besiegen (unsicher)",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-ancestors-points",
+          "text": "Trial of the Ancestors: Belohnung von Navali nach dem Kampf gegen Yama the White: +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a4-prison",
+          "text": "Abandoned Prison betreten",
+          "kind": "travel",
+          "areaId": "G4_5_1"
+        },
+        {
+          "id": "a4-buff-justice",
+          "text": "Goddess of Justice: „30 % increased Life Recovered from Flasks“ wählen",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-solitary",
+          "text": "Solitary Confinement betreten",
+          "kind": "travel",
+          "areaId": "G4_5_2"
+        },
+        {
+          "id": "a4-prisoner",
+          "text": "The Prisoner besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-shrike",
+          "text": "Shrike Island betreten",
+          "kind": "travel",
+          "areaId": "G4_7"
+        },
+        {
+          "id": "a4-scourge",
+          "text": "Scourge of the Skies besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-arastas",
+          "text": "Arastas betreten",
+          "kind": "travel",
+          "areaId": "G4_8a"
+        },
+        {
+          "id": "a4-torvian",
+          "text": "Torvian, Hand of the Saviour besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-excavation",
+          "text": "The Excavation betreten",
+          "kind": "travel",
+          "areaId": "G4_10"
+        },
+        {
+          "id": "a4-benedictus",
+          "text": "Benedictus, First Herald of Utopia besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-ngakanu",
+          "text": "Ngakanu betreten",
+          "kind": "travel",
+          "areaId": "G4_11_1a"
+        },
+        {
+          "id": "a4-buff-tribal",
+          "text": "Tribal Medicine: Rakiata's Lesson wählen (Evasion zählt als Deflection Rating)",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-heart",
+          "text": "Heart of the Tribe betreten",
+          "kind": "travel",
+          "areaId": "G4_11_2"
+        },
+        {
+          "id": "a4-tavakai",
+          "text": "Tavakai, the Chieftain besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "steps": [
+        {
+          "id": "a5-harbour",
+          "text": "Oriath Harbour betreten",
+          "kind": "travel",
+          "areaId": "G5_1"
+        },
+        {
+          "id": "a5-odyg",
+          "text": "Odyg, the Watch Sergeant besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-town",
+          "text": "The Hideaway erreichen",
+          "kind": "travel",
+          "areaId": "G5_town"
+        },
+        {
+          "id": "a5-slums",
+          "text": "Slums of Theopolis betreten",
+          "kind": "travel",
+          "areaId": "G5_2"
+        },
+        {
+          "id": "a5-cisterns",
+          "text": "The Cisterns betreten",
+          "kind": "travel",
+          "areaId": "G5_3_1"
+        },
+        {
+          "id": "a5-vermin",
+          "text": "The Vermin Lord besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-life",
+          "text": "Quest Restoring the Supply (Mysterious Vial): +5 % maximales Leben",
+          "kind": "reward"
+        },
+        {
+          "id": "a5-plaza",
+          "text": "Plaza of Patrons betreten",
+          "kind": "travel",
+          "areaId": "G5_5"
+        },
+        {
+          "id": "a5-arena",
+          "text": "The Grand Arena betreten",
+          "kind": "travel",
+          "areaId": "G5_6"
+        },
+        {
+          "id": "a5-thrax",
+          "text": "Thrax, Cyclops of Trarthus besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-veronica-points",
+          "text": "Quest Dear Veronica: Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a5-pantheon",
+          "text": "Eternal Pantheon betreten",
+          "kind": "travel",
+          "areaId": "G5_7"
+        },
+        {
+          "id": "a5-tombs",
+          "text": "The Hallowed Tombs betreten",
+          "kind": "travel",
+          "areaId": "G5_8_1"
+        },
+        {
+          "id": "a5-crypt",
+          "text": "Blighted Crypt betreten",
+          "kind": "travel",
+          "areaId": "G5_8_2"
+        },
+        {
+          "id": "a5-heart-blight",
+          "text": "Heart of the Blight zerstören",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-spirit",
+          "text": "Gemcrust Skull benutzen (Quest The Blighted): +40 Spirit",
+          "kind": "reward"
+        },
+        {
+          "id": "a5-gardens",
+          "text": "Gardens of Cecilia betreten",
+          "kind": "travel",
+          "areaId": "G5_9"
+        },
+        {
+          "id": "a5-fallen",
+          "text": "Fallen Estates betreten",
+          "kind": "travel",
+          "areaId": "G5_10"
+        },
+        {
+          "id": "a5-estate",
+          "text": "Estate of the High Templar betreten",
+          "kind": "travel",
+          "areaId": "G5_11"
+        },
+        {
+          "id": "a5-siro",
+          "text": "Siro, the Tortured Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-den",
+          "text": "Den of Pleasure betreten",
+          "kind": "travel",
+          "areaId": "G5_4"
+        },
+        {
+          "id": "a5-armando",
+          "text": "Armando, the Showman besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-armando-points",
+          "text": "Quest Pleasure and Pain (Armandos Buch): Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a5-cradle",
+          "text": "Cradle of the Nine betreten",
+          "kind": "travel",
+          "areaId": "G5_13"
+        },
+        {
+          "id": "a5-paulius",
+          "text": "Paulius, Protector of the Nine besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-procession",
+          "text": "The Procession Hall betreten",
+          "kind": "travel",
+          "areaId": "G5_14"
+        },
+        {
+          "id": "a5-nero",
+          "text": "Nero, Pontifex of Utopia besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-terraces",
+          "text": "Noble Terraces betreten",
+          "kind": "travel",
+          "areaId": "G5_15"
+        },
+        {
+          "id": "a5-magnus",
+          "text": "Magnus, Gavel of the Saviour besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-square",
+          "text": "Square of the Saviour betreten",
+          "kind": "travel",
+          "areaId": "G5_16"
+        },
+        {
+          "id": "a5-lumerius",
+          "text": "Lumerius, the Saviour besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 6,
+      "steps": [
+        {
+          "id": "a6-town",
+          "text": "All That Remains erreichen",
+          "kind": "travel",
+          "areaId": "G6_town"
+        },
+        {
+          "id": "a6-expanse",
+          "text": "Corrupted Expanse betreten",
+          "kind": "travel",
+          "areaId": "G6_1"
+        },
+        {
+          "id": "a6-asala",
+          "text": "Asala's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_2"
+        },
+        {
+          "id": "a6-asala-boss",
+          "text": "Asala, the Divine Sekhema besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-doryani",
+          "text": "Doryani's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_3"
+        },
+        {
+          "id": "a6-doryani-boss",
+          "text": "Doryani, the Prodigium besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-tavakai",
+          "text": "Tavakai's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_4"
+        },
+        {
+          "id": "a6-tavakai-boss",
+          "text": "Tavakai, the Ngakuramakoi besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-oriana",
+          "text": "Oriana's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_5"
+        },
+        {
+          "id": "a6-oriana-boss",
+          "text": "Oriana, the Fractured besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-oriana-points",
+          "text": "Belohnung für Oriana: Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a6-domain",
+          "text": "Domain of the Beast betreten",
+          "kind": "travel",
+          "areaId": "G6_6_1"
+        },
+        {
+          "id": "a6-nexus",
+          "text": "Nexus of Nightmare betreten",
+          "kind": "travel",
+          "areaId": "G6_6_2"
+        },
+        {
+          "id": "a6-beast",
+          "text": "The Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-refuge-points",
+          "text": "The Ziggurat Refuge: mit Doryani sprechen, Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "buffs": [
+    {
+      "act": 2,
+      "name": "Valley of Titans",
+      "choice": "Ancient Vows",
+      "note": "30 % increased Charm Charges gained wählen."
+    },
+    {
+      "act": 3,
+      "name": "Ziggurat Encampment",
+      "choice": "The Slithering Dead",
+      "note": "Blue Vial nehmen (25 % increased Mana Regeneration)."
+    },
+    {
+      "act": 4,
+      "name": "Abandoned Prison",
+      "choice": "Goddess of Justice",
+      "note": "30 % increased Life Recovered from Flasks."
+    },
+    {
+      "act": 4,
+      "name": "Eye of Hinekora",
+      "choice": "Halls of the Dead",
+      "note": "+5 % Feuer-, Blitz- und Kälte-Widerstand."
+    }
+  ],
+  "attributeTargets": {
+    "str": 15,
+    "dex": 15,
+    "int": 65
+  },
+  "itemRules": {
+    "sellClasses": [
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Bows",
+      "Crossbows",
+      "Wands",
+      "Staves",
+      "Quarterstaves",
+      "Sceptres",
+      "Spears",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Flails",
+      "Daggers",
+      "Claws",
+      "One Hand Axes",
+      "Two Hand Axes",
+      "Shields",
+      "Bucklers",
+      "Quivers",
+      "Foci",
+      "Talismans"
+    ],
+    "classToSlot": {
+      "Body Armours": [
+        "body"
+      ],
+      "Helmets": [
+        "helmet"
+      ],
+      "Gloves": [
+        "gloves"
+      ],
+      "Boots": [
+        "boots"
+      ],
+      "Rings": [
+        "ringLeft",
+        "ringRight"
+      ],
+      "Amulets": [
+        "amulet"
+      ],
+      "Belts": [
+        "belt"
+      ],
+      "Life Flasks": [
+        "lifeFlask"
+      ],
+      "Mana Flasks": [
+        "manaFlask"
+      ],
+      "Charms": [
+        "charm1",
+        "charm2"
+      ],
+      "Jewels": [
+        "jewel"
+      ]
+    },
+    "slots": {
+      "weapon1": {
+        "weights": {},
+        "minimums": {},
+        "extraWeights": {
+          "spellLevels": 150,
+          "spellDamage": 1.5,
+          "castSpeed": 3,
+          "chaosSpellLevels": 150,
+          "chaosDamage": 1.5
+        }
+      },
+      "weapon2": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {}
+      },
+      "body": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "armour": 0.1,
+          "armourPct": 1.5,
+          "spirit": 1.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "armourToEle": 3
+        },
+        "defence": [
+          "armour"
+        ],
+        "bases": [
+          "Abyssal Cuirass"
+        ]
+      },
+      "helmet": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "armour": 0.1
+        },
+        "minimums": {},
+        "extraWeights": {
+          "evasionPct": 1.5
+        },
+        "defence": [
+          "armour"
+        ],
+        "bases": [
+          "Rusted Greathelm"
+        ]
+      },
+      "gloves": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "armour": 0.1,
+          "armourPct": 1.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "flatPhys": 4,
+          "energyShield": 0.8,
+          "mana": 0.3,
+          "rarity": 0.15
+        },
+        "defence": [
+          "armour"
+        ],
+        "bases": [
+          "Ornate Mitts"
+        ]
+      },
+      "boots": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "moveSpeed": 8,
+          "armourPct": 1.5,
+          "armour": 0.1
+        },
+        "minimums": {},
+        "extraWeights": {
+          "lifeRegen": 2,
+          "stunThreshold": 0.1
+        },
+        "defence": [
+          "armour"
+        ],
+        "mustHave": [
+          "moveSpeed"
+        ],
+        "bases": [
+          "Tasalian Greaves"
+        ]
+      },
+      "ringLeft": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.5,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "flatPhys": 4,
+          "fireDamage": 1.5,
+          "mana": 0.3,
+          "manaRegen": 0.3,
+          "evasion": 0.25,
+          "ailmentMagnitude": 1,
+          "flatCold": 3.5,
+          "lifePct": 6,
+          "lifeRecoup": 3,
+          "rarity": 0.15
+        },
+        "bases": [
+          "Prismatic Ring"
+        ]
+      },
+      "ringRight": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.5,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "manaRegen": 0.3,
+          "ailmentMagnitude": 1,
+          "flatCold": 3.5,
+          "fireDamage": 1.5,
+          "flatPhys": 4,
+          "mana": 0.3,
+          "evasion": 0.25,
+          "lifePct": 6,
+          "lifeRecoup": 3,
+          "rarity": 0.15
+        },
+        "bases": [
+          "Gold Ring"
+        ]
+      },
+      "amulet": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.5,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "lifePct": 6,
+          "lifeRecoup": 3,
+          "rarity": 0.15,
+          "manaRegen": 0.3,
+          "flatPhys": 4,
+          "fireDamage": 1.5,
+          "mana": 0.3,
+          "evasion": 0.25,
+          "ailmentMagnitude": 1,
+          "flatCold": 3.5
+        },
+        "bases": [
+          "Lapis Amulet"
+        ]
+      },
+      "belt": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {},
+        "bases": [
+          "Linen Belt"
+        ]
+      },
+      "jewel": {
+        "weights": {
+          "life": 1,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "lifePct": 6
+        }
+      }
+    },
+    "uniques": [
+      {
+        "name": "Blackbraid",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Radiant Grief",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Candlemaker",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Blackflame",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Fireflower",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Solerai's Radiance",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      },
+      {
+        "name": "Forsaken Bangle",
+        "verdict": "equip",
+        "note": "Unique aus dem Guide"
+      }
+    ],
+    "misc": [
+      {
+        "match": "\\bIron Rune$",
+        "verdict": "use",
+        "action": "in die Rüstung stecken (mehr Evasion/Energy Shield)"
+      },
+      {
+        "match": "^Soul Core of ",
+        "verdict": "use",
+        "action": "in einen freien Augment-Slot der Rüstung stecken"
+      },
+      {
+        "match": "\\bRune$",
+        "verdict": "use",
+        "action": "in einen freien Augment-Slot stecken (Widerstand auf Rüstung)"
+      },
+      {
+        "match": "^Orb of (Augmentation|Transmutation|Alchemy|Regal|Exalted|Chaos|Annulment)$",
+        "verdict": "keep",
+        "action": "zum Craften aufheben"
+      },
+      {
+        "match": "^Divine Orb$",
+        "verdict": "keep",
+        "action": "wertvoll, aufheben"
+      },
+      {
+        "match": "^(Scroll of Wisdom|Portal Scroll)$",
+        "verdict": "keep",
+        "action": "für Identifizieren/Portale aufheben"
+      }
+    ]
+  }
+}

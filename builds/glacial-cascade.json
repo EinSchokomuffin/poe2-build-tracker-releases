@@ -5,7 +5,14 @@
     "className": "Monk",
     "ascendancy": "Martial Artist",
     "source": "https://www.poe-vault.com/poe2/monk/martial-artist/glacial-cascade-leveling-guide",
-    "patch": "1.0"
+    "patch": "1.0",
+    "author": "Rynze",
+    "tags": [
+      "Nahkampf",
+      "Kälte",
+      "Evasion"
+    ],
+    "summary": "Mönch mit Glacial Cascade: Gegner einfrieren, dann mit dem letzten Stachel hart treffen. Ab Ende Akt 1 waffenlos mit Hollow Palm Technique, Evasion und Energy Shield als Verteidigung."
   },
   "ascendancyOrder": [
     20437,
@@ -2425,7 +2432,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2437,7 +2444,7 @@
           "shockMagnitude": 2,
           "freezeBuildup": 2,
           "stunThreshold": 0.05,
-          "deflection": 3,
+          "deflection": 1,
           "esRecharge": 0.3
         },
         "bases": [
@@ -2483,7 +2490,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2496,7 +2503,7 @@
           "freezeBuildup": 2,
           "stunThreshold": 0.05,
           "rarity": 0.15,
-          "deflection": 3,
+          "deflection": 1,
           "esRecharge": 0.3
         },
         "bases": [
@@ -2543,7 +2550,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2558,7 +2565,7 @@
           "rarity": 0.15,
           "lifeOnKill": 0.3,
           "manaOnKill": 0.3,
-          "deflection": 3,
+          "deflection": 1,
           "esRecharge": 0.3,
           "lifeOnHit": 3
         },
@@ -2605,7 +2612,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2618,7 +2625,7 @@
           "freezeBuildup": 2,
           "stunThreshold": 0.05,
           "rarity": 0.15,
-          "deflection": 3,
+          "deflection": 1,
           "esRecharge": 0.3
         },
         "bases": [
@@ -2665,7 +2672,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2712,7 +2719,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2761,7 +2768,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2810,7 +2817,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,
@@ -2850,7 +2857,7 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatChaos": 3,
-          "attackSpeed": 8,
+          "attackSpeed": 5,
           "eleDamage": 3,
           "coldDamage": 2,
           "lightningDamage": 1,

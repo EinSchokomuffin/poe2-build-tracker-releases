@@ -1,0 +1,2397 @@
+{
+  "meta": {
+    "id": "maxroll-the-dagger-shadow-leveling",
+    "name": "ZIGGYD's Dagger Assassin Shadow Beginner-Friendly Leveling Build",
+    "className": "Shadow",
+    "ascendancy": "Assassin",
+    "source": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+    "patch": "1.0",
+    "summary": "Assassin mit Shroud und Blade of Night. 6 Stufen von „ACT 1“ bis „Endgame: Endgame“, Verteidigung vor allem Evasion.",
+    "video": "https://www.youtube.com/watch?v=HKmlGaMmOmQ",
+    "author": "ziggyd",
+    "tags": [
+      "Zauber",
+      "Feuer",
+      "Kälte",
+      "Evasion"
+    ]
+  },
+  "ascendancyOrder": [],
+  "treeStages": [
+    {
+      "id": "act-1",
+      "label": "ACT 1",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        7576,
+        10364,
+        11312,
+        12925,
+        24647,
+        25344,
+        30634,
+        32545,
+        33866,
+        34233,
+        36479,
+        36778,
+        42857,
+        49220,
+        56045,
+        61196
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        24647,
+        56045,
+        61196
+      ],
+      "estLevel": 1
+    },
+    {
+      "id": "act-2",
+      "label": "ACT 2",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        1420,
+        7054,
+        7576,
+        10364,
+        11312,
+        11604,
+        12398,
+        12799,
+        12925,
+        15829,
+        17088,
+        21142,
+        24647,
+        25344,
+        25971,
+        29408,
+        30634,
+        31288,
+        31888,
+        32545,
+        33866,
+        34233,
+        34300,
+        36479,
+        36778,
+        37691,
+        42750,
+        42857,
+        43691,
+        46146,
+        49159,
+        49220,
+        50635,
+        55829,
+        56045,
+        56453,
+        61196,
+        63064,
+        63365
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        11604,
+        17088,
+        24647,
+        43691,
+        56045,
+        61196
+      ],
+      "estLevel": 16
+    },
+    {
+      "id": "act-3",
+      "label": "ACT 3",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        535,
+        1420,
+        4346,
+        7054,
+        7344,
+        7576,
+        10364,
+        10451,
+        11312,
+        11604,
+        12080,
+        12398,
+        12799,
+        12925,
+        13724,
+        15829,
+        16387,
+        16705,
+        17088,
+        20236,
+        20445,
+        20677,
+        21142,
+        24647,
+        25226,
+        25344,
+        25971,
+        29408,
+        30634,
+        31288,
+        31888,
+        32545,
+        33866,
+        34233,
+        34300,
+        34621,
+        35965,
+        36479,
+        36778,
+        37691,
+        40007,
+        42750,
+        42857,
+        43691,
+        46146,
+        49159,
+        49220,
+        49819,
+        50635,
+        51741,
+        55829,
+        56045,
+        56453,
+        58182,
+        61196,
+        63064,
+        63282,
+        63365
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        11604,
+        16387,
+        16705,
+        17088,
+        24647,
+        43691,
+        51741,
+        56045,
+        61196
+      ],
+      "estLevel": 33
+    },
+    {
+      "id": "act-4",
+      "label": "ACT 4",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        162,
+        535,
+        1420,
+        4346,
+        7054,
+        7344,
+        7576,
+        10364,
+        10451,
+        11312,
+        11604,
+        12080,
+        12398,
+        12799,
+        12925,
+        13724,
+        14715,
+        15829,
+        16387,
+        16705,
+        17088,
+        20236,
+        20445,
+        20677,
+        21142,
+        24647,
+        25070,
+        25226,
+        25344,
+        25361,
+        25971,
+        29408,
+        30634,
+        31288,
+        31765,
+        31840,
+        31888,
+        32545,
+        32903,
+        33866,
+        34233,
+        34300,
+        34621,
+        35965,
+        36479,
+        36778,
+        37691,
+        40007,
+        42750,
+        42857,
+        43691,
+        46146,
+        47569,
+        49159,
+        49220,
+        49819,
+        50587,
+        50635,
+        51741,
+        55829,
+        56045,
+        56453,
+        57821,
+        58182,
+        60184,
+        61196,
+        63064,
+        63084,
+        63282,
+        63365
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        11604,
+        16387,
+        16705,
+        17088,
+        24647,
+        31765,
+        43691,
+        51741,
+        56045,
+        57821,
+        61196
+      ],
+      "estLevel": 46
+    },
+    {
+      "id": "act-5",
+      "label": "ACT 5+",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        162,
+        535,
+        632,
+        722,
+        1053,
+        1420,
+        3419,
+        4346,
+        5207,
+        7054,
+        7207,
+        7344,
+        7576,
+        10364,
+        10451,
+        11312,
+        11604,
+        12080,
+        12398,
+        12799,
+        12925,
+        13724,
+        14715,
+        15829,
+        16387,
+        16705,
+        17088,
+        19206,
+        20236,
+        20429,
+        20445,
+        20677,
+        21142,
+        24647,
+        24958,
+        25070,
+        25226,
+        25344,
+        25361,
+        25971,
+        28797,
+        29408,
+        30634,
+        31288,
+        31765,
+        31840,
+        31888,
+        32183,
+        32545,
+        32903,
+        33463,
+        33866,
+        34233,
+        34300,
+        34621,
+        35755,
+        35965,
+        36479,
+        36778,
+        37691,
+        40007,
+        41877,
+        42750,
+        42857,
+        43404,
+        43691,
+        46146,
+        46442,
+        47569,
+        49159,
+        49220,
+        49819,
+        49996,
+        50587,
+        50635,
+        51741,
+        53065,
+        54058,
+        55829,
+        56045,
+        56366,
+        56453,
+        57821,
+        58182,
+        60184,
+        61196,
+        62001,
+        63064,
+        63084,
+        63282,
+        63365
+      ],
+      "weaponSet1": [],
+      "weaponSet2": [],
+      "attributeNodes": [
+        722,
+        11604,
+        16387,
+        16705,
+        17088,
+        24647,
+        24958,
+        31765,
+        32183,
+        33463,
+        41877,
+        43691,
+        49996,
+        51741,
+        56045,
+        57821,
+        61196
+      ],
+      "estLevel": 54
+    },
+    {
+      "id": "endgame-endgame",
+      "label": "Endgame: Endgame",
+      "link": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide",
+      "nodes": [
+        162,
+        535,
+        1053,
+        1420,
+        4346,
+        5207,
+        7054,
+        7207,
+        7294,
+        7576,
+        8246,
+        10364,
+        11252,
+        11312,
+        11604,
+        12253,
+        12799,
+        13724,
+        14262,
+        14725,
+        15829,
+        16109,
+        16387,
+        16705,
+        17088,
+        17246,
+        18314,
+        18357,
+        19206,
+        20236,
+        20677,
+        21142,
+        21336,
+        21945,
+        24647,
+        24958,
+        25070,
+        25344,
+        25361,
+        25809,
+        25971,
+        26034,
+        26556,
+        27513,
+        28371,
+        29408,
+        29527,
+        30634,
+        31288,
+        31765,
+        31840,
+        31888,
+        32183,
+        32443,
+        32545,
+        32671,
+        32683,
+        32903,
+        33463,
+        33866,
+        34233,
+        34300,
+        34324,
+        34621,
+        34814,
+        36352,
+        37026,
+        37691,
+        37742,
+        39307,
+        39911,
+        40007,
+        41017,
+        41877,
+        42078,
+        42750,
+        42805,
+        42857,
+        43404,
+        43691,
+        45012,
+        46146,
+        46442,
+        47569,
+        47976,
+        49159,
+        49220,
+        49356,
+        49996,
+        50587,
+        50635,
+        51741,
+        53065,
+        53149,
+        53150,
+        55829,
+        56045,
+        56453,
+        56838,
+        57821,
+        58389,
+        58593,
+        59538,
+        59657,
+        60184,
+        60239,
+        60560,
+        61196,
+        62984,
+        63064,
+        63084,
+        63282,
+        64462
+      ],
+      "weaponSet1": [
+        10011,
+        11836,
+        11871,
+        12398,
+        27955,
+        28441,
+        32721,
+        38342,
+        44914,
+        51477,
+        53471,
+        61718
+      ],
+      "weaponSet2": [
+        13890,
+        24883,
+        26211,
+        26572,
+        37548,
+        39128,
+        44573,
+        47514,
+        54545,
+        55377,
+        63365,
+        65498
+      ],
+      "attributeNodes": [
+        11604,
+        12253,
+        14262,
+        16387,
+        16705,
+        17088,
+        24647,
+        24958,
+        31765,
+        32183,
+        33463,
+        41017,
+        41877,
+        43691,
+        47976,
+        49996,
+        51741,
+        56045,
+        57821,
+        59538,
+        61196
+      ],
+      "estLevel": 65
+    }
+  ],
+  "gems": [
+    {
+      "id": "shroud",
+      "skill": "Shroud",
+      "supports": [
+        "Beguiling Shades",
+        "Conceal",
+        "Cooldown Recovery II",
+        "Magnified Area II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": ""
+    },
+    {
+      "id": "blade-of-night",
+      "skill": "Blade of Night",
+      "supports": [
+        "Ancestral Call II",
+        "Rapid Attacks II",
+        "Close Combat II",
+        "Momentum",
+        "Brutality II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": ""
+    },
+    {
+      "id": "jagged-edge",
+      "skill": "Jagged Edge",
+      "supports": [
+        "Clarity I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": ""
+    },
+    {
+      "id": "shadow-extraction",
+      "skill": "Shadow Extraction",
+      "supports": [
+        "Ancestral Call II",
+        "Rapid Attacks II",
+        "Close Combat II",
+        "Magnified Area II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 16,
+      "note": ""
+    },
+    {
+      "id": "into-the-shadows",
+      "skill": "Into The Shadows",
+      "supports": [
+        "Cooldown Recovery II",
+        "Conceal",
+        "Prolonged Duration II",
+        "Magnified Area II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 16,
+      "note": ""
+    },
+    {
+      "id": "shadow-assault",
+      "skill": "Shadow Assault",
+      "supports": [
+        "Impale",
+        "Rapid Attacks II",
+        "Close Combat II",
+        "Brutality II",
+        "Heavy Swing"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 46,
+      "note": ""
+    },
+    {
+      "id": "eclipse",
+      "skill": "Eclipse",
+      "supports": [
+        "Glorious Carnage",
+        "Rapid Casting II",
+        "Reprieve"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 46,
+      "note": ""
+    },
+    {
+      "id": "ghost-dance",
+      "skill": "Ghost Dance",
+      "supports": [
+        "Cooldown Recovery II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "cloak-of-darkness",
+      "skill": "Cloak of Darkness",
+      "supports": [],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "siege-of-sands",
+      "skill": "Siege of Sands",
+      "supports": [
+        "Meginord's Pride",
+        "Rapid Attacks II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": ""
+    },
+    {
+      "id": "sandblast",
+      "skill": "Sandblast",
+      "supports": [
+        "Prolonged Duration II",
+        "Eroding Sands",
+        "Excision",
+        "Culling Strike II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 65,
+      "note": "Der Guide nennt auch SupportGemBreakPosture; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
+    },
+    {
+      "id": "viper-strike",
+      "skill": "Viper Strike",
+      "supports": [
+        "Vampirism",
+        "Concentrated Area",
+        "Corrosion"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „ACT 4“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "ethereal-knives",
+      "skill": "Ethereal Knives",
+      "supports": [
+        "Brutality II",
+        "Ricochet II",
+        "Chain III"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „ACT 5+“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "shrapnel-trap",
+      "skill": "Shrapnel Trap",
+      "supports": [
+        "Brutality II",
+        "Rearm I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „ACT 5+“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "freezing-trap",
+      "skill": "Freezing Trap",
+      "supports": [
+        "Ice Bite I",
+        "Elemental Armament II"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "whispers-of-the-damned",
+      "skill": "Whispers of the Damned",
+      "supports": [
+        "Magnified Area I"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 1,
+      "note": "Leveling-Skill bis „ACT 5+“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "electrocution-trap",
+      "skill": "Electrocution Trap",
+      "supports": [
+        "Elemental Armament II",
+        "Innervate"
+      ],
+      "weaponSet": "both",
+      "fromLevel": 33,
+      "note": "Leveling-Skill bis „ACT 3“, danach nicht mehr im Setup des Guides."
+    },
+    {
+      "id": "grim-bargain",
+      "skill": "Grim Bargain",
+      "supports": [],
+      "weaponSet": "both",
+      "fromLevel": 54,
+      "note": "Leveling-Skill bis „ACT 5+“, danach nicht mehr im Setup des Guides."
+    }
+  ],
+  "gear": [
+    {
+      "slot": "weapon1",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: Adds 2 to 5 Physical Damage, 7% increased Attack Speed."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: 64% increased Physical Damage, Adds 6 to 11 Physical Damage, 10% increased Attack Speed."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Cataclysm Scalpel: 117% increased Physical Damage, Adds 16 to 36 Physical Damage, +3 to Level of all Melee Skills, Leeches 769% of Physical Damage as Mana, +7 to Maximum Darkness."
+        }
+      ]
+    },
+    {
+      "slot": "weapon2",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: Adds 2 to 5 Physical Damage, 16% increased Critical Hit Chance."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: 64% increased Physical Damage, Adds 6 to 11 Physical Damage, 10% increased Attack Speed, Gain 5 Mana per enemy killed."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Rage Stinger: 60% increased Physical Damage, +147 to Accuracy Rating, Adds 10 to 24 Physical Damage, 91% increased Physical Damage, 30% reduced Attribute Requirements, Gain 15 Mana per enemy killed, +7 to Maximum Darkness."
+        }
+      ]
+    },
+    {
+      "slot": "body",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: +19 to maximum Life, +10% to Fire Resistance."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: +29 to maximum Life, +10% to Lightning Resistance, +10% to Cold Resistance, +15% to Fire Resistance."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Gale Shroud: +245 to maximum Life, +51 to Spirit, 83% increased Evasion and Energy Shield, +40% to Lightning Resistance, +27% to Fire Resistance, +11% to Chaos Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "helmet",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: +19 to maximum Life, +8 to Intelligence."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: +29 to maximum Life, 14% increased Critical Hit Chance, +15% to Fire Resistance, +10% to Cold Resistance."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Honour Visage: 90% increased Evasion and Energy Shield, +94 to maximum Life, +11 to maximum Mana, +30% to Fire Resistance, +16% to Lightning Resistance, +17% to Cold Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "gloves",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: Adds 2 to 3 Physical Damage to Attacks, +1 to Level of all Melee Skills."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: Adds 3 to 6 Physical Damage to Attacks, Adds 1 to 1 Lightning damage to Attacks, +29 to maximum Life, +1 to Level of all Melee Skills, 7% increased Attack Speed, Gain 2 Life per Enemy Hit with Attacks."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Gale Touch: 68% increased Evasion and Energy Shield, +140 to maximum Life, Adds 12 to 27 Physical Damage to Attacks, Gain 5 Life per Enemy Hit with Attacks, Leech 685% of Physical Attack Damage as Mana, 24% increased Critical Hit Chance."
+        }
+      ]
+    },
+    {
+      "slot": "boots",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: 10% increased Movement Speed, +10% to Cold Resistance."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: 10% increased Movement Speed, +29 to maximum Life, +10% to Lightning Resistance, +10% to Cold Resistance, +15% to Fire Resistance."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Gloom Span: +88 to maximum Mana, 30% increased Movement Speed, +139 to maximum Life, +29 to Intelligence, +26% to Chaos Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "ringLeft",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: Adds 2 to 3 Physical Damage to Attacks, +10% to Lightning Resistance."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: Adds 3 to 6 Physical Damage to Attacks, Adds 1 to 1 Lightning damage to Attacks, +5% to all Elemental Resistances, +7 to all Attributes."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Damnation Twirl: Adds 7 to 17 Physical Damage to Attacks, +109 to maximum Life, 34% increased Cold Damage, +28 to Strength, +35% to Fire Resistance, +38% to Cold Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "ringRight",
+      "tiers": [
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: Adds 3 to 6 Physical Damage to Attacks, Adds 1 to 1 Lightning damage to Attacks, +5% to all Elemental Resistances, +7 to all Attributes."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Glyph Grip: Adds 13 to 23 Physical Damage to Attacks, Adds 20 to 33 Fire damage to Attacks, +144 to Evasion Rating, +27 to Strength, Leech 567% of Physical Attack Damage as Mana, +27% to Cold Resistance."
+        }
+      ]
+    },
+    {
+      "slot": "amulet",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: +19 to maximum Life, +1 to Level of all Melee Skills."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: +29 to maximum Life, 14% increased Critical Hit Chance, +5% to all Elemental Resistances, +7 to all Attributes."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Phoenix Choker: +122 to maximum Life, +76 to maximum Energy Shield, +21 to all Attributes, +42% to Cold Resistance, +15% to all Elemental Resistances, 37% increased Spell Damage."
+        }
+      ]
+    },
+    {
+      "slot": "belt",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1",
+          "summary": "Rare: +19 to maximum Life, +8 to Strength."
+        },
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis ACT 5+",
+          "summary": "Rare: +29 to maximum Life, +15% to Fire Resistance, +10% to Lightning Resistance, +10% to Cold Resistance, +20 to maximum Energy Shield."
+        },
+        {
+          "id": "endgame-endgame",
+          "label": "Endgame: Endgame",
+          "summary": "Spirit Cord: +108 to maximum Mana, 29% increased Flask Mana Recovery rate, +29 to Strength, +36% to Lightning Resistance, +172 to maximum Life."
+        }
+      ]
+    },
+    {
+      "slot": "lifeFlask",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1 bis Endgame: Endgame",
+          "summary": "Rare."
+        }
+      ]
+    },
+    {
+      "slot": "manaFlask",
+      "tiers": [
+        {
+          "id": "act-1",
+          "label": "ACT 1 bis Endgame: Endgame",
+          "summary": "Rare."
+        }
+      ]
+    },
+    {
+      "slot": "charm1",
+      "tiers": [
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis Endgame: Endgame",
+          "summary": "Rare."
+        }
+      ]
+    },
+    {
+      "slot": "charm2",
+      "tiers": [
+        {
+          "id": "act-2",
+          "label": "ACT 2 bis Endgame: Endgame",
+          "summary": "Rare."
+        }
+      ]
+    }
+  ],
+  "route": [
+    {
+      "act": 1,
+      "steps": [
+        {
+          "id": "a1-riverbank",
+          "text": "The Riverbank betreten",
+          "kind": "travel",
+          "areaId": "G1_1"
+        },
+        {
+          "id": "a1-miller",
+          "text": "The Bloated Miller besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-town",
+          "text": "Clearfell Encampment erreichen",
+          "kind": "travel",
+          "areaId": "G1_town"
+        },
+        {
+          "id": "a1-clearfell",
+          "text": "Clearfell betreten",
+          "kind": "travel",
+          "areaId": "G1_2"
+        },
+        {
+          "id": "a1-beira",
+          "text": "Beira of the Rotten Pack besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-cold",
+          "text": "Head of the Winter Wolf benutzen: +10 % Kälte-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a1-mud",
+          "text": "Mud Burrow betreten",
+          "kind": "travel",
+          "areaId": "G1_3"
+        },
+        {
+          "id": "a1-devourer",
+          "text": "The Devourer besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-grelwood",
+          "text": "The Grelwood betreten",
+          "kind": "travel",
+          "areaId": "G1_4"
+        },
+        {
+          "id": "a1-brambleghast",
+          "text": "The Brambleghast besiegen (Areagne, Forgotten Witch optional)",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-tangle",
+          "text": "The Grim Tangle betreten",
+          "kind": "travel",
+          "areaId": "G1_6"
+        },
+        {
+          "id": "a1-ervig",
+          "text": "Ervig, the Rotten Druid besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-vale",
+          "text": "The Red Vale betreten",
+          "kind": "travel",
+          "areaId": "G1_5"
+        },
+        {
+          "id": "a1-rust-king",
+          "text": "The Rust King besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-cemetery",
+          "text": "Cemetery of the Eternals betreten",
+          "kind": "travel",
+          "areaId": "G1_7"
+        },
+        {
+          "id": "a1-tomb",
+          "text": "Tomb of the Consort betreten",
+          "kind": "travel",
+          "areaId": "G1_9"
+        },
+        {
+          "id": "a1-asinia",
+          "text": "Asinia, the Praetor's Consort besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-mausoleum",
+          "text": "Mausoleum of the Praetor betreten",
+          "kind": "travel",
+          "areaId": "G1_8"
+        },
+        {
+          "id": "a1-draven",
+          "text": "Draven, the Eternal Praetor besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-hunting",
+          "text": "Hunting Grounds betreten",
+          "kind": "travel",
+          "areaId": "G1_11"
+        },
+        {
+          "id": "a1-crowbell",
+          "text": "The Crowbell besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-crowbell-points",
+          "text": "Belohnung für The Crowbell: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a1-farmlands",
+          "text": "Ogham Farmlands betreten",
+          "kind": "travel",
+          "areaId": "G1_13_1"
+        },
+        {
+          "id": "a1-lute-points",
+          "text": "Una's Lute zu Una in der Stadt bringen: Book of Specialisation, +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a1-village",
+          "text": "Ogham Village betreten",
+          "kind": "travel",
+          "areaId": "G1_13_2"
+        },
+        {
+          "id": "a1-executioner",
+          "text": "The Executioner besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-ramparts",
+          "text": "The Manor Ramparts betreten",
+          "kind": "travel",
+          "areaId": "G1_14"
+        },
+        {
+          "id": "a1-freythorn",
+          "text": "Freythorn betreten",
+          "kind": "travel",
+          "areaId": "G1_12"
+        },
+        {
+          "id": "a1-king-mists",
+          "text": "The King in the Mists besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-spirit",
+          "text": "Gembloom Skull benutzen: +30 Spirit",
+          "kind": "reward"
+        },
+        {
+          "id": "a1-manor",
+          "text": "Ogham Manor betreten",
+          "kind": "travel",
+          "areaId": "G1_15"
+        },
+        {
+          "id": "a1-candlemass",
+          "text": "Candlemass, the Living Rite besiegen (Count Geonor)",
+          "kind": "boss"
+        },
+        {
+          "id": "a1-life",
+          "text": "Candlemass' Essence benutzen: +20 maximales Leben",
+          "kind": "reward"
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "steps": [
+        {
+          "id": "a2-outskirts",
+          "text": "Vastiri Outskirts betreten",
+          "kind": "travel",
+          "areaId": "G2_1"
+        },
+        {
+          "id": "a2-rathbreaker",
+          "text": "Rathbreaker besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-town",
+          "text": "The Ardura Caravan erreichen",
+          "kind": "travel",
+          "areaId": "G2_town"
+        },
+        {
+          "id": "a2-quarry",
+          "text": "Mawdun Quarry betreten",
+          "kind": "travel",
+          "areaId": "G2_10_1"
+        },
+        {
+          "id": "a2-mine",
+          "text": "Mawdun Mine betreten",
+          "kind": "travel",
+          "areaId": "G2_10_2"
+        },
+        {
+          "id": "a2-rudja",
+          "text": "Rudja, the Dread Engineer besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-traitor",
+          "text": "Traitor's Passage betreten",
+          "kind": "travel",
+          "areaId": "G2_2"
+        },
+        {
+          "id": "a2-balbala",
+          "text": "Balbala, the Traitor besiegen; Balbala's Barya einsammeln (Ascendancy-Trial)",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-gates",
+          "text": "The Halani Gates betreten",
+          "kind": "travel",
+          "areaId": "G2_3"
+        },
+        {
+          "id": "a2-jamanra-king",
+          "text": "Jamanra, the Risen King besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-keth",
+          "text": "Keth betreten",
+          "kind": "travel",
+          "areaId": "G2_4_1"
+        },
+        {
+          "id": "a2-kabala",
+          "text": "Kabala, Constrictor Queen besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-kabala-points",
+          "text": "Belohnung für Kabala: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a2-lost-city",
+          "text": "The Lost City betreten",
+          "kind": "travel",
+          "areaId": "G2_4_2"
+        },
+        {
+          "id": "a2-shrines",
+          "text": "Buried Shrines betreten",
+          "kind": "travel",
+          "areaId": "G2_4_3"
+        },
+        {
+          "id": "a2-azarian",
+          "text": "Azarian, the Forsaken Son besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-badlands",
+          "text": "Mastodon Badlands betreten",
+          "kind": "travel",
+          "areaId": "G2_5_1"
+        },
+        {
+          "id": "a2-bone-pits",
+          "text": "The Bone Pits betreten",
+          "kind": "travel",
+          "areaId": "G2_5_2"
+        },
+        {
+          "id": "a2-iktab",
+          "text": "Iktab, the Deathlord und Ekbab, Ancient Steed besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-valley",
+          "text": "Valley of the Titans betreten",
+          "kind": "travel",
+          "areaId": "G2_6"
+        },
+        {
+          "id": "a2-ancient-vows",
+          "text": "Kabala- und Sun-Clan-Relikt am Altar abgeben (Ancient Vows)",
+          "kind": "quest"
+        },
+        {
+          "id": "a2-buff-ancient-vows",
+          "text": "Ancient Vows: „30 % increased Charm Charges gained“ wählen (+1 Charm-Slot)",
+          "kind": "buff"
+        },
+        {
+          "id": "a2-grotto",
+          "text": "The Titan Grotto betreten",
+          "kind": "travel",
+          "areaId": "G2_7"
+        },
+        {
+          "id": "a2-zalmarath",
+          "text": "Zalmarath, the Colossus besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-deshar",
+          "text": "Deshar betreten",
+          "kind": "travel",
+          "areaId": "G2_8"
+        },
+        {
+          "id": "a2-deshar-points",
+          "text": "Quest Tradition's Toll (Final Letter an Shambrin): Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a2-mourning",
+          "text": "Path of Mourning betreten",
+          "kind": "travel",
+          "areaId": "G2_9_1"
+        },
+        {
+          "id": "a2-spires",
+          "text": "The Spires of Deshar betreten",
+          "kind": "travel",
+          "areaId": "G2_9_2"
+        },
+        {
+          "id": "a2-tor-gul",
+          "text": "Tor Gul, the Defiler besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-lightning",
+          "text": "Sisters of Garukhan Shrine: +10 % Blitz-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a2-dreadnought",
+          "text": "Dreadnought betreten",
+          "kind": "travel",
+          "areaId": "G2_12"
+        },
+        {
+          "id": "a2-jamanra-abom",
+          "text": "Jamanra, the Abomination besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a2-sekhemas",
+          "text": "Trial of the Sekhemas: erster Aufstieg (Guide: Level 20–30)",
+          "kind": "travel",
+          "areaId": "G2_13"
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "steps": [
+        {
+          "id": "a3-marsh",
+          "text": "Sandswept Marsh betreten",
+          "kind": "travel",
+          "areaId": "G3_1"
+        },
+        {
+          "id": "a3-rootdredge",
+          "text": "Rootdredge besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-town",
+          "text": "Ziggurat Encampment erreichen",
+          "kind": "travel",
+          "areaId": "G3_town"
+        },
+        {
+          "id": "a3-jungle",
+          "text": "Jungle Ruins betreten",
+          "kind": "travel",
+          "areaId": "G3_3"
+        },
+        {
+          "id": "a3-silverfist",
+          "text": "Mighty Silverfist besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-silverfist-points",
+          "text": "Belohnung für Mighty Silverfist: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a3-venom",
+          "text": "The Venom Crypts betreten",
+          "kind": "travel",
+          "areaId": "G3_4"
+        },
+        {
+          "id": "a3-slithering",
+          "text": "Quest The Slithering Dead: Corpse-snake Venom holen und Servi in der Stadt geben",
+          "kind": "quest"
+        },
+        {
+          "id": "a3-buff-slithering",
+          "text": "The Slithering Dead: Blue Vial wählen (25 % increased Mana Regeneration)",
+          "kind": "buff"
+        },
+        {
+          "id": "a3-wetlands",
+          "text": "Chimeral Wetlands betreten",
+          "kind": "travel",
+          "areaId": "G3_5"
+        },
+        {
+          "id": "a3-xyclucian",
+          "text": "Xyclucian, the Chimera besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-machinarium",
+          "text": "Jiquani's Machinarium betreten",
+          "kind": "travel",
+          "areaId": "G3_6_1"
+        },
+        {
+          "id": "a3-blackjaw",
+          "text": "Blackjaw, the Remnant besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-fire",
+          "text": "The Flame Core: +10 % Feuer-Widerstand",
+          "kind": "reward"
+        },
+        {
+          "id": "a3-sanctum",
+          "text": "Jiquani's Sanctum betreten",
+          "kind": "travel",
+          "areaId": "G3_6_2"
+        },
+        {
+          "id": "a3-zicoatl",
+          "text": "Zicoatl, Warden of the Core besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-bog",
+          "text": "The Azak Bog betreten",
+          "kind": "travel",
+          "areaId": "G3_7"
+        },
+        {
+          "id": "a3-ignagduk",
+          "text": "Ignagduk, the Bog Witch besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-spirit",
+          "text": "Schädel von Ignagduk benutzen: +30 Spirit und ein Spirit-Gem",
+          "kind": "reward"
+        },
+        {
+          "id": "a3-drowned",
+          "text": "The Drowned City betreten",
+          "kind": "travel",
+          "areaId": "G3_8"
+        },
+        {
+          "id": "a3-vault",
+          "text": "The Molten Vault betreten",
+          "kind": "travel",
+          "areaId": "G3_9"
+        },
+        {
+          "id": "a3-mektul",
+          "text": "Mektul, the Forgemaster besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-filth",
+          "text": "Apex of Filth betreten",
+          "kind": "travel",
+          "areaId": "G3_11"
+        },
+        {
+          "id": "a3-queen-filth",
+          "text": "The Queen of Filth besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-kopec",
+          "text": "Temple of Kopec betreten",
+          "kind": "travel",
+          "areaId": "G3_12"
+        },
+        {
+          "id": "a3-ketzuli",
+          "text": "Ketzuli, High Priest of the Sun besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-utzaal",
+          "text": "Utzaal betreten",
+          "kind": "travel",
+          "areaId": "G3_14"
+        },
+        {
+          "id": "a3-viper",
+          "text": "Viper Napuatzi besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a3-aggorat",
+          "text": "Aggorat betreten",
+          "kind": "travel",
+          "areaId": "G3_16"
+        },
+        {
+          "id": "a3-aggorat-points",
+          "text": "Sacrificial Heart am Altar opfern: +2 Passivpunkte",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a3-chambers",
+          "text": "The Black Chambers betreten",
+          "kind": "travel",
+          "areaId": "G3_17"
+        },
+        {
+          "id": "a3-doryani",
+          "text": "Doryani, Royal Thaumaturge besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "steps": [
+        {
+          "id": "a4-town",
+          "text": "Kingsmarch erreichen",
+          "kind": "travel",
+          "areaId": "G4_town"
+        },
+        {
+          "id": "a4-kin",
+          "text": "Isle of Kin betreten",
+          "kind": "travel",
+          "areaId": "G4_1_1"
+        },
+        {
+          "id": "a4-blind-beast",
+          "text": "The Blind Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-warrens",
+          "text": "Volcanic Warrens betreten",
+          "kind": "travel",
+          "areaId": "G4_1_2"
+        },
+        {
+          "id": "a4-krutog",
+          "text": "Krutog, Lord of Kin besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-kedge",
+          "text": "Kedge Bay betreten",
+          "kind": "travel",
+          "areaId": "G4_2_1"
+        },
+        {
+          "id": "a4-journeys-end",
+          "text": "Journey's End betreten",
+          "kind": "travel",
+          "areaId": "G4_2_2"
+        },
+        {
+          "id": "a4-hartlin",
+          "text": "Captain Hartlin besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-dark-mists",
+          "text": "Quest Dark Mists (Omniphobia) für Tujen abschließen",
+          "kind": "quest"
+        },
+        {
+          "id": "a4-tujen-points",
+          "text": "Belohnung von Tujen: +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a4-whakapanu",
+          "text": "Whakapanu Island betreten",
+          "kind": "travel",
+          "areaId": "G4_3_1"
+        },
+        {
+          "id": "a4-great-white",
+          "text": "The Great White One besiegen; Shark Fin zu Kaimana bringen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-caverns",
+          "text": "Singing Caverns betreten",
+          "kind": "travel",
+          "areaId": "G4_3_2"
+        },
+        {
+          "id": "a4-diamora",
+          "text": "Diamora, Song of Death besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-eye",
+          "text": "Eye of Hinekora betreten",
+          "kind": "travel",
+          "areaId": "G4_4_1"
+        },
+        {
+          "id": "a4-mana",
+          "text": "Silent Hall finden und Respekt zollen: +5 % maximales Mana (unsicher)",
+          "kind": "reward"
+        },
+        {
+          "id": "a4-halls",
+          "text": "Halls of the Dead betreten",
+          "kind": "travel",
+          "areaId": "G4_4_2"
+        },
+        {
+          "id": "a4-buff-halls",
+          "text": "Halls of the Dead: +5 % Feuer-, Blitz-, Kälte-Widerstand wählen",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-ancestors",
+          "text": "Trial of the Ancestors betreten",
+          "kind": "travel",
+          "areaId": "G4_4_3"
+        },
+        {
+          "id": "a4-yama",
+          "text": "Yama the White besiegen (unsicher)",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-ancestors-points",
+          "text": "Trial of the Ancestors: Belohnung von Navali nach dem Kampf gegen Yama the White: +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a4-prison",
+          "text": "Abandoned Prison betreten",
+          "kind": "travel",
+          "areaId": "G4_5_1"
+        },
+        {
+          "id": "a4-buff-justice",
+          "text": "Goddess of Justice: „30 % increased Life Recovered from Flasks“ wählen",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-solitary",
+          "text": "Solitary Confinement betreten",
+          "kind": "travel",
+          "areaId": "G4_5_2"
+        },
+        {
+          "id": "a4-prisoner",
+          "text": "The Prisoner besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-shrike",
+          "text": "Shrike Island betreten",
+          "kind": "travel",
+          "areaId": "G4_7"
+        },
+        {
+          "id": "a4-scourge",
+          "text": "Scourge of the Skies besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-arastas",
+          "text": "Arastas betreten",
+          "kind": "travel",
+          "areaId": "G4_8a"
+        },
+        {
+          "id": "a4-torvian",
+          "text": "Torvian, Hand of the Saviour besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-excavation",
+          "text": "The Excavation betreten",
+          "kind": "travel",
+          "areaId": "G4_10"
+        },
+        {
+          "id": "a4-benedictus",
+          "text": "Benedictus, First Herald of Utopia besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a4-ngakanu",
+          "text": "Ngakanu betreten",
+          "kind": "travel",
+          "areaId": "G4_11_1a"
+        },
+        {
+          "id": "a4-buff-tribal",
+          "text": "Tribal Medicine: Rakiata's Lesson wählen (Evasion zählt als Deflection Rating)",
+          "kind": "buff"
+        },
+        {
+          "id": "a4-heart",
+          "text": "Heart of the Tribe betreten",
+          "kind": "travel",
+          "areaId": "G4_11_2"
+        },
+        {
+          "id": "a4-tavakai",
+          "text": "Tavakai, the Chieftain besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "steps": [
+        {
+          "id": "a5-harbour",
+          "text": "Oriath Harbour betreten",
+          "kind": "travel",
+          "areaId": "G5_1"
+        },
+        {
+          "id": "a5-odyg",
+          "text": "Odyg, the Watch Sergeant besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-town",
+          "text": "The Hideaway erreichen",
+          "kind": "travel",
+          "areaId": "G5_town"
+        },
+        {
+          "id": "a5-slums",
+          "text": "Slums of Theopolis betreten",
+          "kind": "travel",
+          "areaId": "G5_2"
+        },
+        {
+          "id": "a5-cisterns",
+          "text": "The Cisterns betreten",
+          "kind": "travel",
+          "areaId": "G5_3_1"
+        },
+        {
+          "id": "a5-vermin",
+          "text": "The Vermin Lord besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-life",
+          "text": "Quest Restoring the Supply (Mysterious Vial): +5 % maximales Leben",
+          "kind": "reward"
+        },
+        {
+          "id": "a5-plaza",
+          "text": "Plaza of Patrons betreten",
+          "kind": "travel",
+          "areaId": "G5_5"
+        },
+        {
+          "id": "a5-arena",
+          "text": "The Grand Arena betreten",
+          "kind": "travel",
+          "areaId": "G5_6"
+        },
+        {
+          "id": "a5-thrax",
+          "text": "Thrax, Cyclops of Trarthus besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-veronica-points",
+          "text": "Quest Dear Veronica: Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a5-pantheon",
+          "text": "Eternal Pantheon betreten",
+          "kind": "travel",
+          "areaId": "G5_7"
+        },
+        {
+          "id": "a5-tombs",
+          "text": "The Hallowed Tombs betreten",
+          "kind": "travel",
+          "areaId": "G5_8_1"
+        },
+        {
+          "id": "a5-crypt",
+          "text": "Blighted Crypt betreten",
+          "kind": "travel",
+          "areaId": "G5_8_2"
+        },
+        {
+          "id": "a5-heart-blight",
+          "text": "Heart of the Blight zerstören",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-spirit",
+          "text": "Gemcrust Skull benutzen (Quest The Blighted): +40 Spirit",
+          "kind": "reward"
+        },
+        {
+          "id": "a5-gardens",
+          "text": "Gardens of Cecilia betreten",
+          "kind": "travel",
+          "areaId": "G5_9"
+        },
+        {
+          "id": "a5-fallen",
+          "text": "Fallen Estates betreten",
+          "kind": "travel",
+          "areaId": "G5_10"
+        },
+        {
+          "id": "a5-estate",
+          "text": "Estate of the High Templar betreten",
+          "kind": "travel",
+          "areaId": "G5_11"
+        },
+        {
+          "id": "a5-siro",
+          "text": "Siro, the Tortured Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-den",
+          "text": "Den of Pleasure betreten",
+          "kind": "travel",
+          "areaId": "G5_4"
+        },
+        {
+          "id": "a5-armando",
+          "text": "Armando, the Showman besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-armando-points",
+          "text": "Quest Pleasure and Pain (Armandos Buch): Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a5-cradle",
+          "text": "Cradle of the Nine betreten",
+          "kind": "travel",
+          "areaId": "G5_13"
+        },
+        {
+          "id": "a5-paulius",
+          "text": "Paulius, Protector of the Nine besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-procession",
+          "text": "The Procession Hall betreten",
+          "kind": "travel",
+          "areaId": "G5_14"
+        },
+        {
+          "id": "a5-nero",
+          "text": "Nero, Pontifex of Utopia besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-terraces",
+          "text": "Noble Terraces betreten",
+          "kind": "travel",
+          "areaId": "G5_15"
+        },
+        {
+          "id": "a5-magnus",
+          "text": "Magnus, Gavel of the Saviour besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a5-square",
+          "text": "Square of the Saviour betreten",
+          "kind": "travel",
+          "areaId": "G5_16"
+        },
+        {
+          "id": "a5-lumerius",
+          "text": "Lumerius, the Saviour besiegen",
+          "kind": "boss"
+        }
+      ]
+    },
+    {
+      "act": 6,
+      "steps": [
+        {
+          "id": "a6-town",
+          "text": "All That Remains erreichen",
+          "kind": "travel",
+          "areaId": "G6_town"
+        },
+        {
+          "id": "a6-expanse",
+          "text": "Corrupted Expanse betreten",
+          "kind": "travel",
+          "areaId": "G6_1"
+        },
+        {
+          "id": "a6-asala",
+          "text": "Asala's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_2"
+        },
+        {
+          "id": "a6-asala-boss",
+          "text": "Asala, the Divine Sekhema besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-doryani",
+          "text": "Doryani's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_3"
+        },
+        {
+          "id": "a6-doryani-boss",
+          "text": "Doryani, the Prodigium besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-tavakai",
+          "text": "Tavakai's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_4"
+        },
+        {
+          "id": "a6-tavakai-boss",
+          "text": "Tavakai, the Ngakuramakoi besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-oriana",
+          "text": "Oriana's Dream betreten",
+          "kind": "travel",
+          "areaId": "G6_5"
+        },
+        {
+          "id": "a6-oriana-boss",
+          "text": "Oriana, the Fractured besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-oriana-points",
+          "text": "Belohnung für Oriana: Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        },
+        {
+          "id": "a6-domain",
+          "text": "Domain of the Beast betreten",
+          "kind": "travel",
+          "areaId": "G6_6_1"
+        },
+        {
+          "id": "a6-nexus",
+          "text": "Nexus of Nightmare betreten",
+          "kind": "travel",
+          "areaId": "G6_6_2"
+        },
+        {
+          "id": "a6-beast",
+          "text": "The Beast besiegen",
+          "kind": "boss"
+        },
+        {
+          "id": "a6-refuge-points",
+          "text": "The Ziggurat Refuge: mit Doryani sprechen, Book of Specialisation, +2 Passivpunkte (unsicher)",
+          "kind": "reward",
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "buffs": [
+    {
+      "act": 2,
+      "name": "Valley of Titans",
+      "choice": "Ancient Vows",
+      "note": "30 % increased Charm Charges gained wählen."
+    },
+    {
+      "act": 3,
+      "name": "Ziggurat Encampment",
+      "choice": "The Slithering Dead",
+      "note": "Blue Vial nehmen (25 % increased Mana Regeneration)."
+    },
+    {
+      "act": 4,
+      "name": "Abandoned Prison",
+      "choice": "Goddess of Justice",
+      "note": "30 % increased Life Recovered from Flasks."
+    },
+    {
+      "act": 4,
+      "name": "Eye of Hinekora",
+      "choice": "Halls of the Dead",
+      "note": "+5 % Feuer-, Blitz- und Kälte-Widerstand."
+    }
+  ],
+  "attributeTargets": {
+    "str": 0,
+    "dex": 0,
+    "int": 0
+  },
+  "itemRules": {
+    "sellClasses": [
+      "One Hand Swords",
+      "Two Hand Swords",
+      "Bows",
+      "Crossbows",
+      "Wands",
+      "Staves",
+      "Quarterstaves",
+      "Sceptres",
+      "Spears",
+      "One Hand Maces",
+      "Two Hand Maces",
+      "Flails",
+      "Claws",
+      "One Hand Axes",
+      "Two Hand Axes",
+      "Shields",
+      "Bucklers",
+      "Quivers",
+      "Foci",
+      "Talismans"
+    ],
+    "classToSlot": {
+      "Body Armours": [
+        "body"
+      ],
+      "Helmets": [
+        "helmet"
+      ],
+      "Gloves": [
+        "gloves"
+      ],
+      "Boots": [
+        "boots"
+      ],
+      "Rings": [
+        "ringLeft",
+        "ringRight"
+      ],
+      "Amulets": [
+        "amulet"
+      ],
+      "Belts": [
+        "belt"
+      ],
+      "Life Flasks": [
+        "lifeFlask"
+      ],
+      "Mana Flasks": [
+        "manaFlask"
+      ],
+      "Charms": [
+        "charm1",
+        "charm2"
+      ],
+      "Jewels": [
+        "jewel"
+      ],
+      "Daggers": [
+        "weapon1",
+        "weapon2"
+      ]
+    },
+    "slots": {
+      "weapon1": {
+        "weights": {
+          "meleeLevels": 120,
+          "physDps": 1,
+          "fireDps": 1
+        },
+        "minimums": {},
+        "extraWeights": {
+          "attackSpeed": 6,
+          "physDamage": 1.5,
+          "manaLeech": 2,
+          "coldDps": 1,
+          "lightningDps": 1
+        }
+      },
+      "weapon2": {
+        "weights": {
+          "physDps": 1,
+          "fireDps": 1
+        },
+        "minimums": {},
+        "extraWeights": {
+          "critChance": 1,
+          "physDamage": 1.5,
+          "attackSpeed": 6,
+          "manaOnKill": 0.3,
+          "accuracy": 0.05,
+          "coldDps": 1,
+          "lightningDps": 1
+        }
+      },
+      "body": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.5,
+          "str": 0.2,
+          "dex": 0.2,
+          "int": 0.2,
+          "spirit": 1.5
+        },
+        "minimums": {}
+      },
+      "helmet": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.2,
+          "dex": 0.2,
+          "int": 0.5
+        },
+        "minimums": {},
+        "extraWeights": {
+          "critChance": 1,
+          "mana": 0.3
+        }
+      },
+      "gloves": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.2,
+          "dex": 0.2,
+          "int": 0.2,
+          "meleeLevels": 120
+        },
+        "minimums": {},
+        "extraWeights": {
+          "flatPhys": 4,
+          "flatLightning": 3.5,
+          "attackSpeed": 6,
+          "lifeOnHit": 3,
+          "manaLeech": 2,
+          "critChance": 1
+        }
+      },
+      "boots": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.5,
+          "str": 0.2,
+          "dex": 0.2,
+          "int": 0.5,
+          "moveSpeed": 8
+        },
+        "minimums": {},
+        "extraWeights": {
+          "mana": 0.3,
+          "evasion": 0.25,
+          "energyShield": 0.8
+        },
+        "defence": [
+          "evasion",
+          "energyShield"
+        ],
+        "mustHave": [
+          "moveSpeed"
+        ]
+      },
+      "ringLeft": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "allRes": 6,
+          "meleeLevels": 120
+        },
+        "minimums": {},
+        "extraWeights": {
+          "flatPhys": 4,
+          "flatLightning": 3.5,
+          "coldDamage": 1.5,
+          "flatFire": 3.5,
+          "evasion": 0.25,
+          "manaLeech": 2,
+          "critChance": 1,
+          "energyShield": 0.8,
+          "spellDamage": 1.5
+        }
+      },
+      "ringRight": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "allRes": 6,
+          "meleeLevels": 120
+        },
+        "minimums": {},
+        "extraWeights": {
+          "flatPhys": 4,
+          "flatLightning": 3.5,
+          "flatFire": 3.5,
+          "evasion": 0.25,
+          "manaLeech": 2,
+          "coldDamage": 1.5,
+          "critChance": 1,
+          "energyShield": 0.8,
+          "spellDamage": 1.5
+        }
+      },
+      "amulet": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.5,
+          "int": 0.5,
+          "meleeLevels": 120,
+          "allRes": 6
+        },
+        "minimums": {},
+        "extraWeights": {
+          "critChance": 1,
+          "energyShield": 0.8,
+          "spellDamage": 1.5,
+          "flatPhys": 4,
+          "flatLightning": 3.5,
+          "coldDamage": 1.5,
+          "flatFire": 3.5,
+          "evasion": 0.25,
+          "manaLeech": 2
+        }
+      },
+      "belt": {
+        "weights": {
+          "life": 1,
+          "fireRes": 2,
+          "coldRes": 2,
+          "lightningRes": 2,
+          "chaosRes": 1.2,
+          "str": 0.5,
+          "dex": 0.2,
+          "int": 0.2
+        },
+        "minimums": {},
+        "extraWeights": {
+          "energyShield": 0.8,
+          "mana": 0.3
+        }
+      },
+      "jewel": {
+        "weights": {
+          "life": 1,
+          "str": 0.2,
+          "dex": 0.2,
+          "int": 0.2
+        },
+        "minimums": {},
+        "extraWeights": {
+          "lifePct": 6
+        }
+      }
+    },
+    "uniques": [],
+    "misc": [
+      {
+        "match": "\\bIron Rune$",
+        "verdict": "use",
+        "action": "in die Rüstung stecken (mehr Evasion/Energy Shield)"
+      },
+      {
+        "match": "^Soul Core of ",
+        "verdict": "use",
+        "action": "in einen freien Augment-Slot der Rüstung stecken"
+      },
+      {
+        "match": "\\bRune$",
+        "verdict": "use",
+        "action": "in einen freien Augment-Slot stecken (Widerstand auf Rüstung)"
+      },
+      {
+        "match": "^Orb of (Augmentation|Transmutation|Alchemy|Regal|Exalted|Chaos|Annulment)$",
+        "verdict": "keep",
+        "action": "zum Craften aufheben"
+      },
+      {
+        "match": "^Divine Orb$",
+        "verdict": "keep",
+        "action": "wertvoll, aufheben"
+      },
+      {
+        "match": "^(Scroll of Wisdom|Portal Scroll)$",
+        "verdict": "keep",
+        "action": "für Identifizieren/Portale aufheben"
+      }
+    ]
+  }
+}
