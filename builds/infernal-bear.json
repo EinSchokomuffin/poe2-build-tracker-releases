@@ -3021,7 +3021,14 @@
           "meleeLevels": 150,
           "attackDamage": 1
         },
-        "minimums": {}
+        "minimums": {},
+        "extraWeights": {
+          "extraDamage": 8,
+          "fireDamage": 1.5,
+          "stunBuildup": 0.5,
+          "shapeshiftBonus": 4,
+          "ailmentMagnitude": 1
+        }
       },
       "body": {
         "weights": {
@@ -3048,7 +3055,11 @@
         ],
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "armourToEle": 4,
+          "stunThreshold": 0.1
+        }
       },
       "helmet": {
         "weights": {
@@ -3075,7 +3086,11 @@
         ],
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.1,
+          "rarity": 0.15
+        }
       },
       "gloves": {
         "weights": {
@@ -3104,7 +3119,18 @@
         ],
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.1,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "flatPhys": 4,
+          "flatFire": 4,
+          "attackSpeed": 7,
+          "accuracy": 0.05,
+          "lifeOnHit": 3
+        }
       },
       "boots": {
         "weights": {
@@ -3133,7 +3159,11 @@
         "mustHave": [
           "life",
           "moveSpeed"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.1,
+          "rarity": 0.15
+        }
       },
       "ringLeft": {
         "weights": {
@@ -3144,7 +3174,7 @@
           "fireRes": 2,
           "coldRes": 2,
           "lightningRes": 2,
-          "chaosRes": 2,
+          "chaosRes": 1.5,
           "attackDamage": 3,
           "lifeLeech": 10
         },
@@ -3153,7 +3183,19 @@
         },
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "fireDamage": 1.5,
+          "extraDamage": 6,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "flatPhys": 4,
+          "flatFire": 4,
+          "attackSpeed": 7,
+          "accuracy": 0.05,
+          "lifeOnHit": 3
+        }
       },
       "ringRight": {
         "weights": {
@@ -3164,7 +3206,7 @@
           "fireRes": 2,
           "coldRes": 2,
           "lightningRes": 2,
-          "chaosRes": 1,
+          "chaosRes": 1.5,
           "attackDamage": 3,
           "lifeLeech": 10
         },
@@ -3173,7 +3215,19 @@
         },
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "fireDamage": 1.5,
+          "extraDamage": 6,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "flatPhys": 4,
+          "flatFire": 4,
+          "attackSpeed": 7,
+          "accuracy": 0.05,
+          "lifeOnHit": 3
+        }
       },
       "amulet": {
         "weights": {
@@ -3196,7 +3250,15 @@
               "meleeLevels"
             ]
           }
-        ]
+        ],
+        "extraWeights": {
+          "fireDamage": 1.5,
+          "extraDamage": 6,
+          "lifeRecoup": 3,
+          "rarity": 0.15,
+          "attackSpeed": 5,
+          "lifePct": 8
+        }
       },
       "belt": {
         "weights": {
@@ -3213,7 +3275,11 @@
         },
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.1,
+          "flaskRecovery": 0.3
+        }
       },
       "jewel": {
         "weights": {
@@ -3222,7 +3288,14 @@
           "dex": 0.5,
           "int": 0.5
         },
-        "minimums": {}
+        "minimums": {},
+        "extraWeights": {
+          "fireDamage": 1.5,
+          "stunBuildup": 0.5,
+          "stunThreshold": 0.05,
+          "ailmentMagnitude": 1,
+          "attackSpeed": 3
+        }
       }
     },
     "uniques": [

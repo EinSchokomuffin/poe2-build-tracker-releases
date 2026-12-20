@@ -2,25 +2,46 @@
   "format": 1,
   "builds": [
     {
+      "id": "essence-drain-lich",
+      "name": "Essence Drain Contagion Lich (Witch)",
+      "sha256": "a16d48fb14966d645aa774303caf690ded43a82085dd2a0660162ff08137ff51",
+      "size": 55632,
+      "minAppVersion": "0.5.3"
+    },
+    {
       "id": "glacial-cascade",
       "name": "Glacial Cascade",
-      "sha256": "f9c8074766f14651868aeadf3af8e50e71babeca7f00e8ae4a5025af0b21782b",
-      "size": 66674,
-      "minAppVersion": "0.3.0"
+      "sha256": "41e6e2e30a13d0067a4b6f6d3e57054d664d97977247a6c4e4df3a989d0a788f",
+      "size": 67530,
+      "minAppVersion": "0.5.3"
     },
     {
       "id": "infernal-bear",
       "name": "Infernal Bear",
-      "sha256": "e16e28deb2ea604035dd18387cc781cf31d6b1efbf68b46edc8aa57d1226a717",
-      "size": 81806,
-      "minAppVersion": "0.3.0"
+      "sha256": "dd84f715f3b2e6fe293a84860db971d730593dea844ee1aed880e1b6f13aa1e5",
+      "size": 83671,
+      "minAppVersion": "0.5.3"
+    },
+    {
+      "id": "minion-army-infernalist",
+      "name": "Minion Army Infernalist (Witch)",
+      "sha256": "5343032e9c6383754da91a391d96599ec00c11a3ee27d8414653893ad9aef6a0",
+      "size": 64779,
+      "minAppVersion": "0.5.3"
+    },
+    {
+      "id": "pet-elephant-spirit-walker",
+      "name": "Pet Elephant Infernal Legion (Huntress)",
+      "sha256": "27ba2508d6de4e34f13caad92d1b1293fd5ab68cb4f06bc2f571ca2abc557dd7",
+      "size": 44896,
+      "minAppVersion": "0.5.3"
     },
     {
       "id": "shield-wall-smith",
       "name": "Shield Wall Smith (Warrior)",
-      "sha256": "abea5e6bb93df61ee5d0b24cc7f4acdd29afd3fd90e9856cc7ffaffb49180f28",
-      "size": 61719,
-      "minAppVersion": "0.3.0"
+      "sha256": "5e27a229d9d61707785e73099a4dcc02ee357c697a264b63729fc27ac2d812b8",
+      "size": 62964,
+      "minAppVersion": "0.5.3"
     }
   ]
 }

@@ -2286,7 +2286,8 @@
         "minimums": {},
         "extraWeights": {
           "extraDamage": 8,
-          "attackSpeed": 3
+          "attackSpeed": 3,
+          "stunBuildup": 1.5
         },
         "bases": [
           "Forge Maul",
@@ -2320,7 +2321,14 @@
         "bases": [
           "Effigial Tower Shield",
           "Heraldric Tower Shield"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.2,
+          "block": 4,
+          "blockPct": 1,
+          "maxRes": 20,
+          "physReduction": 4
+        }
       },
       "body": {
         "weights": {
@@ -2348,7 +2356,11 @@
         "bases": [
           "Iron Cuirass",
           "Warlord Cuirass"
-        ]
+        ],
+        "extraWeights": {
+          "armourToEle": 4,
+          "stunThreshold": 0.15
+        }
       },
       "helmet": {
         "weights": {
@@ -2371,7 +2383,11 @@
               "armour"
             ]
           }
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.15,
+          "rarity": 0.15
+        }
       },
       "gloves": {
         "weights": {
@@ -2396,7 +2412,13 @@
           "flatPhys": 4,
           "flatFire": 3.5,
           "flatCold": 3.5,
-          "flatLightning": 3.5
+          "flatLightning": 3.5,
+          "stunThreshold": 0.15,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "lifeOnHit": 3,
+          "accuracy": 0.05
         },
         "stages": [
           {
@@ -2446,7 +2468,11 @@
         ],
         "mustHave": [
           "moveSpeed"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.15,
+          "rarity": 0.15
+        }
       },
       "ringLeft": {
         "weights": {
@@ -2469,7 +2495,12 @@
           "flatFire": 3.5,
           "flatCold": 3.5,
           "flatLightning": 3.5,
-          "attackSpeed": 6
+          "attackSpeed": 6,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "lifeOnHit": 3,
+          "accuracy": 0.05
         },
         "bases": [
           "Ruby Ring"
@@ -2496,7 +2527,12 @@
           "flatFire": 3.5,
           "flatCold": 3.5,
           "flatLightning": 3.5,
-          "attackSpeed": 6
+          "attackSpeed": 6,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "lifeOnHit": 3,
+          "accuracy": 0.05
         },
         "bases": [
           "Ruby Ring"
@@ -2527,7 +2563,11 @@
               "meleeLevels"
             ]
           }
-        ]
+        ],
+        "extraWeights": {
+          "lifeRecoup": 3,
+          "rarity": 0.15
+        }
       },
       "belt": {
         "weights": {
@@ -2548,7 +2588,11 @@
         ],
         "mustHave": [
           "life"
-        ]
+        ],
+        "extraWeights": {
+          "stunThreshold": 0.15,
+          "flaskRecovery": 0.3
+        }
       },
       "jewel": {
         "weights": {
@@ -2557,7 +2601,12 @@
           "dex": 0.5,
           "int": 0.5
         },
-        "minimums": {}
+        "minimums": {},
+        "extraWeights": {
+          "stunBuildup": 1,
+          "stunThreshold": 0.05,
+          "blockPct": 1
+        }
       }
     },
     "uniques": [

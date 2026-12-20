@@ -2435,7 +2435,10 @@
           "critChance": 1,
           "critDamage": 1,
           "shockMagnitude": 2,
-          "freezeBuildup": 2
+          "freezeBuildup": 2,
+          "stunThreshold": 0.05,
+          "deflection": 3,
+          "esRecharge": 0.3
         },
         "bases": [
           "Pelt Mantle",
@@ -2490,7 +2493,11 @@
           "critChance": 1,
           "critDamage": 1,
           "shockMagnitude": 2,
-          "freezeBuildup": 2
+          "freezeBuildup": 2,
+          "stunThreshold": 0.05,
+          "rarity": 0.15,
+          "deflection": 3,
+          "esRecharge": 0.3
         },
         "bases": [
           "Soldier Greathelm",
@@ -2546,7 +2553,14 @@
           "critChance": 1,
           "critDamage": 1,
           "shockMagnitude": 2,
-          "freezeBuildup": 2
+          "freezeBuildup": 2,
+          "stunThreshold": 0.05,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "deflection": 3,
+          "esRecharge": 0.3,
+          "lifeOnHit": 3
         },
         "bases": [
           "Riveted Mitts",
@@ -2601,7 +2615,11 @@
           "critChance": 1,
           "critDamage": 1,
           "shockMagnitude": 2,
-          "freezeBuildup": 2
+          "freezeBuildup": 2,
+          "stunThreshold": 0.05,
+          "rarity": 0.15,
+          "deflection": 3,
+          "esRecharge": 0.3
         },
         "bases": [
           "Rough Greaves",
@@ -2659,7 +2677,11 @@
           "shockMagnitude": 2,
           "freezeBuildup": 2,
           "evasionPct": 1.5,
-          "energyShieldPct": 1
+          "energyShieldPct": 1,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "lifeOnHit": 3
         },
         "bases": [
           "Iron Ring"
@@ -2702,7 +2724,11 @@
           "shockMagnitude": 2,
           "freezeBuildup": 2,
           "evasionPct": 1.5,
-          "energyShieldPct": 1
+          "energyShieldPct": 1,
+          "rarity": 0.15,
+          "lifeOnKill": 0.3,
+          "manaOnKill": 0.3,
+          "lifeOnHit": 3
         },
         "bases": [
           "Iron Ring"
@@ -2747,7 +2773,9 @@
           "shockMagnitude": 2,
           "freezeBuildup": 2,
           "evasionPct": 1.5,
-          "energyShieldPct": 1
+          "energyShieldPct": 1,
+          "lifeRecoup": 3,
+          "rarity": 0.15
         },
         "bases": [
           "Amber Amulet"
@@ -2794,7 +2822,9 @@
           "shockMagnitude": 2,
           "freezeBuildup": 2,
           "evasionPct": 1.5,
-          "energyShieldPct": 1
+          "energyShieldPct": 1,
+          "stunThreshold": 0.05,
+          "flaskRecovery": 0.3
         },
         "bases": [
           "Heavy Belt"
