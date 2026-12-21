@@ -923,6 +923,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch Rapid Attacks III, Inexorable Critical II; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -935,6 +936,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -945,6 +947,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -959,6 +962,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -973,6 +977,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1050,6 +1055,9 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Act 3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1061,6 +1069,9 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Act 3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1071,6 +1082,9 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Act 3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1081,6 +1095,9 @@
       ],
       "weaponSet": 2,
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1095,6 +1112,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": "Leveling-Skill bis „Uber Endgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1109,6 +1127,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Leveling-Skill bis „Uber Endgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1119,6 +1138,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 65,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „Act 4+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1131,6 +1153,9 @@
       ],
       "weaponSet": 1,
       "fromLevel": 46,
+      "fromAct": 4,
+      "untilLevel": 65,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „Act 4+“, danach nicht mehr im Setup des Guides."
     },
     {

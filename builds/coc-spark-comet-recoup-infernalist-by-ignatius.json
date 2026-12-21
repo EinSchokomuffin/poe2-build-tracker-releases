@@ -1407,6 +1407,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1420,6 +1421,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1432,6 +1434,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1445,6 +1448,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1456,6 +1460,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1468,6 +1473,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1478,6 +1484,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1491,6 +1498,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1503,6 +1511,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1534,6 +1543,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „1-16 (A1)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1542,6 +1554,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „1-16 (A1)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1554,6 +1569,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „30-42 (A3)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1564,6 +1582,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 65,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „42-60 (A4+IL)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1578,6 +1599,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": "Leveling-Skill bis „Final Form (Spark)“, danach nicht mehr im Setup des Guides."
     },
     {

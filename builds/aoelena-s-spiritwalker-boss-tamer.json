@@ -395,6 +395,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -408,6 +409,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -421,6 +423,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -429,6 +432,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -441,6 +445,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -482,6 +487,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame Mapping T5+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -494,6 +500,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame Mapping T5+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -502,6 +509,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame Mapping T5+“, danach nicht mehr im Setup des Guides."
     }
   ],

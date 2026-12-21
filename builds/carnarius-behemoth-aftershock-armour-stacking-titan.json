@@ -932,6 +932,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -943,6 +944,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -951,6 +953,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -962,6 +965,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -970,6 +974,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -981,6 +986,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 90,
       "note": "Leveling-Skill bis „Campaign Until Shield Wall (levels 1-21)“, danach nicht mehr im Setup des Guides."
     }
   ],

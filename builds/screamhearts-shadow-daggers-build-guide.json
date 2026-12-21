@@ -945,6 +945,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "untilLevel": 41,
       "note": "Leveling-Skill bis „🔰22-32“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -956,6 +957,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „🔰1-21“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -966,6 +968,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 41,
       "note": "Leveling-Skill bis „🔰22-32“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -977,6 +980,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „🔰1-21“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -991,6 +995,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 53,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „💀Min/Max (Work in Progress)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1003,6 +1008,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 53,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „💀Min/Max (Work in Progress)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1014,6 +1020,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 53,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „💀Min/Max (Work in Progress)“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Prolonged Duration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     }
   ],

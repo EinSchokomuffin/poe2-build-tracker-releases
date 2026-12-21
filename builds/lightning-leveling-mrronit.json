@@ -673,6 +673,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 14,
       "note": "Leveling-Skill bis „Level 1-14“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -685,6 +686,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Level 14 to Endgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -695,6 +697,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 14,
       "note": "Leveling-Skill bis „Level 1-14“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -703,6 +706,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 14,
       "note": "Leveling-Skill bis „Level 1-14“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -713,6 +717,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Level 14 to Endgame“, danach nicht mehr im Setup des Guides. Der Guide nennt auch mark-of-siphoning; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -721,6 +726,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 14,
       "note": "Leveling-Skill bis „Level 1-14“, danach nicht mehr im Setup des Guides."
     },
     {

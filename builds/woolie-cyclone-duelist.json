@@ -599,6 +599,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -613,6 +614,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -625,6 +627,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -638,6 +641,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -651,6 +655,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -664,6 +669,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -677,6 +683,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -691,6 +698,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -701,6 +709,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -747,6 +756,8 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „ACTS 3-6“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -758,6 +769,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -768,6 +782,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -776,6 +793,8 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „ACTS 3-6“, danach nicht mehr im Setup des Guides."
     }
   ],

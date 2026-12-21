@@ -911,6 +911,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -925,6 +926,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -938,6 +940,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -952,6 +955,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -966,6 +970,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch Elemental Armament III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -979,6 +984,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch blind-ii; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -991,6 +997,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch blind-ii; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1002,6 +1009,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1048,6 +1056,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1056,6 +1067,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1064,6 +1078,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Start of Endgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1074,6 +1089,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1082,6 +1100,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Leveling-Skill bis „Start of Endgame“, danach nicht mehr im Setup des Guides."
     }
   ],

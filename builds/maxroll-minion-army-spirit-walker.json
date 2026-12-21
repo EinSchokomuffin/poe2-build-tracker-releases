@@ -490,6 +490,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Spear start“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -498,6 +501,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Spear start“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -509,6 +515,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -520,6 +529,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -531,6 +543,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -542,6 +557,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -552,6 +570,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -560,6 +581,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2 & New Support“, danach nicht mehr im Setup des Guides."
     }
   ],

@@ -575,6 +575,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 15,
       "note": "Leveling-Skill bis „lvl 1-14“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -585,6 +586,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 28,
       "note": "Leveling-Skill bis „lvl 15-27“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -596,6 +598,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 28,
+      "untilLevel": 53,
       "note": "Leveling-Skill bis „lvl 40-52“, danach nicht mehr im Setup des Guides."
     }
   ],

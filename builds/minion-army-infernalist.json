@@ -673,7 +673,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „Akt 2–3 (Infernalist)“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „Akt 2–3 (Infernalist)“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 33,
+      "untilAct": 2
     },
     {
       "id": "raging-spirits",
@@ -685,7 +687,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 65,
+      "untilAct": 5
     },
     {
       "id": "skeletal-arsonist",
@@ -716,7 +720,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 65,
+      "untilAct": 5
     },
     {
       "id": "summon-infernal-hound",
@@ -745,7 +751,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 16,
-      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 65,
+      "untilAct": 5
     },
     {
       "id": "pain-offering",
@@ -768,7 +776,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
-      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „Akt 3–5 und frühe Maps“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 65,
+      "untilAct": 5
     },
     {
       "id": "spectre",

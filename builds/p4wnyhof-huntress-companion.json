@@ -289,6 +289,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -301,6 +302,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -309,6 +311,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -321,6 +324,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -333,6 +337,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -345,6 +350,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -357,6 +363,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -367,6 +374,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch blind-i; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -379,6 +387,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -387,6 +396,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -397,6 +409,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2“, danach nicht mehr im Setup des Guides."
     }
   ],

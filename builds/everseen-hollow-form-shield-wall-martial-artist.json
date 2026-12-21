@@ -1569,6 +1569,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1583,6 +1584,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1597,6 +1599,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1607,6 +1610,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1621,6 +1625,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": ""
     },
     {
@@ -1704,6 +1709,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame/Talisman for Extra Damage“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1715,6 +1721,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „A1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1726,6 +1735,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1737,6 +1749,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1747,6 +1762,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1755,6 +1773,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „A1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1765,6 +1786,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1773,6 +1797,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „A4 Shield Wall Swap“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1784,6 +1811,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame/Talisman for Extra Damage“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1795,6 +1823,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1807,6 +1838,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1819,6 +1853,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „A3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1831,6 +1868,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 65,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „A4 Shield Wall Swap“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1842,6 +1882,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 46,
+      "fromAct": 4,
       "note": "Leveling-Skill bis „Endgame/Talisman for Extra Damage“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {

@@ -926,6 +926,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Projectile Acceleration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -940,6 +941,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -953,6 +955,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {

@@ -510,6 +510,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 41,
       "note": "Leveling-Skill bis „1-40“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -520,6 +521,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 41,
       "note": "Leveling-Skill bis „1-40“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -530,6 +532,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 41,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „41-65 (Campaign Finish)“, danach nicht mehr im Setup des Guides."
     }
   ],

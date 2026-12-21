@@ -918,6 +918,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Early“, danach nicht mehr im Setup des Guides. Der Guide nennt auch durability; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -929,6 +930,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „midgame“, danach nicht mehr im Setup des Guides."
     }
   ],

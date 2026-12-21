@@ -873,6 +873,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Glacial 1-22“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -883,6 +884,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Glacial 1-22“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -895,6 +897,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Stormwave 22+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -903,6 +906,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Glacial 1-22“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -916,6 +920,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Stormwave 22+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -928,6 +933,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Stormwave 22+“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -952,6 +958,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „(Leveling) Whirling 41+“, danach nicht mehr im Setup des Guides."
     },
     {

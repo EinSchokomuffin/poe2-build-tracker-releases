@@ -962,6 +962,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Midgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -976,6 +977,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Alternate Non-Volcano“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -987,6 +989,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Alternate Non-Volcano“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Casting III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     }
   ],

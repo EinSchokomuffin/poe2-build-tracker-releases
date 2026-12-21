@@ -490,6 +490,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -500,6 +501,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -510,6 +512,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch blind-ii; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -523,6 +526,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -531,6 +535,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -543,6 +548,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -557,6 +563,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch Brutality III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -570,6 +577,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch Prolonged Duration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -641,6 +649,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 2-3 (infernalist)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -653,6 +664,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 5,
       "note": "Leveling-Skill bis „Act 3-5 & Early Mapping“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -664,6 +678,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 5,
       "note": "Leveling-Skill bis „Act 3-5 & Early Mapping“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -675,6 +692,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 5,
       "note": "Leveling-Skill bis „Act 3-5 & Early Mapping“, danach nicht mehr im Setup des Guides."
     }
   ],

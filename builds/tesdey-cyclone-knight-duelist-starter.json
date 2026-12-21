@@ -910,6 +910,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 30,
       "note": "Leveling-Skill bis „Early Campaign (Lv1–22)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -921,6 +922,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 30,
       "note": "Leveling-Skill bis „Early Campaign (Lv1–22)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -929,6 +931,7 @@
       "supports": [],
       "weaponSet": 2,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Cyclone Knight (Lv30+)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -939,6 +942,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Cyclone Knight (Lv30+)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -950,6 +954,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 30,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Cyclone Knight (Lv30+)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -960,6 +965,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 30,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Cyclone Knight (Lv30+)“, danach nicht mehr im Setup des Guides."
     }
   ],

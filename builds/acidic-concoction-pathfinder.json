@@ -1464,6 +1464,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Twink Poison Burst Arrow Character“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1477,6 +1478,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Twink Poison Burst Arrow Character“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1489,6 +1491,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1501,6 +1504,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Twink Poison Burst Arrow Character“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Prolonged Duration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1509,6 +1513,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Twink Poison Burst Arrow Character“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1517,6 +1522,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1530,6 +1536,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Twink Poison Burst Arrow Character“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Prolonged Duration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1542,6 +1549,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1555,6 +1563,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1563,6 +1572,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1571,6 +1581,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1579,6 +1590,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 33,
       "note": "Leveling-Skill bis „Post-Campaign Start {6}“, danach nicht mehr im Setup des Guides."
     }
   ],

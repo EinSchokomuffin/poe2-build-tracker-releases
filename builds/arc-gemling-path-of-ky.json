@@ -3001,6 +3001,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -3013,6 +3014,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -3025,6 +3027,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -3033,6 +3036,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -3041,6 +3045,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -3074,6 +3079,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 55,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3086,6 +3094,8 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3094,6 +3104,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 55,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3108,6 +3121,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Leaguestart Absolute Minimum Entry Step 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3119,6 +3133,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3131,6 +3146,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Leaguestart Absolute Minimum Entry Step 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3143,6 +3159,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3156,6 +3173,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Leaguestart Absolute Minimum Entry Step 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3164,6 +3182,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3175,6 +3194,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3186,6 +3206,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Leaguestart Absolute Minimum Entry Step 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3200,6 +3221,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Projectile Acceleration III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -3211,6 +3233,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Leaguestart Absolute Minimum Entry Step 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3225,6 +3248,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -3236,6 +3260,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „Acts Twink Spark Leveling Setup“, danach nicht mehr im Setup des Guides."
     }
   ],

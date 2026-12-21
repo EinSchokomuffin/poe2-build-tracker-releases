@@ -1271,6 +1271,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1285,6 +1286,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1298,6 +1300,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch break-endurance; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1396,6 +1399,9 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1407,6 +1413,9 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1415,6 +1424,9 @@
       "supports": [],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1428,6 +1440,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Leveling-Skill bis „Endgame“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1439,6 +1452,9 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1“, danach nicht mehr im Setup des Guides."
     }
   ],

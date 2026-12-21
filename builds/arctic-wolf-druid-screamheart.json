@@ -466,6 +466,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -480,6 +481,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -493,6 +495,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch mark-for-death; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -507,6 +510,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -521,6 +525,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -535,6 +540,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {

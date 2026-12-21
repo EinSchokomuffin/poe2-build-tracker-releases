@@ -780,6 +780,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -793,6 +794,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -867,6 +869,8 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -875,6 +879,8 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -886,6 +892,8 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Act 1-2“, danach nicht mehr im Setup des Guides."
     }
   ],

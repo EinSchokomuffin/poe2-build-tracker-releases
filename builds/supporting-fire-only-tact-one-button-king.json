@@ -963,6 +963,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": "Der Guide nennt auch Bidding III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -977,6 +978,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -990,6 +992,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": "Der Guide nennt auch blind-ii; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1003,6 +1006,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch blind-ii, Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1017,6 +1021,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1120,6 +1125,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Crossbow“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1128,6 +1136,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Crossbow“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1139,6 +1150,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 65,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Act 3 - Maps“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1149,6 +1163,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Crossbow“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1157,6 +1174,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act 1 Crossbow“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1171,6 +1191,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": "Leveling-Skill bis „Deep Late Game“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1183,6 +1204,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": "Leveling-Skill bis „Deep Late Game“, danach nicht mehr im Setup des Guides. Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1194,6 +1216,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 65,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Act 3 - Maps“, danach nicht mehr im Setup des Guides."
     }
   ],

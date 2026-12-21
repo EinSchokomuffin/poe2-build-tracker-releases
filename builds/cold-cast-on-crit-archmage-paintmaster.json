@@ -677,6 +677,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -689,6 +690,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -700,6 +702,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -710,6 +713,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Leveling“, danach nicht mehr im Setup des Guides."
     },
     {

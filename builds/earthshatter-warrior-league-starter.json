@@ -1657,6 +1657,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „1 - 21“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1668,6 +1669,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „1 - 21“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1681,6 +1683,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „STR BRUTUS with Warcry“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1691,6 +1694,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 44,
       "note": "Leveling-Skill bis „22 - End of Campaign“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1703,6 +1707,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 22,
+      "untilLevel": 44,
       "note": "Leveling-Skill bis „22 - End of Campaign“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1711,6 +1716,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 22,
+      "untilLevel": 44,
       "note": "Leveling-Skill bis „22 - End of Campaign“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1723,6 +1729,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 44,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „BUDGET“, danach nicht mehr im Setup des Guides. Der Guide nennt auch blind-ii; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1733,6 +1740,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 44,
+      "untilLevel": 55,
       "note": "Leveling-Skill bis „BUDGET“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1741,6 +1749,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 55,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „STR BRUTUS with Warcry“, danach nicht mehr im Setup des Guides."
     }
   ],

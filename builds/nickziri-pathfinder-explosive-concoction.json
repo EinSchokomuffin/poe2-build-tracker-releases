@@ -701,6 +701,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 12,
       "note": "Leveling-Skill bis „Before 1st ascendency“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -712,6 +713,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 12,
       "note": "Leveling-Skill bis „Before 1st ascendency“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -722,6 +724,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 12,
       "note": "Leveling-Skill bis „Before 1st ascendency“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -730,6 +733,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 12,
       "note": "Leveling-Skill bis „Before 1st ascendency“, danach nicht mehr im Setup des Guides."
     },
     {

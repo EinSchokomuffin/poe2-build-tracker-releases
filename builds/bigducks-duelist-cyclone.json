@@ -932,6 +932,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „LIVE - End Campaign“, danach nicht mehr im Setup des Guides."
     }
   ],

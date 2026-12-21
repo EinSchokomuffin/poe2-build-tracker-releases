@@ -999,6 +999,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1012,6 +1013,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1025,6 +1027,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch Rapid Attacks III; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1130,6 +1133,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1141,6 +1147,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1149,6 +1158,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1157,6 +1169,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1165,6 +1180,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1175,6 +1193,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1185,6 +1206,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1193,6 +1217,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „Act1“, danach nicht mehr im Setup des Guides."
     }
   ],

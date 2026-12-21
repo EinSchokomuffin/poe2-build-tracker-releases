@@ -1022,6 +1022,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1030,6 +1031,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1040,6 +1042,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1051,6 +1054,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1062,6 +1066,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1073,6 +1078,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „Pre Varashta {1}“, danach nicht mehr im Setup des Guides. Der Guide nennt auch living-lightning; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1081,6 +1087,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „End of Campaign {3}“, danach nicht mehr im Setup des Guides. Der Guide nennt auch mark-for-death; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1089,6 +1096,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „End of Campaign {3}“, danach nicht mehr im Setup des Guides. Der Guide nennt auch living-lightning; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -1101,6 +1109,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „End of Campaign {3}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1111,6 +1120,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „End of Campaign {3}“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1123,6 +1133,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 67,
       "note": "Leveling-Skill bis „End of Campaign {3}“, danach nicht mehr im Setup des Guides."
     }
   ],

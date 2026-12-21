@@ -1304,6 +1304,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 6,
       "note": "Leveling-Skill bis „Level 1-5“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1315,6 +1316,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „Level 14+ Non-Nova“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1326,6 +1328,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 6,
+      "untilLevel": 22,
       "note": "Leveling-Skill bis „Level 14+ Non-Nova“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1336,6 +1339,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 6,
+      "untilLevel": 14,
       "note": "Leveling-Skill bis „Level 6-13 ED“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1347,6 +1351,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 14,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 27 Nova - Secrets of the Orb“, danach nicht mehr im Setup des Guides."
     }
   ],

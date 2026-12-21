@@ -461,6 +461,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": "Der Guide nennt auch Accelerated Growth II, Upheaval II; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -473,6 +474,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -485,6 +487,7 @@
       ],
       "weaponSet": 1,
       "fromLevel": 33,
+      "fromAct": 3,
       "note": "Der Guide nennt auch Accelerated Growth II; die Gem-Daten kennen das nicht (nächste Stufe oder weggelassen)."
     },
     {
@@ -497,6 +500,7 @@
       ],
       "weaponSet": 2,
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -509,6 +513,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 54,
+      "fromAct": 5,
       "note": ""
     },
     {
@@ -522,6 +527,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 54,
+      "fromAct": 5,
       "note": ""
     },
     {
@@ -533,6 +539,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -541,6 +550,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -549,6 +561,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -561,6 +576,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 54,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „ACT 4“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -572,6 +590,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -580,6 +601,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 54,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „ACT 4“, danach nicht mehr im Setup des Guides."
     }
   ],

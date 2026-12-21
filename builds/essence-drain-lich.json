@@ -487,7 +487,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „ACT 3“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „ACT 3“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 46,
+      "untilAct": 3
     },
     {
       "id": "contagion",
@@ -508,7 +510,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 16,
+      "untilAct": 1
     },
     {
       "id": "volcano",
@@ -518,7 +522,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „ACT 1“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 16,
+      "untilAct": 1
     },
     {
       "id": "essence-drain",
@@ -542,7 +548,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „ACT 2“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 33,
+      "untilAct": 2
     },
     {
       "id": "bonestorm",
@@ -554,7 +562,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
-      "note": "Leveling-Skill bis „ACT 3“, danach nicht mehr im Setup des Guides."
+      "note": "Leveling-Skill bis „ACT 3“, danach nicht mehr im Setup des Guides.",
+      "untilLevel": 46,
+      "untilAct": 3
     },
     {
       "id": "dark-effigy",

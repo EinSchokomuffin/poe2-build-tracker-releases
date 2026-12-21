@@ -488,6 +488,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 61,
+      "fromAct": 6,
       "note": ""
     },
     {
@@ -496,6 +497,8 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 5,
+      "untilLevel": 51,
+      "untilAct": 5,
       "note": "Leveling-Skill bis „lvl 5-10“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -506,6 +509,8 @@
       ],
       "weaponSet": "both",
       "fromLevel": 51,
+      "untilLevel": 61,
+      "untilAct": 5,
       "note": "Leveling-Skill bis „~50 WH pivot permafrost“, danach nicht mehr im Setup des Guides."
     }
   ],

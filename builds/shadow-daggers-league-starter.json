@@ -957,6 +957,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -965,6 +966,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -979,6 +981,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -991,6 +994,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1001,6 +1005,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1014,6 +1019,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1024,6 +1030,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1060,6 +1067,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 46,
+      "untilAct": 3,
       "note": "Leveling-Skill bis „Guy's End of Act 3“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1070,6 +1080,9 @@
       ],
       "weaponSet": 1,
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Level 14-51 (Act 2, 3, 4)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1080,6 +1093,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „Level 14-51 (Act 2, 3, 4)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1090,6 +1106,8 @@
       ],
       "weaponSet": "both",
       "fromLevel": 54,
+      "fromAct": 5,
+      "untilLevel": 75,
       "note": "Leveling-Skill bis „Guy's End of Act 6“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1098,6 +1116,8 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 54,
+      "fromAct": 5,
+      "untilLevel": 75,
       "note": "Leveling-Skill bis „Guy's End of Act 6“, danach nicht mehr im Setup des Guides."
     }
   ],

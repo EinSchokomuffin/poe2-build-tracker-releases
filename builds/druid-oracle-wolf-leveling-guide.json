@@ -371,6 +371,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 1-30 (Grenades)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -382,6 +383,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 1-30 (Grenades)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -393,6 +395,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 1-30 (Grenades)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -401,6 +404,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 1-30 (Grenades)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -412,6 +416,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "untilLevel": 31,
       "note": "Leveling-Skill bis „Level 1-30 (Grenades)“, danach nicht mehr im Setup des Guides."
     }
   ],

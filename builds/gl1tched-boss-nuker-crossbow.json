@@ -922,6 +922,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 9,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Crit Tree - No Rage Nodes“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -934,6 +935,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 9,
+      "untilLevel": 65,
       "note": "Leveling-Skill bis „Crit Tree - No Rage Nodes“, danach nicht mehr im Setup des Guides."
     }
   ],

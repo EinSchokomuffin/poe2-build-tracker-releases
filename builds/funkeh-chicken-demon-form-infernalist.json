@@ -1295,6 +1295,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1308,6 +1309,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1322,6 +1324,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
       "note": ""
     },
     {
@@ -1334,6 +1337,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1342,6 +1346,7 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 16,
+      "fromAct": 2,
       "note": ""
     },
     {
@@ -1355,6 +1360,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1365,6 +1371,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
       "note": ""
     },
     {
@@ -1378,6 +1385,7 @@
       ],
       "weaponSet": "both",
       "fromLevel": 54,
+      "fromAct": 5,
       "note": ""
     },
     {
@@ -1399,6 +1407,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „ACT 1 (lvl 1-6)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1407,6 +1418,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2 (after demon form & plants)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1415,6 +1429,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „ACT 1 (lvl 14+)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1426,6 +1443,9 @@
       ],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 33,
+      "untilAct": 2,
       "note": "Leveling-Skill bis „ACT 2 (before demon form & plants)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1434,6 +1454,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 1,
+      "fromAct": 1,
+      "untilLevel": 16,
+      "untilAct": 1,
       "note": "Leveling-Skill bis „ACT 1 (lvl 6-13)“, danach nicht mehr im Setup des Guides."
     },
     {
@@ -1442,6 +1465,9 @@
       "supports": [],
       "weaponSet": "both",
       "fromLevel": 33,
+      "fromAct": 3,
+      "untilLevel": 54,
+      "untilAct": 4,
       "note": "Leveling-Skill bis „ACT 4“, danach nicht mehr im Setup des Guides."
     }
   ],
