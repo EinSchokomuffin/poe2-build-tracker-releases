@@ -2408,5 +2408,906 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mid-game",
+        "label": "Early-Mid Game",
+        "phase": "early",
+        "nodes": [
+          95,
+          229,
+          517,
+          1218,
+          1433,
+          2254,
+          3215,
+          3251,
+          4345,
+          4748,
+          5314,
+          6077,
+          7104,
+          8569,
+          8616,
+          8737,
+          9642,
+          10131,
+          11672,
+          11679,
+          13123,
+          14258,
+          14543,
+          14598,
+          14686,
+          14945,
+          15408,
+          15782,
+          15809,
+          15885,
+          16499,
+          17973,
+          18160,
+          19006,
+          19318,
+          19355,
+          19955,
+          22691,
+          22783,
+          25927,
+          26945,
+          29009,
+          29123,
+          29148,
+          30346,
+          30720,
+          31175,
+          31238,
+          32009,
+          32763,
+          32847,
+          34006,
+          34840,
+          35560,
+          35645,
+          36639,
+          36814,
+          39037,
+          39461,
+          39567,
+          40894,
+          41511,
+          41669,
+          43979,
+          44455,
+          44871,
+          45885,
+          46365,
+          46554,
+          46628,
+          46819,
+          47177,
+          47759,
+          48030,
+          48552,
+          48736,
+          49512,
+          50755,
+          50837,
+          50864,
+          52799,
+          53324,
+          53795,
+          54036,
+          54453,
+          54733,
+          56349,
+          57710,
+          59362,
+          61042,
+          61403,
+          62210,
+          62230,
+          62436,
+          62677,
+          62723,
+          64804,
+          10561,
+          13289,
+          23265,
+          30265,
+          32705,
+          46091,
+          56857,
+          64223
+        ],
+        "weaponSet1": [
+          8540,
+          8957,
+          8983,
+          28229,
+          33612,
+          37594,
+          40200,
+          44495,
+          45230,
+          45343,
+          50104,
+          50483,
+          50485,
+          57021,
+          61842
+        ],
+        "weaponSet2": [
+          5936,
+          6950,
+          24035,
+          25101,
+          25829,
+          33922,
+          38068,
+          39752,
+          40783,
+          44372,
+          44498,
+          49804,
+          52199,
+          52229,
+          57791
+        ],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8569,
+          8616,
+          10131,
+          11672,
+          11679,
+          14543,
+          15782,
+          15885,
+          29009,
+          29148,
+          31238,
+          34840,
+          39037,
+          45885,
+          46554,
+          46628,
+          46819,
+          47177,
+          48552,
+          48736,
+          49512,
+          57710,
+          59362,
+          61042,
+          61403,
+          62677,
+          44495,
+          50104,
+          40783
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 3,
+          "int": 18
+        },
+        "attributes": {
+          "str": 5,
+          "dex": 20,
+          "int": 135
+        },
+        "gems": [
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Cold Attunement",
+              "Kurgal's Leash",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Navira, the Last Mirage",
+            "supports": [
+              "Frost Nexus",
+              "Bidding II",
+              "Encroaching Ground",
+              "Cold Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Ritualistic Curse",
+              "Elemental Weakness",
+              "Magnified Area II",
+              "Heightened Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ice Nova",
+            "supports": [
+              "Magnified Area II",
+              "Encroaching Ground",
+              "Rapid Casting II",
+              "Astral Projection"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Spell Cascade",
+              "Overabundance II",
+              "Potent Exposure",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Heart of Ice",
+            "supports": [
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Corrosion",
+              "Brittle Armour",
+              "Uruk's Smelting",
+              "Escalating Poison"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Navira, the Last Mirage",
+            "supports": [
+              "Bidding II",
+              "Embitter",
+              "Cold Attunement",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Embitter",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Clasped Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "+25 to maximum Mana",
+              "Allies in your Presence deal 75% increased Damage",
+              "20% increased Spirit",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Xipocado's Soul Core of Dominion"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+77 to maximum Energy Shield",
+              "88% increased Energy Shield",
+              "+20 to Intelligence",
+              "+38% to Fire Resistance",
+              "22% increased Energy Shield Recharge Rate"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Siphoning Wand",
+            "itemClass": "Wands",
+            "mods": [
+              "21% increased Cast Speed",
+              "41% increased Exposure Effect"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Druidic Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "13% increased Cast Speed",
+              "35% increased Exposure Effect",
+              "+74 to maximum Energy Shield",
+              "92% increased Armour and Energy Shield"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Waveshaper",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "75% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "+33% to Cold Resistance",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Idol of Egrin"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "The Prisoner's Manacles",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Snake Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Warlock Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+73 to Armour",
+              "+22 to maximum Energy Shield",
+              "+26 to Strength",
+              "+38% to Fire Resistance",
+              "+38% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Evergrasping Ring",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Evergrasping Ring",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+15% to all Elemental Resistances",
+              "+62 to maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "39% increased Armour",
+              "33% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+63 to maximum Energy Shield",
+              "Minions have 20% increased Area of Effect",
+              "Minions deal 50% increased Damage with Command Skills"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "end-game",
+        "label": "End Game",
+        "phase": "late",
+        "nodes": [
+          95,
+          229,
+          517,
+          1218,
+          1433,
+          2254,
+          3215,
+          3251,
+          4345,
+          4748,
+          5314,
+          6077,
+          7104,
+          8569,
+          8616,
+          8737,
+          9642,
+          10131,
+          11672,
+          11679,
+          13123,
+          14258,
+          14543,
+          14598,
+          14686,
+          14945,
+          15408,
+          15782,
+          15809,
+          15885,
+          16499,
+          17973,
+          18160,
+          19006,
+          19318,
+          19355,
+          19955,
+          22691,
+          22783,
+          25927,
+          26945,
+          29009,
+          29123,
+          29148,
+          30346,
+          30720,
+          31175,
+          31238,
+          32009,
+          32763,
+          32847,
+          34006,
+          34840,
+          35560,
+          35645,
+          36639,
+          36814,
+          39037,
+          39461,
+          39567,
+          40894,
+          41511,
+          41669,
+          43979,
+          44455,
+          44871,
+          45885,
+          46365,
+          46554,
+          46628,
+          46819,
+          47177,
+          47759,
+          48030,
+          48552,
+          48736,
+          49512,
+          50755,
+          50837,
+          50864,
+          52799,
+          53324,
+          53795,
+          54036,
+          54453,
+          54733,
+          56349,
+          57710,
+          59362,
+          61042,
+          61403,
+          62210,
+          62230,
+          62436,
+          62677,
+          62723,
+          64804,
+          10561,
+          13289,
+          23265,
+          30265,
+          32705,
+          46091,
+          56857,
+          64223
+        ],
+        "weaponSet1": [
+          8540,
+          8957,
+          8983,
+          28229,
+          33612,
+          37594,
+          40200,
+          44495,
+          45230,
+          45343,
+          50104,
+          50483,
+          50485,
+          57021,
+          61842
+        ],
+        "weaponSet2": [
+          5936,
+          6950,
+          24035,
+          25101,
+          25829,
+          33922,
+          38068,
+          39752,
+          40783,
+          44372,
+          44498,
+          49804,
+          52199,
+          52229,
+          57791
+        ],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8569,
+          8616,
+          10131,
+          11672,
+          11679,
+          14543,
+          15782,
+          15885,
+          29009,
+          29148,
+          31238,
+          34840,
+          39037,
+          45885,
+          46554,
+          46628,
+          46819,
+          47177,
+          48552,
+          48736,
+          49512,
+          57710,
+          59362,
+          61042,
+          61403,
+          62677,
+          44495,
+          50104,
+          40783
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 3,
+          "int": 18
+        },
+        "attributes": {
+          "str": 10,
+          "dex": 30,
+          "int": 165
+        },
+        "gems": [
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Cold Attunement",
+              "Kurgal's Leash",
+              "Embitter",
+              "Frost Nexus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Navira, the Last Mirage",
+            "supports": [
+              "Frost Nexus",
+              "Embitter",
+              "Bidding II",
+              "Encroaching Ground",
+              "Cold Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Ritualistic Curse",
+              "Elemental Weakness",
+              "Magnified Area II",
+              "Heightened Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ice Nova",
+            "supports": [
+              "Magnified Area II",
+              "Encroaching Ground",
+              "Rapid Casting II",
+              "Astral Projection"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Spell Cascade",
+              "Overabundance II",
+              "Potent Exposure",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Heart of Ice",
+            "supports": [
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Uruk's Smelting",
+              "Corrosion",
+              "Escalating Poison",
+              "Brittle Armour",
+              "Deadly Poison II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Navira, the Last Mirage",
+            "supports": [
+              "Bidding II",
+              "Embitter",
+              "Cold Attunement",
+              "Concentrated Area",
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Embitter",
+              "Concentrated Area",
+              "Cold Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Beetle Swarm",
+            "supports": [
+              "Brittle Armour",
+              "Uruk's Smelting",
+              "Cooldown Recovery II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Clasped Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence deal 90% increased Damage",
+              "45% increased Spirit",
+              "+4 to Level of all Minion Skills",
+              "+3 maximum stacks of Puppet Master"
+            ],
+            "runes": [
+              "Idol of the Pharisee"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+36% to Fire Resistance",
+              "+36% to Lightning Resistance",
+              "+71 to maximum Energy Shield",
+              "24% increased Energy Shield Recharge Rate",
+              "+1 to Level of all Minion Skills",
+              "92% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Siphoning Wand",
+            "itemClass": "Wands",
+            "mods": [
+              "21% increased Cast Speed",
+              "41% increased Exposure Effect"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Druidic Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "13% increased Cast Speed",
+              "35% increased Exposure Effect",
+              "+74 to maximum Energy Shield",
+              "92% increased Armour and Energy Shield"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+51 to Spirit",
+              "+36% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+31 to Intelligence",
+              "+81 to maximum Energy Shield",
+              "92% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "31% increased Rarity of Items found",
+              "+41% to Fire Resistance",
+              "+80 to maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Amanamus Gaze"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "31% increased Rarity of Items found",
+              "+36% to Cold Resistance",
+              "+36% to Lightning Resistance",
+              "+81 to maximum Energy Shield",
+              "101% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+36% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+80 to maximum Energy Shield",
+              "35% increased Movement Speed",
+              "92% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Evergrasping Ring",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Evergrasping Ring",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+17% to all Elemental Resistances",
+              "+20% to Maximum Quality",
+              "+71 to maximum Energy Shield",
+              "+3 to Level of all Minion Skills",
+              "39% increased maximum Energy Shield",
+              "Minions have 12% increased Cooldown Recovery Rate"
+            ],
+            "anoint": [
+              "Growing Swarm"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+36% to Cold Resistance",
+              "Minions have 21% increased Area of Effect",
+              "Minions deal 53% increased Damage with Command Skills",
+              "Minions have 50% increased Immobilisation buildup"
+            ]
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

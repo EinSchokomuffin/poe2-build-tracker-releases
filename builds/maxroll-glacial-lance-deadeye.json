@@ -2248,5 +2248,1382 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mapping",
+        "label": "Early Mapping",
+        "phase": "early",
+        "nodes": [
+          144,
+          331,
+          2582,
+          3431,
+          3543,
+          3985,
+          5305,
+          5802,
+          7847,
+          8697,
+          8810,
+          9227,
+          9240,
+          9421,
+          10944,
+          11472,
+          11825,
+          12451,
+          12611,
+          13783,
+          13895,
+          14262,
+          14539,
+          15625,
+          15671,
+          16142,
+          17854,
+          18049,
+          18548,
+          19027,
+          19767,
+          19880,
+          20952,
+          21156,
+          21225,
+          21537,
+          22049,
+          22795,
+          22811,
+          23209,
+          23253,
+          24287,
+          24344,
+          24786,
+          24922,
+          25055,
+          25700,
+          26068,
+          26598,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28086,
+          28835,
+          28992,
+          30657,
+          30695,
+          30905,
+          31433,
+          31683,
+          31825,
+          32155,
+          32891,
+          33366,
+          33751,
+          34015,
+          34201,
+          34623,
+          35223,
+          35234,
+          35660,
+          35878,
+          35901,
+          36576,
+          36677,
+          37389,
+          37973,
+          38463,
+          38728,
+          38895,
+          40270,
+          41096,
+          41263,
+          41580,
+          41873,
+          42103,
+          42781,
+          42794,
+          43082,
+          44776,
+          46882,
+          47374,
+          47939,
+          48116,
+          48773,
+          49778,
+          50673,
+          50884,
+          51707,
+          53835,
+          54557,
+          54984,
+          55193,
+          55429,
+          55995,
+          56651,
+          56847,
+          57088,
+          57970,
+          60505,
+          61112,
+          61246,
+          62427,
+          62464,
+          63888,
+          64140,
+          64213,
+          30,
+          3987,
+          5817,
+          24295,
+          37336,
+          39723,
+          49165,
+          59913
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          14262,
+          15671,
+          20952,
+          24287,
+          24786,
+          24922,
+          26598,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 2,
+          "int": 7
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Glacial Lance",
+            "supports": [
+              "Elemental Armament II",
+              "Ice Bite II",
+              "Ricochet II",
+              "Deliberation",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Deliberation",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Called Shots",
+            "supports": [
+              "Sniper's Mark",
+              "Charged Mark",
+              "Charge Profusion II",
+              "Mark of Siphoning II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Khatal's Rejuvenation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Combat Frenzy",
+            "supports": [
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Perpetual Charge",
+              "Heightened Charges",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Elemental Focus",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Daresso's Passion",
+              "Refraction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Ice",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "179% increased Physical Damage",
+              "Adds 39 to 66 Physical Damage",
+              "+5% to Critical Hit Chance",
+              "28% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Shrine Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "40% increased Spirit",
+              "+33 to Strength",
+              "+33 to Intelligence"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "110% increased Evasion and Energy Shield",
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "+250 to maximum Life",
+              "Gain Deflection Rating equal to 26% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "100% increased Energy Shield",
+              "+73 to maximum Energy Shield",
+              "+174 to maximum Life",
+              "34% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Secured Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "16% increased Attack Speed",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "100% increased Evasion and Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "100% increased Evasion and Energy Shield",
+              "35% increased Movement Speed",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+149 to maximum Life",
+              "+3 to Level of all Projectile Skills",
+              "38% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Infused Edge"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+174 to maximum Life",
+              "+36 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Valako's Roar",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          144,
+          331,
+          2582,
+          3431,
+          3543,
+          3985,
+          5305,
+          5802,
+          7847,
+          8697,
+          8810,
+          9227,
+          9240,
+          9421,
+          10944,
+          11472,
+          11825,
+          12451,
+          12611,
+          13783,
+          13895,
+          14262,
+          14539,
+          15625,
+          15671,
+          16142,
+          17854,
+          18049,
+          18548,
+          19027,
+          19767,
+          19880,
+          20952,
+          21156,
+          21225,
+          21537,
+          22049,
+          22795,
+          22811,
+          23209,
+          23253,
+          24287,
+          24344,
+          24786,
+          24922,
+          25055,
+          25700,
+          26068,
+          26598,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28086,
+          28835,
+          28992,
+          30657,
+          30695,
+          30905,
+          31433,
+          31683,
+          31825,
+          32155,
+          32891,
+          33366,
+          33751,
+          34015,
+          34201,
+          34623,
+          35223,
+          35234,
+          35660,
+          35878,
+          35901,
+          36576,
+          36677,
+          37389,
+          37973,
+          38463,
+          38728,
+          38895,
+          40270,
+          41096,
+          41263,
+          41580,
+          41873,
+          42103,
+          42781,
+          42794,
+          43082,
+          44776,
+          46882,
+          47374,
+          47939,
+          48116,
+          48773,
+          49778,
+          50673,
+          50884,
+          51707,
+          53835,
+          54557,
+          54984,
+          55193,
+          55429,
+          55995,
+          56651,
+          56847,
+          57088,
+          57970,
+          60505,
+          61112,
+          61246,
+          62427,
+          62464,
+          63888,
+          64140,
+          64213,
+          30,
+          3987,
+          5817,
+          24295,
+          37336,
+          39723,
+          49165,
+          59913
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          14262,
+          15671,
+          20952,
+          24287,
+          24786,
+          24922,
+          26598,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 2,
+          "int": 7
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Glacial Lance",
+            "supports": [
+              "Elemental Armament II",
+              "Ice Bite II",
+              "Ricochet II",
+              "Deliberation",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Deliberation",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Called Shots",
+            "supports": [
+              "Sniper's Mark",
+              "Charged Mark",
+              "Charge Profusion II",
+              "Mark of Siphoning II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Fire",
+            "supports": [
+              "Vitality II",
+              "Cannibalism II",
+              "Cool Headed",
+              "Herbalism II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Khatal's Rejuvenation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Combat Frenzy",
+            "supports": [
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Perpetual Charge",
+              "Heightened Charges",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Elemental Focus",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Daresso's Passion"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "179% increased Physical Damage",
+              "Adds 39 to 66 Physical Damage",
+              "+5% to Critical Hit Chance",
+              "28% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Shrine Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "40% increased Spirit",
+              "+33 to Strength",
+              "+33 to Intelligence"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "110% increased Evasion and Energy Shield",
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "+250 to maximum Life",
+              "Gain Deflection Rating equal to 26% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "100% increased Energy Shield",
+              "+73 to maximum Energy Shield",
+              "+174 to maximum Life",
+              "34% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Secured Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "16% increased Attack Speed",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "100% increased Evasion and Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "100% increased Evasion and Energy Shield",
+              "35% increased Movement Speed",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+149 to maximum Life",
+              "+40 to Spirit",
+              "+3 to Level of all Projectile Skills",
+              "38% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Thaumaturgic Generator"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+174 to maximum Life",
+              "+36 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Valako's Roar",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "aspirational",
+        "label": "Aspirational",
+        "phase": "late",
+        "nodes": [
+          60,
+          144,
+          331,
+          1801,
+          2582,
+          3431,
+          3543,
+          5227,
+          5305,
+          5802,
+          7847,
+          8810,
+          9227,
+          9240,
+          9421,
+          10265,
+          10944,
+          11472,
+          11825,
+          12611,
+          13341,
+          13828,
+          13895,
+          14262,
+          14267,
+          14539,
+          15343,
+          15625,
+          15671,
+          15775,
+          16142,
+          17854,
+          17955,
+          18049,
+          18910,
+          19027,
+          19767,
+          19880,
+          21156,
+          21225,
+          21280,
+          21537,
+          22811,
+          23253,
+          24287,
+          24786,
+          25055,
+          25700,
+          26068,
+          26556,
+          26598,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28086,
+          28835,
+          30657,
+          30808,
+          31433,
+          31683,
+          31825,
+          32155,
+          32891,
+          33366,
+          34015,
+          34543,
+          34623,
+          35223,
+          35878,
+          35901,
+          35987,
+          36576,
+          36677,
+          37389,
+          38369,
+          38728,
+          40270,
+          41017,
+          41096,
+          41263,
+          41580,
+          41873,
+          42078,
+          42103,
+          42794,
+          43082,
+          44776,
+          46882,
+          47374,
+          48116,
+          48401,
+          48773,
+          49356,
+          49691,
+          50884,
+          51707,
+          54557,
+          54984,
+          55193,
+          55680,
+          55995,
+          56841,
+          56847,
+          57088,
+          57970,
+          58426,
+          58692,
+          59653,
+          59657,
+          60239,
+          61106,
+          61112,
+          61246,
+          61312,
+          62427,
+          62464,
+          63255,
+          63888,
+          64213,
+          30,
+          3987,
+          5817,
+          24295,
+          37336,
+          39723,
+          49165,
+          59913
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          14262,
+          14267,
+          15671,
+          15775,
+          21280,
+          24287,
+          24786,
+          26598,
+          27500,
+          27705,
+          28050,
+          30657,
+          30808,
+          34015,
+          35901,
+          41017,
+          48116,
+          48401,
+          48773,
+          54984,
+          61312,
+          63888
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 3,
+          "int": 8
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Deliberation",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Called Shots",
+            "supports": [
+              "Sniper's Mark",
+              "Charged Mark",
+              "Charge Profusion II",
+              "Mark of Siphoning II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Ice",
+            "supports": [
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Khatal's Rejuvenation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Combat Frenzy",
+            "supports": [
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Glacial Lance",
+              "Elemental Armament II",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Glacial Lance",
+            "supports": [
+              "Elemental Armament II",
+              "Ice Bite II",
+              "Rakiata's Flow",
+              "Garukhan's Resolve",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Perpetual Charge",
+              "Heightened Charges",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Armour Explosion",
+              "Uruk's Smelting",
+              "Cold Attunement",
+              "Armour Break III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Daresso's Passion"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "Adds 24 to 52 Physical Damage",
+              "178% increased Physical Damage",
+              "73% increased Physical Damage",
+              "+169 to Accuracy Rating",
+              "27% increased Attack Speed",
+              "+21% to Critical Damage Bonus"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Omen Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "+33 to Strength",
+              "+33 to Intelligence",
+              "40% increased Spirit",
+              "25% increased Spirit",
+              "+33 to maximum Mana"
+            ],
+            "runes": [
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Hawker's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+45% to Cold Resistance",
+              "+40% to Lightning Resistance",
+              "+150 to Evasion Rating",
+              "+46 to maximum Energy Shield",
+              "108% increased Evasion and Energy Shield",
+              "+37 to Evasion Rating",
+              "+12 to maximum Energy Shield",
+              "38% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 25% of Evasion Rating"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+57 to maximum Energy Shield",
+              "96% increased Energy Shield",
+              "40% increased Energy Shield",
+              "+43 to maximum Life",
+              "34% increased Critical Hit Chance",
+              "16% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Secured Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 19 to 28 Cold damage to Attacks",
+              "Adds 2 to 48 Lightning damage to Attacks",
+              "14% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sandsworn Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45% to Cold Resistance",
+              "+44% to Lightning Resistance",
+              "+43 to maximum Energy Shield",
+              "90% increased Energy Shield",
+              "35% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+45% to Lightning Resistance",
+              "+14% to Chaos Resistance",
+              "Adds 15 to 20 Physical Damage to Attacks",
+              "Adds 27 to 37 Fire damage to Attacks",
+              "34% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+25% to Cold Resistance",
+              "+12% to all Elemental Resistances",
+              "Adds 6 to 11 Physical Damage to Attacks",
+              "Adds 22 to 35 Fire damage to Attacks",
+              "Adds 14 to 23 Cold damage to Attacks",
+              "13% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Absent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+58 to maximum Energy Shield",
+              "49% increased maximum Energy Shield",
+              "+3 to Level of all Projectile Skills",
+              "35% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Thaumaturgic Generator"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Foe Pause",
+            "mods": [
+              "Chain From Terrain",
+              "Evasion",
+              "Spear Critical Damage",
+              "Spear Damage"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

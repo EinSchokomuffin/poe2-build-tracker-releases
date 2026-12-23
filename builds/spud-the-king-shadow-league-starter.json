@@ -2450,5 +2450,471 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "level-75",
+        "label": "Level 75",
+        "phase": "early",
+        "source": {
+          "name": "The ULTIMATE Shadow Leveling Build",
+          "url": "https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter",
+          "author": "GuyThatDies"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          162,
+          1420,
+          2802,
+          5655,
+          7054,
+          7576,
+          8246,
+          10364,
+          10944,
+          11604,
+          12237,
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          15975,
+          16109,
+          16387,
+          17088,
+          17246,
+          20916,
+          21142,
+          21336,
+          21746,
+          24647,
+          24958,
+          26034,
+          26598,
+          27910,
+          27955,
+          28976,
+          29517,
+          30634,
+          31288,
+          31765,
+          32443,
+          32701,
+          33366,
+          33463,
+          33866,
+          36352,
+          36931,
+          37742,
+          38676,
+          41017,
+          41877,
+          42805,
+          42857,
+          43691,
+          44914,
+          45012,
+          45304,
+          46782,
+          47569,
+          47976,
+          48198,
+          49220,
+          51477,
+          51741,
+          53698,
+          53938,
+          55193,
+          55829,
+          56045,
+          57821,
+          58389,
+          59538,
+          60184,
+          62984,
+          63064,
+          64667,
+          65009,
+          65437,
+          1053,
+          12799,
+          43404,
+          49159
+        ],
+        "weaponSet1": [
+          2500,
+          4083,
+          6030,
+          6078,
+          8246,
+          13890,
+          14658,
+          15986,
+          22517,
+          23374,
+          28976,
+          29458,
+          31288,
+          35644,
+          36085,
+          37548,
+          37742,
+          41601,
+          42959,
+          43677,
+          44360,
+          45012,
+          45193,
+          45304,
+          53150,
+          53595,
+          59644,
+          61119,
+          63365,
+          63431,
+          64462,
+          64667,
+          65009
+        ],
+        "weaponSet2": [
+          1599,
+          3418,
+          9050,
+          12078,
+          12237,
+          12398,
+          14725,
+          16109,
+          18286,
+          18357,
+          24958,
+          25971,
+          26107,
+          31286,
+          31288,
+          31755,
+          32545,
+          33463,
+          34233,
+          35173,
+          36352,
+          39881,
+          41877,
+          49220,
+          50359,
+          50635,
+          51741,
+          52361,
+          52695,
+          53771,
+          55982,
+          57230,
+          60138,
+          64667
+        ],
+        "attributeNodes": [
+          11604,
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          16387,
+          17088,
+          21746,
+          24647,
+          24958,
+          26598,
+          29517,
+          31765,
+          32701,
+          33463,
+          41017,
+          41877,
+          43691,
+          47976,
+          51741,
+          56045,
+          57821,
+          59538,
+          65009
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 15,
+          "int": 8
+        },
+        "attributes": {
+          "str": 5,
+          "dex": 90,
+          "int": 20
+        },
+        "gems": [
+          {
+            "skill": "Bloodstalker",
+            "supports": [
+              "Retreat II",
+              "Lightning Attunement",
+              "Innervate",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Escalating Poison",
+              "Deadly Poison II",
+              "Swift Affliction II",
+              "Excision",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Viper's Bite",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Swift Affliction II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Jagged Edge",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whispers of the Damned",
+            "supports": [
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Plague Bearer",
+            "supports": [
+              "Magnified Area II",
+              "Bursting Plague"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Rapid Attacks I",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ethereal Knives",
+            "supports": [
+              "Brutality II",
+              "Deliberation",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "107% increased Physical Damage",
+              "Adds 20 to 31 Cold Damage",
+              "+22 to Accuracy Rating",
+              "+19% to Critical Damage Bonus",
+              "Causes 24% increased Stun Buildup",
+              "10% increased Light Radius",
+              "Adds 19 to 28 Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Hexed Blade",
+            "itemClass": "Daggers",
+            "mods": [
+              "128% increased Physical Damage",
+              "Adds 11 to 18 Physical Damage",
+              "Adds 1 to 15 Lightning Damage",
+              "+21 to Accuracy Rating",
+              "10% increased Light Radius"
+            ],
+            "runes": [
+              "Lesser Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Shaman Mantle",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+27 to maximum Life",
+              "+36 to Spirit",
+              "+20% to Fire Resistance",
+              "+18% to Lightning Resistance",
+              "+9% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Plumed Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+123 to Evasion Rating",
+              "+131 to maximum Life",
+              "+123 to maximum Mana",
+              "+29% to Fire Resistance",
+              "Gain Deflection Rating equal to 22% of Evasion Rating",
+              "+33% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Elegant Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 7 to 16 Physical Damage to Attacks",
+              "+14 to maximum Life",
+              "+24 to maximum Mana",
+              "+2 to Level of all Melee Skills",
+              "10% increased Critical Hit Chance",
+              "+34% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Cinched Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+30% to Lightning Resistance",
+              "+91 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 16 Physical Damage to Attacks",
+              "+32 to maximum Mana",
+              "+28% to Lightning Resistance",
+              "Gain 4 Mana per enemy killed",
+              "+32% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 11 Physical Damage to Attacks",
+              "+8 to Dexterity",
+              "+14% to all Elemental Resistances",
+              "+23% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20 to maximum Life",
+              "+4 to all Attributes",
+              "+12% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+112 to maximum Life",
+              "+26% to Cold Resistance",
+              "+33% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "58% increased Recovery rate",
+              "27% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "46% increased Amount Recovered",
+              "24% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Topaz Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 17 Mana when Used",
+              "24% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 108 Mana when Used",
+              "23% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 43 Mana when Used",
+              "52% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

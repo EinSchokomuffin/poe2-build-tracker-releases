@@ -2552,5 +2552,924 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-endgame",
+        "label": "Early Endgame",
+        "phase": "early",
+        "nodes": [
+          331,
+          1448,
+          2334,
+          2560,
+          2582,
+          2745,
+          3209,
+          3665,
+          5191,
+          6230,
+          6530,
+          8789,
+          8791,
+          10041,
+          10315,
+          11825,
+          12174,
+          13828,
+          14539,
+          15625,
+          16150,
+          16938,
+          17702,
+          17792,
+          17854,
+          18864,
+          18897,
+          18923,
+          20044,
+          20766,
+          20831,
+          20952,
+          21280,
+          22811,
+          23253,
+          23961,
+          24269,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          28142,
+          28414,
+          28475,
+          29843,
+          29930,
+          30657,
+          30736,
+          30910,
+          31409,
+          31826,
+          32185,
+          32301,
+          32799,
+          32891,
+          33585,
+          34015,
+          34201,
+          34702,
+          35901,
+          35987,
+          37266,
+          38463,
+          38728,
+          39495,
+          39986,
+          41263,
+          41861,
+          42103,
+          42118,
+          42226,
+          43064,
+          44684,
+          44699,
+          44776,
+          44932,
+          46386,
+          47088,
+          47853,
+          48116,
+          48585,
+          48734,
+          48773,
+          49485,
+          49691,
+          50277,
+          50437,
+          50701,
+          51048,
+          51707,
+          52180,
+          52568,
+          53185,
+          53272,
+          54984,
+          55664,
+          56325,
+          57933,
+          58397,
+          59647,
+          59720,
+          62096,
+          62427,
+          62464,
+          63192,
+          63246,
+          63888,
+          64990,
+          65091,
+          765,
+          21519,
+          37769,
+          39887,
+          45228,
+          62743
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          42118,
+          48116,
+          48773,
+          51048,
+          54984,
+          63888
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 11,
+          "int": 10
+        },
+        "attributes": {
+          "str": 55,
+          "dex": 60,
+          "int": 70
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Upheaval",
+              "Slow Potency",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind I (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Feeding Frenzy II",
+              "Hulking Minions",
+              "Rage III",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tame Beast",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Armour Demolisher II",
+              "Rapid Attacks II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tame Beast",
+            "supports": [
+              "Meat Shield II",
+              "Loyalty",
+              "Rage III",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Meat Shield II",
+              "Rapid Casting II",
+              "Last Gasp",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Pin",
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind I (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Malice",
+            "supports": [
+              "Healing Runes",
+              "Vitality I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ball Lightning",
+            "supports": [
+              "Rapid Casting I",
+              "Mobility",
+              "Projectile Acceleration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Warp",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Persistent Ground II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Eternal Mark",
+              "Cooldown Recovery II",
+              "Mark for Death II",
+              "Second Wind III",
+              "Charged Mark"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Guardian Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "Adds 1 to 4 Lightning Damage",
+              "Gain 4 Life per enemy killed",
+              "+5 to Dexterity",
+              "40% increased Physical Damage",
+              "Adds 1 to 4 Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Omen Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence have 8% increased Attack Speed",
+              "Allies in your Presence deal 45% increased Damage",
+              "Allies in your Presence have +9% to all Elemental Resistances",
+              "20% increased Spirit",
+              "+1 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+43 to Spirit",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "36% increased Presence Area of Effect",
+              "+39 to Evasion Rating",
+              "70% increased Evasion Rating"
+            ],
+            "runes": [
+              "Lesser Desert Rune",
+              "Lesser Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+60 to maximum Life",
+              "Gain Deflection Rating equal to 15% of Evasion Rating",
+              "+26% to Fire Resistance",
+              "+19 to Evasion Rating",
+              "+1 to Level of all Minion Skills",
+              "56% increased Evasion Rating"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+60 to maximum Life",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "+26% to Cold Resistance",
+              "+19 to Evasion Rating",
+              "56% increased Evasion Rating"
+            ],
+            "runes": [
+              "Lesser Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Runeforged Cinched Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+60 to maximum Life",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "+26% to Lightning Resistance",
+              "20% increased Movement Speed",
+              "56% increased Evasion Rating"
+            ],
+            "runes": [
+              "Lesser Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+10% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+52 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+10% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+52 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+34 to Spirit",
+              "+11% to Fire Resistance",
+              "+11% to Lightning Resistance",
+              "15% increased Evasion Rating",
+              "+1 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+60 to maximum Life",
+              "+26% to Lightning Resistance",
+              "+52 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Lesser Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lesser Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Antidote Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "t15",
+        "label": "T15+",
+        "phase": "late",
+        "source": {
+          "name": "T15+ Zoo Companion Huntress",
+          "url": "https://mobalytics.gg/poe-2/builds/zoo-companion-huntress-imortilize",
+          "author": "imortilize"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          331,
+          712,
+          1448,
+          2334,
+          2560,
+          2582,
+          2745,
+          3209,
+          3665,
+          5191,
+          6230,
+          6530,
+          8789,
+          8791,
+          10315,
+          11825,
+          12174,
+          12208,
+          12893,
+          13619,
+          13828,
+          14539,
+          15625,
+          16150,
+          16938,
+          17702,
+          17854,
+          18864,
+          18897,
+          18923,
+          20044,
+          20766,
+          20831,
+          20952,
+          21280,
+          22811,
+          23253,
+          23685,
+          23961,
+          24269,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          28142,
+          28414,
+          28475,
+          29843,
+          29930,
+          30657,
+          30736,
+          30871,
+          30910,
+          31409,
+          31826,
+          32185,
+          32301,
+          32799,
+          32891,
+          33585,
+          34015,
+          34201,
+          34702,
+          35901,
+          35987,
+          37266,
+          38463,
+          38728,
+          39495,
+          39986,
+          41263,
+          41861,
+          42103,
+          42118,
+          42658,
+          43064,
+          44684,
+          44699,
+          44776,
+          44932,
+          46386,
+          47088,
+          47853,
+          48116,
+          48585,
+          48768,
+          48773,
+          49485,
+          49691,
+          50277,
+          50437,
+          50701,
+          51048,
+          51707,
+          52180,
+          52568,
+          53185,
+          53272,
+          54984,
+          55664,
+          56325,
+          57933,
+          58397,
+          59647,
+          59720,
+          62096,
+          62427,
+          62464,
+          63192,
+          63246,
+          63566,
+          63888,
+          64990,
+          65091,
+          65167,
+          765,
+          5733,
+          21519,
+          37769,
+          39887,
+          45228,
+          56489,
+          62743
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          42118,
+          42658,
+          48116,
+          48773,
+          51048,
+          54984,
+          63566,
+          63888
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 10,
+          "int": 12
+        },
+        "attributes": {
+          "str": 65,
+          "dex": 70,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Discipline",
+            "supports": [
+              "Vitality I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Feeding Frenzy II",
+              "Hulking Minions",
+              "Rage III",
+              "Minion Mastery",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Azmerian Wolf",
+            "supports": [
+              "Bidding II",
+              "Feeding Frenzy II",
+              "Rage III",
+              "Minion Mastery",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tame Beast",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Armour Demolisher II",
+              "Minion Mastery",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tame Beast",
+            "supports": [
+              "Meat Shield II",
+              "Romira's Requital",
+              "Rage III",
+              "Minion Mastery",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Rapid Attacks II",
+              "Feeding Frenzy II",
+              "Rage III",
+              "Deathmarch",
+              "Essence Harvest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Meat Shield II",
+              "Rapid Casting II",
+              "Last Gasp",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Pin",
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind I (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Upheaval",
+              "Slow Potency",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind I (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Lightning Warp",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Persistent Ground II",
+              "Soul Drain"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Eternal Mark",
+              "Cooldown Recovery II",
+              "Mark for Death II",
+              "Second Wind III",
+              "Overabundance II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Tyranny's Grip",
+            "unique": true,
+            "itemClass": "Spears",
+            "mods": [],
+            "runes": [
+              "Idol of Thruldana"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sylvan's Effigy",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+47 to Spirit",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "36% increased Presence Area of Effect",
+              "+71 to Evasion Rating",
+              "131% increased Evasion Rating"
+            ],
+            "runes": [
+              "Hawk Idol",
+              "Idol of Maxarius"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+24% to Chaos Resistance",
+              "+60 to maximum Life",
+              "+88 to Evasion Rating",
+              "4% increased Spirit Reservation Efficiency of Skills",
+              "+2 to Level of all Minion Skills",
+              "92% increased Evasion Rating"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+60 to maximum Life",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "+26% to Cold Resistance",
+              "+19 to Evasion Rating",
+              "56% increased Evasion Rating"
+            ],
+            "runes": [
+              "Cat Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Runeforged Cinched Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+60 to maximum Life",
+              "Gain Deflection Rating equal to 12% of Evasion Rating",
+              "+26% to Lightning Resistance",
+              "20% increased Movement Speed",
+              "56% increased Evasion Rating"
+            ],
+            "runes": [
+              "Idol of Yeena"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+10% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+52 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+10% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+52 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+34 to Spirit",
+              "+11% to Fire Resistance",
+              "+11% to Lightning Resistance",
+              "15% increased Evasion Rating",
+              "+1 to Level of all Minion Skills"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Darkness Enthroned",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Lesser Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lesser Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Arakaali's Gift",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

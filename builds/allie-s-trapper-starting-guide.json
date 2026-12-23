@@ -2895,5 +2895,1493 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "earlygame-maps",
+        "label": "Earlygame Maps",
+        "phase": "early",
+        "nodes": [
+          722,
+          1420,
+          3630,
+          4664,
+          7054,
+          7576,
+          8644,
+          9652,
+          10364,
+          10944,
+          11604,
+          12398,
+          12925,
+          13457,
+          13890,
+          14725,
+          15343,
+          15775,
+          15829,
+          16109,
+          16387,
+          17088,
+          17246,
+          18286,
+          18357,
+          20380,
+          20916,
+          21142,
+          21227,
+          21336,
+          21746,
+          23046,
+          24062,
+          24647,
+          24958,
+          25070,
+          25361,
+          26034,
+          26556,
+          26598,
+          27834,
+          27910,
+          29408,
+          29474,
+          29726,
+          30643,
+          31288,
+          31755,
+          31765,
+          31888,
+          32443,
+          32701,
+          32903,
+          33366,
+          33866,
+          33964,
+          34233,
+          34300,
+          34324,
+          34449,
+          34912,
+          35304,
+          36290,
+          36352,
+          36479,
+          36778,
+          36931,
+          37688,
+          37691,
+          38676,
+          42750,
+          42805,
+          42857,
+          43691,
+          43877,
+          43938,
+          46146,
+          46782,
+          47976,
+          49220,
+          49356,
+          49652,
+          50359,
+          51040,
+          51522,
+          51741,
+          52464,
+          52695,
+          52971,
+          53287,
+          53698,
+          53938,
+          54351,
+          55114,
+          55193,
+          55829,
+          56045,
+          56453,
+          56493,
+          56838,
+          57230,
+          57538,
+          57821,
+          58389,
+          58692,
+          58779,
+          59538,
+          59657,
+          60138,
+          60239,
+          61196,
+          62496,
+          62624,
+          62984,
+          63365,
+          63659,
+          64295,
+          4991,
+          29322,
+          36668,
+          37563,
+          38263,
+          42151,
+          56451,
+          58418
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          11604,
+          15775,
+          16387,
+          17088,
+          21746,
+          24647,
+          24958,
+          26598,
+          31765,
+          32701,
+          43691,
+          47976,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributes": {
+          "str": 35,
+          "dex": 65,
+          "int": 45
+        },
+        "gems": [
+          {
+            "skill": "Null Trap",
+            "supports": [
+              "Brutality II",
+              "Chaos Attunement",
+              "Rearm II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cluster Trap",
+            "supports": [
+              "Brutality II",
+              "Rearm II",
+              "Heavy Projectiles II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Freezing Trap",
+            "supports": [
+              "Rearm II",
+              "Ice Bite II",
+              "Elemental Armament II",
+              "Heavy Projectiles II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Dart Traps",
+            "supports": [
+              "Living Lightning II",
+              "Lightning Attunement",
+              "Chain II",
+              "Heavy Projectiles II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Deatheater",
+              "Reprieve"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Contingency Plan",
+            "supports": [
+              "Cooldown Recovery II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Efficiency II",
+              "Expanse",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scrap Collector",
+            "supports": [
+              "Harmonic Remnants II",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Knockback",
+              "Mana Leech"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Jaw Trap",
+            "itemClass": "Traps",
+            "mods": [
+              "85% increased Physical Damage",
+              "Adds 10 to 18 Physical Damage",
+              "+3 to Level of all Trap Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "+65 to Evasion Rating",
+              "+22 to maximum Energy Shield",
+              "56% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "+48 to maximum Energy Shield",
+              "56% increased Energy Shield"
+            ],
+            "runes": [
+              "Storm Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "+11 to Evasion Rating",
+              "+9 to maximum Energy Shield",
+              "56% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+80 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "20% increased Movement Speed",
+              "56% increased Energy Shield"
+            ],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+120 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+120 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Bloodstone Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+60 to maximum Life",
+              "+13 to Intelligence",
+              "+2 to Level of all Trap Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Double Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+100 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "26% reduced Charges per use",
+              "71% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "26% reduced Charges per use",
+              "71% more Recovery if used while on Low Mana"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Grounding Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "autobomber-midgame",
+        "label": "Autobomber Midgame",
+        "phase": "mid",
+        "nodes": [
+          364,
+          722,
+          1499,
+          2582,
+          2847,
+          3446,
+          3985,
+          3999,
+          4577,
+          5332,
+          7218,
+          7720,
+          8493,
+          8810,
+          8975,
+          10364,
+          11329,
+          11604,
+          12451,
+          13075,
+          13241,
+          14205,
+          14267,
+          15374,
+          15671,
+          15775,
+          16387,
+          16618,
+          16845,
+          17088,
+          17248,
+          17702,
+          19598,
+          20350,
+          20397,
+          20952,
+          21205,
+          21387,
+          21762,
+          22975,
+          24287,
+          24646,
+          24786,
+          24922,
+          25482,
+          25753,
+          25990,
+          27082,
+          27705,
+          28175,
+          28542,
+          29372,
+          30657,
+          30808,
+          30905,
+          31765,
+          32545,
+          32932,
+          32976,
+          33751,
+          33830,
+          34015,
+          34201,
+          34202,
+          34233,
+          34813,
+          35031,
+          35688,
+          36389,
+          36522,
+          38463,
+          39759,
+          42280,
+          43174,
+          43461,
+          44176,
+          45272,
+          45278,
+          47006,
+          48116,
+          48670,
+          48773,
+          49285,
+          50392,
+          51048,
+          51299,
+          51561,
+          51702,
+          51741,
+          51921,
+          52695,
+          53719,
+          53960,
+          53989,
+          54099,
+          55342,
+          55802,
+          56045,
+          57047,
+          57230,
+          57821,
+          58814,
+          60138,
+          60203,
+          61196,
+          61409,
+          61472,
+          62498,
+          63114,
+          63132,
+          64140,
+          64471,
+          13317,
+          15622,
+          36668,
+          38263,
+          42151,
+          43555,
+          56451,
+          58418
+        ],
+        "weaponSet1": [
+          9050,
+          24062,
+          24958,
+          25971,
+          50635,
+          52464,
+          54351
+        ],
+        "weaponSet2": [
+          22626,
+          26437,
+          35739,
+          37665,
+          42111,
+          45227,
+          51129
+        ],
+        "attributeNodes": [
+          722,
+          2582,
+          2847,
+          3446,
+          8493,
+          8975,
+          11604,
+          13241,
+          14267,
+          15671,
+          15775,
+          16387,
+          16845,
+          17088,
+          17248,
+          17702,
+          20952,
+          21387,
+          21762,
+          22975,
+          24287,
+          24786,
+          24922,
+          27082,
+          27705,
+          28175,
+          30657,
+          30808,
+          31765,
+          34015,
+          34201,
+          38463,
+          48116,
+          48670,
+          48773,
+          51048,
+          51299,
+          51561,
+          51741,
+          51921,
+          53719,
+          53960,
+          54099,
+          55342,
+          55802,
+          56045,
+          57821,
+          58814,
+          61196,
+          62498,
+          63114,
+          64471,
+          24958
+        ],
+        "attributePicks": {
+          "str": 52,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 115,
+          "dex": 170,
+          "int": 10
+        },
+        "gems": [
+          {
+            "skill": "Molten Shower",
+            "supports": [
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Vorana's Siege",
+              "Projectile Acceleration",
+              "Retreat III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Molten Shower",
+            "supports": [
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Projectile Acceleration",
+              "Retreat III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Dart Traps",
+            "supports": [
+              "Chain III",
+              "Fork",
+              "Cooldown Recovery II",
+              "Armour Demolisher II",
+              "Armour Explosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Leap Slam",
+            "supports": [
+              "Brambleslam",
+              "Rage III",
+              "Holy Descent",
+              "Rearm II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Stampede",
+            "supports": [
+              "Brambleslam",
+              "Rage III",
+              "Maim",
+              "Rearm II",
+              "Stomping Ground"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Kaom's Madness",
+              "Fist of War III",
+              "Momentum",
+              "Pursuit III",
+              "Close Combat II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ancestral Cry",
+            "supports": [
+              "Brambleslam",
+              "Rearm II",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Trail of Caltrops",
+            "supports": [
+              "Multishot II",
+              "Rearm II",
+              "Culling Strike II",
+              "Armour Demolisher II",
+              "Armour Explosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Repulsion",
+              "Magnified Area II",
+              "Efficiency II",
+              "Combustion",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cadigan's Masterwork",
+            "supports": [
+              "Cool Headed"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Remnants of Kalguur",
+            "supports": [
+              "Vitality II",
+              "Herbalism II",
+              "Cannibalism II",
+              "Warm Blooded",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Blade Eruption",
+              "Rapid Attacks II",
+              "Combo Finisher II",
+              "Culling Strike II",
+              "Galvanising Blades II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Blade Eruption",
+              "Rapid Attacks II",
+              "Combo Finisher II",
+              "Culling Strike II",
+              "Galvanising Blades II"
+            ],
+            "weaponSet": 2
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Brutus' Lead Sprinkler",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Rune of Nobility"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Brutus' Lead Sprinkler",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [],
+            "runes": [
+              "Warding Rune of Disintegration"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Geofri's Sanctuary",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Soul Core of Jiquani",
+              "Warding Rune of Heart"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Black Sun Crest",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Destroyer Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21 to Strength"
+            ],
+            "runes": [
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+12% to Chaos Resistance",
+              "+100 to maximum Life",
+              "+21% to Lightning Resistance",
+              "+21 to Strength",
+              "25% increased Movement Speed"
+            ],
+            "runes": [
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+9% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+21% to Cold Resistance",
+              "+25 to Strength"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+9% to all Elemental Resistances",
+              "+60 to maximum Life",
+              "+21% to Lightning Resistance",
+              "+25 to Strength"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Astramentis",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Temporal Mastery"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+16% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+26% to Fire Resistance",
+              "+28 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "26% reduced Charges per use",
+              "71% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Grounding Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Against the Darkness",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Increased Strength"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "autobomber-endgame",
+        "label": "Autobomber Endgame",
+        "phase": "late",
+        "nodes": [
+          364,
+          722,
+          1499,
+          2582,
+          2847,
+          3446,
+          3985,
+          3999,
+          4577,
+          5332,
+          7218,
+          7720,
+          8493,
+          8810,
+          8975,
+          10364,
+          11329,
+          11604,
+          12329,
+          12451,
+          13075,
+          13241,
+          14205,
+          14267,
+          15374,
+          15671,
+          15775,
+          16387,
+          16618,
+          16845,
+          17088,
+          17248,
+          17523,
+          17702,
+          18624,
+          19598,
+          20350,
+          20397,
+          20952,
+          21205,
+          21387,
+          21762,
+          22975,
+          24287,
+          24646,
+          24786,
+          24922,
+          25482,
+          25753,
+          25990,
+          27082,
+          27705,
+          28175,
+          28542,
+          29372,
+          30657,
+          30808,
+          30905,
+          31765,
+          32545,
+          32932,
+          32976,
+          33751,
+          33830,
+          34015,
+          34201,
+          34202,
+          34233,
+          34813,
+          35031,
+          35688,
+          36389,
+          36522,
+          38463,
+          39759,
+          42032,
+          42280,
+          43174,
+          43461,
+          44176,
+          45272,
+          45278,
+          47006,
+          48116,
+          48670,
+          48773,
+          49285,
+          50392,
+          51048,
+          51299,
+          51561,
+          51702,
+          51741,
+          51921,
+          52695,
+          53719,
+          53960,
+          53989,
+          54099,
+          55342,
+          55802,
+          56045,
+          57047,
+          57230,
+          57821,
+          58814,
+          60138,
+          60203,
+          61196,
+          61409,
+          61472,
+          62498,
+          63114,
+          63132,
+          64140,
+          64471,
+          13317,
+          15622,
+          36668,
+          38263,
+          42151,
+          43555,
+          56451,
+          58418
+        ],
+        "weaponSet1": [
+          9050,
+          24062,
+          24958,
+          25971,
+          50635,
+          52464,
+          54351
+        ],
+        "weaponSet2": [
+          22626,
+          26437,
+          35739,
+          37665,
+          42111,
+          45227,
+          51129
+        ],
+        "attributeNodes": [
+          722,
+          2582,
+          2847,
+          3446,
+          8493,
+          8975,
+          11604,
+          13241,
+          14267,
+          15671,
+          15775,
+          16387,
+          16845,
+          17088,
+          17248,
+          17702,
+          20952,
+          21387,
+          21762,
+          22975,
+          24287,
+          24786,
+          24922,
+          27082,
+          27705,
+          28175,
+          30657,
+          30808,
+          31765,
+          34015,
+          34201,
+          38463,
+          48116,
+          48670,
+          48773,
+          51048,
+          51299,
+          51561,
+          51741,
+          51921,
+          53719,
+          53960,
+          54099,
+          55342,
+          55802,
+          56045,
+          57821,
+          58814,
+          61196,
+          62498,
+          63114,
+          64471,
+          24958
+        ],
+        "attributePicks": {
+          "str": 52,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 115,
+          "dex": 170,
+          "int": 10
+        },
+        "gems": [
+          {
+            "skill": "Molten Shower",
+            "supports": [
+              "Xoph's Pyre",
+              "Cooldown Recovery II",
+              "Vorana's Siege",
+              "Close Combat II",
+              "Retreat III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Molten Shower",
+            "supports": [
+              "Elemental Armament II",
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Projectile Acceleration",
+              "Retreat III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Dart Traps",
+            "supports": [
+              "Chain III",
+              "Fork",
+              "Cooldown Recovery II",
+              "Armour Demolisher II",
+              "Armour Explosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Leap Slam",
+            "supports": [
+              "Brambleslam",
+              "Rage III",
+              "Holy Descent",
+              "Rearm II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Stampede",
+            "supports": [
+              "Brambleslam",
+              "Rage III",
+              "Maim",
+              "Rearm II",
+              "Stomping Ground"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Kaom's Madness",
+              "Fist of War III",
+              "Momentum",
+              "Pursuit III",
+              "Close Combat II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ancestral Cry",
+            "supports": [
+              "Brambleslam",
+              "Rearm II",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Trail of Caltrops",
+            "supports": [
+              "Multishot II",
+              "Rearm II",
+              "Culling Strike II",
+              "Armour Demolisher II",
+              "Armour Explosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Repulsion",
+              "Magnified Area II",
+              "Efficiency II",
+              "Combustion",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cadigan's Masterwork",
+            "supports": [
+              "Cool Headed"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Remnants of Kalguur",
+            "supports": [
+              "Vitality II",
+              "Herbalism II",
+              "Cannibalism II",
+              "Warm Blooded",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Blade Eruption",
+              "Rapid Attacks II",
+              "Combo Finisher II",
+              "Culling Strike II",
+              "Galvanising Blades II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Blade Eruption",
+              "Rapid Attacks II",
+              "Combo Finisher II",
+              "Culling Strike II",
+              "Galvanising Blades II"
+            ],
+            "weaponSet": 2
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Brutus' Lead Sprinkler",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Rune of Nobility",
+              "Warding Rune of Disintegration"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Palm of the Dreamer",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Perfect Robust Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Geofri's Sanctuary",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Soul Core of Jiquani",
+              "Warding Rune of Heart",
+              "Perfect Robust Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Black Sun Crest",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Legacy of Greymake",
+              "Raven Touched Shard"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Destroyer Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+21% to Cold Resistance",
+              "+34 to Strength",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Perfect Robust Rune",
+              "Perfect Robust Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+12% to Chaos Resistance",
+              "+100 to maximum Life",
+              "+34 to Strength",
+              "25% increased Movement Speed",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Perfect Robust Rune",
+              "Perfect Robust Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Refined Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+23 to all Attributes",
+              "+100 to maximum Life",
+              "+20% to Maximum Quality",
+              "+34 to Strength"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Kalandra's Touch",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Astramentis",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Temporal Mastery"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "26% reduced Charges per use",
+              "71% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Grounding Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 205 Guard"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Against the Darkness",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Increased Strength"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

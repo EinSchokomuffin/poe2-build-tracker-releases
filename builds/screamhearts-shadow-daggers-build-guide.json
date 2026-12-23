@@ -2789,5 +2789,1436 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "41-maps",
+        "label": "41-Maps",
+        "phase": "early",
+        "nodes": [
+          535,
+          722,
+          2091,
+          2408,
+          3419,
+          4423,
+          5655,
+          7576,
+          8246,
+          9663,
+          10364,
+          10944,
+          11604,
+          12237,
+          12253,
+          12890,
+          12925,
+          13890,
+          14267,
+          14658,
+          15775,
+          15829,
+          16387,
+          16705,
+          17088,
+          19359,
+          20677,
+          21746,
+          24647,
+          26034,
+          26565,
+          26598,
+          30808,
+          30973,
+          31288,
+          31765,
+          32701,
+          33366,
+          33866,
+          33989,
+          34324,
+          34621,
+          35696,
+          35755,
+          36479,
+          36778,
+          37691,
+          37742,
+          40024,
+          41017,
+          41886,
+          42118,
+          42747,
+          42750,
+          42805,
+          42857,
+          43691,
+          45012,
+          46146,
+          49220,
+          49320,
+          51741,
+          52215,
+          52245,
+          52695,
+          53150,
+          54058,
+          55193,
+          56045,
+          56366,
+          56453,
+          56838,
+          57230,
+          57821,
+          60138,
+          61196,
+          63365,
+          63759,
+          64462,
+          64667,
+          1894,
+          4991,
+          15622,
+          27091,
+          29322,
+          37563,
+          42151,
+          49902
+        ],
+        "weaponSet1": [
+          3418,
+          6792,
+          7294,
+          9151,
+          10451,
+          12080,
+          12398,
+          25226,
+          27513,
+          27910,
+          33245,
+          36931,
+          37026,
+          38676,
+          39307,
+          42302,
+          53938,
+          62001
+        ],
+        "weaponSet2": [
+          2500,
+          6030,
+          6951,
+          15986,
+          22517,
+          23374,
+          23608,
+          24401,
+          28976,
+          29458,
+          32896,
+          38628,
+          41601,
+          42959,
+          44360,
+          53595,
+          59644,
+          61741
+        ],
+        "attributeNodes": [
+          722,
+          2408,
+          11604,
+          12253,
+          12890,
+          14267,
+          14658,
+          15775,
+          16387,
+          16705,
+          17088,
+          21746,
+          24647,
+          26598,
+          30808,
+          31765,
+          32701,
+          35696,
+          41017,
+          42118,
+          43691,
+          51741,
+          56045,
+          57821,
+          61196
+        ],
+        "attributePicks": {
+          "str": 5,
+          "dex": 5,
+          "int": 1
+        },
+        "attributes": {
+          "str": 25,
+          "dex": 55,
+          "int": 25
+        },
+        "gems": [
+          {
+            "skill": "Whirling Blades",
+            "supports": [
+              "Ricochet II",
+              "Fork",
+              "Brutality II",
+              "Inner Rage"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Deadly Poison II",
+              "Escalating Poison",
+              "Excision",
+              "Swift Affliction II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Blade Vortex",
+            "supports": [
+              "Brutality II",
+              "Burgeon I",
+              "Durability II",
+              "Heft"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Second Wind III",
+              "Beguiling Shades",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Stun II",
+              "Culling Strike II",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Obsidian Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "85% increased Physical Damage",
+              "Adds 10 to 18 Physical Damage",
+              "17% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Bloodletting Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "85% increased Physical Damage",
+              "Adds 10 to 18 Physical Damage",
+              "15% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Mind Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Scalper's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to Evasion Rating",
+              "+16 to maximum Energy Shield",
+              "43% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Gold Circlet",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Critical Hit Chance",
+              "+48 to maximum Energy Shield",
+              "56% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Moulded Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "Adds 6 to 12 Physical Damage to Attacks",
+              "8% increased Attack Speed",
+              "15% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Stone Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "25% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "Leeches 7% of Physical Damage as Life",
+              "Adds 6 to 12 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "Adds 6 to 12 Physical Damage to Attacks",
+              "Leeches 6% of Physical Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+43 to Spirit",
+              "15% increased Critical Hit Chance",
+              "+2 to Level of all Projectile Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+21 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Gargantuan Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Gargantuan Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "mapping",
+        "label": "Mapping",
+        "phase": "mid",
+        "nodes": [
+          535,
+          722,
+          2091,
+          2408,
+          3419,
+          4346,
+          4423,
+          4519,
+          5655,
+          7576,
+          8246,
+          10364,
+          10944,
+          11604,
+          12237,
+          12249,
+          12253,
+          12761,
+          12890,
+          12925,
+          13724,
+          13890,
+          14267,
+          14658,
+          15343,
+          15775,
+          16387,
+          16705,
+          17088,
+          17367,
+          18314,
+          19156,
+          20677,
+          21227,
+          21336,
+          21746,
+          22613,
+          23046,
+          24647,
+          25809,
+          26034,
+          26556,
+          26565,
+          26598,
+          30808,
+          30973,
+          31288,
+          31765,
+          32399,
+          32701,
+          33366,
+          33463,
+          33866,
+          33989,
+          34324,
+          34621,
+          35696,
+          35755,
+          36290,
+          36479,
+          36778,
+          37691,
+          37742,
+          40024,
+          40166,
+          41017,
+          42078,
+          42118,
+          42747,
+          42750,
+          42805,
+          42857,
+          43691,
+          45012,
+          47976,
+          49220,
+          49320,
+          49356,
+          51741,
+          52215,
+          52695,
+          52971,
+          53150,
+          54058,
+          55193,
+          56045,
+          56366,
+          56453,
+          56838,
+          57230,
+          57821,
+          58593,
+          59538,
+          59657,
+          60138,
+          60239,
+          61196,
+          62984,
+          63365,
+          63759,
+          64462,
+          64667,
+          1894,
+          4991,
+          15622,
+          27091,
+          29322,
+          37563,
+          42151,
+          49902
+        ],
+        "weaponSet1": [
+          1599,
+          3418,
+          6792,
+          7294,
+          9151,
+          10451,
+          12080,
+          12398,
+          16109,
+          25226,
+          27513,
+          31286,
+          32443,
+          33245,
+          35173,
+          37026,
+          39307,
+          39881,
+          41811,
+          42302,
+          62001
+        ],
+        "weaponSet2": [
+          2500,
+          6030,
+          15986,
+          22517,
+          23374,
+          23608,
+          24401,
+          28976,
+          29458,
+          32896,
+          38628,
+          41601,
+          42959,
+          44360,
+          45304,
+          53595,
+          59644,
+          61119,
+          61741,
+          63431,
+          64325
+        ],
+        "attributeNodes": [
+          722,
+          2408,
+          11604,
+          12253,
+          12890,
+          14267,
+          14658,
+          15775,
+          16387,
+          16705,
+          17088,
+          21746,
+          24647,
+          26598,
+          30808,
+          31765,
+          32701,
+          33463,
+          35696,
+          41017,
+          42118,
+          43691,
+          47976,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 17,
+          "dex": 7,
+          "int": 2
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 100,
+          "int": 70
+        },
+        "gems": [
+          {
+            "skill": "Whirling Blades",
+            "supports": [
+              "Ricochet II",
+              "Fork",
+              "Brutality II",
+              "Retreat III",
+              "Inner Rage"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Deadly Poison II",
+              "Excision",
+              "Escalating Poison",
+              "Swift Affliction II",
+              "Magnified Area II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ethereal Knives",
+            "supports": [
+              "Brutality II",
+              "Longshot II",
+              "Deliberation",
+              "Heavy Projectiles II",
+              "Heft"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Blade Vortex",
+            "supports": [
+              "Excision",
+              "Hit and Run",
+              "Durability II",
+              "Magnified Area II",
+              "Momentum"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Beguiling Shades",
+              "Second Wind III",
+              "Cooldown Recovery II",
+              "Impale"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Reprieve",
+              "Efficiency II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Mana Leech",
+              "Culling Strike II",
+              "Physical Mastery",
+              "Bone Shrapnel"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Repulsion",
+              "Magnified Area II",
+              "Focused Curse",
+              "Pin",
+              "Stun II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Remnants of Kalguur",
+            "supports": [
+              "Clarity II",
+              "Cannibalism II",
+              "Vitality II",
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Midnight Dirk",
+            "itemClass": "Daggers",
+            "mods": [
+              "170% increased Physical Damage",
+              "+73 to Accuracy Rating",
+              "Adds 16 to 28 Physical Damage",
+              "+2 to Level of all Attack Skills",
+              "37% increased Critical Hit Chance",
+              "You can apply +20 Maximum Impales on targets"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ornate Knife",
+            "itemClass": "Daggers",
+            "mods": [
+              "+12% to Critical Damage Bonus",
+              "170% increased Physical Damage",
+              "+73 to Accuracy Rating",
+              "Adds 16 to 28 Physical Damage",
+              "+2 to Level of all Attack Skills",
+              "25% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "20% increased Attack Speed",
+              "31% increased Magnitude of Damaging Ailments you inflict",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "20% increased Attack Speed",
+              "31% increased Magnitude of Damaging Ailments you inflict",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+11 to maximum Life",
+              "+120 to Evasion Rating",
+              "+37 to maximum Energy Shield",
+              "106% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Jade Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+20 to maximum Life",
+              "25% increased Critical Hit Chance",
+              "+81 to maximum Energy Shield",
+              "113% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Secured Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "Adds 10 to 18 Physical Damage to Attacks",
+              "8% increased Attack Speed",
+              "15% increased Critical Damage Bonus",
+              "56% increased Evasion and Energy Shield",
+              "47% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+180 to maximum Life",
+              "30% increased Movement Speed",
+              "80% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+160 to maximum Life",
+              "Adds 10 to 18 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+160 to maximum Life",
+              "Adds 10 to 18 Physical Damage to Attacks",
+              "+80 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+17 to all Attributes",
+              "+140 to maximum Life",
+              "+47 to Spirit",
+              "+42 to maximum Energy Shield",
+              "20% increased Critical Hit Chance",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Excruciation"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+12% to all Elemental Resistances",
+              "+180 to maximum Life",
+              "+10 to Strength",
+              "+141 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Gargantuan Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Gargantuan Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "min-max",
+        "label": "Min/Max",
+        "phase": "late",
+        "nodes": [
+          535,
+          722,
+          2091,
+          2408,
+          3419,
+          4346,
+          4423,
+          4519,
+          5655,
+          7576,
+          8246,
+          10364,
+          10944,
+          11604,
+          12237,
+          12249,
+          12253,
+          12761,
+          12890,
+          12925,
+          13724,
+          13890,
+          14267,
+          14658,
+          15343,
+          15775,
+          16387,
+          16705,
+          17088,
+          17367,
+          18314,
+          19156,
+          20677,
+          21227,
+          21336,
+          21746,
+          22613,
+          23046,
+          24647,
+          25809,
+          26034,
+          26556,
+          26565,
+          26598,
+          30808,
+          30973,
+          31288,
+          31765,
+          32399,
+          32701,
+          33366,
+          33463,
+          33866,
+          33989,
+          34324,
+          34621,
+          35696,
+          35755,
+          36290,
+          36479,
+          36778,
+          37691,
+          37742,
+          40024,
+          40166,
+          41017,
+          42078,
+          42118,
+          42747,
+          42750,
+          42805,
+          42857,
+          43691,
+          45012,
+          47976,
+          49220,
+          49320,
+          49356,
+          51741,
+          52215,
+          52695,
+          52971,
+          53150,
+          54058,
+          55193,
+          56045,
+          56366,
+          56453,
+          56838,
+          57230,
+          57821,
+          58593,
+          59538,
+          59657,
+          60138,
+          60239,
+          61196,
+          62984,
+          63365,
+          63759,
+          64462,
+          64667,
+          4991,
+          15622,
+          29322,
+          36668,
+          37563,
+          42151,
+          49902,
+          58418
+        ],
+        "weaponSet1": [
+          1599,
+          3418,
+          6792,
+          7294,
+          9151,
+          10451,
+          12080,
+          12398,
+          16109,
+          25226,
+          27513,
+          31286,
+          32443,
+          33245,
+          35173,
+          37026,
+          39307,
+          39881,
+          41811,
+          42302,
+          62001
+        ],
+        "weaponSet2": [
+          2500,
+          6030,
+          15986,
+          22517,
+          23374,
+          23608,
+          24401,
+          28976,
+          29458,
+          32896,
+          38628,
+          41601,
+          42959,
+          44360,
+          45304,
+          53595,
+          59644,
+          61119,
+          61741,
+          63431,
+          64325
+        ],
+        "attributeNodes": [
+          722,
+          2408,
+          11604,
+          12253,
+          12890,
+          14267,
+          14658,
+          15775,
+          16387,
+          16705,
+          17088,
+          21746,
+          24647,
+          26598,
+          30808,
+          31765,
+          32701,
+          33463,
+          35696,
+          41017,
+          42118,
+          43691,
+          47976,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 18,
+          "dex": 6,
+          "int": 2
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 100,
+          "int": 70
+        },
+        "gems": [
+          {
+            "skill": "Whirling Blades",
+            "supports": [
+              "Ricochet II",
+              "Fork",
+              "Brutality II",
+              "Retreat III",
+              "Inner Rage"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Deadly Poison II",
+              "Excision",
+              "Escalating Poison",
+              "Swift Affliction II",
+              "Tacati's Ire"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Blade Vortex",
+            "supports": [
+              "Excision",
+              "Hit and Run",
+              "Durability II",
+              "Uul-Netol's Embrace",
+              "Momentum"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Second Wind III",
+              "Beguiling Shades",
+              "Deatheater",
+              "Impale"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Batwing Brume",
+            "supports": [
+              "Magnified Area II",
+              "Second Wind III",
+              "Cooldown Recovery II",
+              "Brutality II",
+              "Chaos Attunement"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Reprieve",
+              "Efficiency II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Repulsion",
+              "Magnified Area II",
+              "Focused Curse",
+              "Pin",
+              "Stun II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Mana Leech",
+              "Culling Strike II",
+              "Physical Mastery",
+              "Bone Shrapnel"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Remnants of Kalguur",
+            "supports": [
+              "Remnant Resonance",
+              "Abundant Remnants II",
+              "Vitality II",
+              "Cannibalism II",
+              "Khatal's Rejuvenation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Belmund's Bane",
+            "unique": true,
+            "itemClass": "Daggers",
+            "mods": [],
+            "runes": [
+              "Farrul's Rune of the Hunt",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ornate Knife",
+            "itemClass": "Daggers",
+            "mods": [
+              "245% increased Physical Damage",
+              "+175 to Accuracy Rating",
+              "Adds 26 to 44 Physical Damage",
+              "+2 to Level of all Attack Skills",
+              "35% increased Critical Hit Chance",
+              "You can apply +20 Maximum Impales on targets"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "26% increased Attack Speed",
+              "31% increased Magnitude of Damaging Ailments you inflict",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "26% increased Attack Speed",
+              "31% increased Magnitude of Damaging Ailments you inflict",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Cospri's Will",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Jade Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Life",
+              "35% increased Critical Hit Chance",
+              "+142 to Evasion Rating",
+              "+43 to maximum Energy Shield",
+              "140% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Legacy of Erian's Cobble",
+              "Legacy of Keeper of the Arc"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sine Aequo",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+225 to maximum Life",
+              "35% increased Movement Speed",
+              "101% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Uromoti's Soul Core of Attenuation"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+225 to maximum Life",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+203 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+225 to maximum Life",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+203 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+225 to maximum Life",
+              "+57 to Spirit",
+              "35% increased Critical Damage Bonus",
+              "35% increased Critical Hit Chance",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Excruciation"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+225 to maximum Life",
+              "+312 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Gargantuan Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

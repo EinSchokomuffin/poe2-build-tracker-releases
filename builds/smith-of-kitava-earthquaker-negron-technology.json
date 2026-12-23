@@ -2526,5 +2526,1034 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "new-leech-nodes",
+        "label": "New Leech Nodes",
+        "phase": "early",
+        "note": "Weitere Skills des Guides, die die Gem-Daten nicht kennen: Punch.",
+        "nodes": [
+          658,
+          1207,
+          1861,
+          2119,
+          2491,
+          2864,
+          2888,
+          3446,
+          3936,
+          3988,
+          4128,
+          4547,
+          5710,
+          6529,
+          7668,
+          7716,
+          7721,
+          8827,
+          9163,
+          9583,
+          9638,
+          9863,
+          10362,
+          10772,
+          10830,
+          11786,
+          12276,
+          12418,
+          13075,
+          13279,
+          13397,
+          13937,
+          13980,
+          14693,
+          16725,
+          17029,
+          17750,
+          18073,
+          18157,
+          18505,
+          20350,
+          21387,
+          21468,
+          21716,
+          21982,
+          22928,
+          22975,
+          24646,
+          25482,
+          26070,
+          26324,
+          26437,
+          26725,
+          26798,
+          27082,
+          27373,
+          27439,
+          27726,
+          27950,
+          28175,
+          28304,
+          28542,
+          29447,
+          31373,
+          31903,
+          32349,
+          32416,
+          33369,
+          36027,
+          37258,
+          37612,
+          38130,
+          38323,
+          39083,
+          39274,
+          41363,
+          41414,
+          42111,
+          43174,
+          44952,
+          45090,
+          45992,
+          47006,
+          47316,
+          47371,
+          50392,
+          50561,
+          51129,
+          51561,
+          51702,
+          53405,
+          53719,
+          54283,
+          54485,
+          54811,
+          56605,
+          57703,
+          59589,
+          59777,
+          60620,
+          61409,
+          61472,
+          61657,
+          62216,
+          62498,
+          62518,
+          63114,
+          65324,
+          8525,
+          9988,
+          9997,
+          13772,
+          25438,
+          49340,
+          60913,
+          61039,
+          64962
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1207,
+          2864,
+          3446,
+          13279,
+          13397,
+          16725,
+          21387,
+          22928,
+          22975,
+          27082,
+          27373,
+          27439,
+          28175,
+          28304,
+          31903,
+          37258,
+          37612,
+          38323,
+          51561,
+          53405,
+          53719,
+          54811,
+          57703,
+          59777,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 19,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 170,
+          "dex": 25,
+          "int": 25
+        },
+        "gems": [
+          {
+            "skill": "Earthquake",
+            "supports": [
+              "Aftershock II",
+              "Heavy Swing",
+              "Heft",
+              "Overabundance I",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Boneshatter",
+            "supports": [
+              "Ancestral Call II",
+              "Impact Shockwave",
+              "Magnified Area II",
+              "Heavy Swing",
+              "Armour Break III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Bleed IV",
+              "Urgent Totems III",
+              "Hardy Totems II",
+              "Reinforced Totems II",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Leap Slam",
+            "supports": [
+              "Rapid Attacks II",
+              "Opening Move",
+              "Brink II",
+              "Stun II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Deadly Herald",
+              "Magnified Area II",
+              "Fire Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rolling Slam",
+            "supports": [
+              "Aftershock II",
+              "Bleed IV",
+              "Heft",
+              "Momentum",
+              "Armour Break III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II",
+              "Physical Mastery",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Temper Weapon",
+            "supports": [
+              "Elemental Armament II",
+              "Fire Attunement",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Fire Penetration I (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Corrupting Cry II",
+              "Enraged Warcry II",
+              "Echoing Cry"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Seismic Cry",
+            "supports": [
+              "Exposing Cry",
+              "Enraged Warcry II",
+              "Raging Cry",
+              "Tireless"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Raise Shield",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main2",
+            "name": "Massive Greathammer",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "Adds 35 to 67 Physical Damage",
+              "Adds 2 to 7 Fire Damage",
+              "25% increased Attack Speed",
+              "+5 to Level of all Attack Skills",
+              "Grants 2 Life per Enemy Hit",
+              "142% increased Physical Damage",
+              "15% reduced Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Vaal Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "74% increased Armour",
+              "+184 to maximum Life",
+              "35% reduced Attributes Requirements",
+              "+28 to Strength",
+              "+40% of Armour also applies to Elemental Damage",
+              "128 to 150 Physical Thorns damage"
+            ],
+            "runes": [
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Robust Rune",
+              "Greater Robust Rune",
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "80% increased Armour",
+              "+376 to Accuracy Rating",
+              "+174 to maximum Life",
+              "16% increased Rarity of Items found",
+              "+26% to Fire Resistance",
+              "+19% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Knightly Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+90 to Armour",
+              "Adds 10 to 26 Physical Damage to Attacks",
+              "+137 to maximum Life",
+              "+31% to Cold Resistance",
+              "+27% to Lightning Resistance",
+              "+34% of Armour also applies to Elemental Damage"
+            ],
+            "runes": [
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Stone Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+134 to Armour",
+              "+123 to maximum Life",
+              "+29% to Lightning Resistance",
+              "+28% of Armour also applies to Elemental Damage",
+              "20% reduced Slowing Potency of Debuffs on You"
+            ],
+            "runes": [
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "27% increased Fire Damage",
+              "+224 to Accuracy Rating",
+              "+92 to maximum Life",
+              "+28 to Dexterity",
+              "+19% to Chaos Resistance",
+              "Leech 6.82% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 9 to 17 Physical Damage to Attacks",
+              "28% increased Fire Damage",
+              "+105 to maximum Life",
+              "+31 to Intelligence",
+              "+32% to Cold Resistance",
+              "+14% to Cold and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "43% increased Armour",
+              "36% increased Evasion Rating",
+              "+63 to maximum Life",
+              "+3 to Level of all Melee Skills",
+              "23% increased Critical Hit Chance",
+              "+21 to Strength"
+            ],
+            "anoint": [
+              "Stupefy"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ornate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+157 to Armour",
+              "+152 to maximum Life",
+              "37% increased Flask Life Recovery rate",
+              "+31% to Fire Resistance",
+              "+34% to Cold Resistance",
+              "+36% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "69% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "35% increased Duration",
+              "34% Chance to gain a Charges when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "34% increased Duration",
+              "27% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Melee Damage",
+              "Life Leech",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "20% increased Armour",
+              "Empowered Attack Damage",
+              "Knockback",
+              "Stun Threshold"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Fire Penetration",
+              "Maximum Rage",
+              "Ignite Chance",
+              "Stun Buildup"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "current-bleed-build",
+        "label": "Current Bleed Build",
+        "phase": "late",
+        "note": "Weitere Skills des Guides, die die Gem-Daten nicht kennen: Punch.",
+        "nodes": [
+          1200,
+          2491,
+          2864,
+          3446,
+          3936,
+          3988,
+          4128,
+          4547,
+          5710,
+          6529,
+          6655,
+          6839,
+          7716,
+          8493,
+          8800,
+          9163,
+          9638,
+          9737,
+          10362,
+          10830,
+          11786,
+          12276,
+          12418,
+          13075,
+          13937,
+          13980,
+          14693,
+          15182,
+          16725,
+          17029,
+          17825,
+          18073,
+          18157,
+          18505,
+          19011,
+          21387,
+          23036,
+          24646,
+          24766,
+          25482,
+          25711,
+          26324,
+          26725,
+          26798,
+          27082,
+          27296,
+          27373,
+          27950,
+          28175,
+          28492,
+          28982,
+          29447,
+          30123,
+          31373,
+          31566,
+          32349,
+          32416,
+          32564,
+          34210,
+          35015,
+          36027,
+          36522,
+          39083,
+          39190,
+          39581,
+          41363,
+          41414,
+          44952,
+          45090,
+          45363,
+          45992,
+          46325,
+          46931,
+          50561,
+          51561,
+          51702,
+          53405,
+          53719,
+          54099,
+          54127,
+          54283,
+          54485,
+          54811,
+          54818,
+          55190,
+          57379,
+          57703,
+          58038,
+          58528,
+          58718,
+          59208,
+          59480,
+          59589,
+          59777,
+          59785,
+          60620,
+          61409,
+          61472,
+          62498,
+          62518,
+          63114,
+          64284,
+          64471,
+          64939,
+          65322,
+          110,
+          8525,
+          9988,
+          9997,
+          13772,
+          25438,
+          49340,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          13856,
+          16347,
+          18073,
+          18496,
+          26092,
+          28304,
+          30123,
+          37276,
+          49952,
+          52373,
+          52392,
+          52556
+        ],
+        "weaponSet2": [
+          675,
+          1087,
+          6923,
+          13489,
+          19674,
+          21291,
+          30123,
+          32836,
+          41493,
+          50253,
+          57703
+        ],
+        "attributeNodes": [
+          1200,
+          2864,
+          3446,
+          8493,
+          15182,
+          16725,
+          21387,
+          27082,
+          27296,
+          27373,
+          28175,
+          28982,
+          51561,
+          53405,
+          53719,
+          54099,
+          54811,
+          54818,
+          57703,
+          59777,
+          59785,
+          62498,
+          63114,
+          64471,
+          28304
+        ],
+        "attributePicks": {
+          "str": 20,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 120,
+          "dex": 55,
+          "int": 10
+        },
+        "gems": [
+          {
+            "skill": "Raise Shield",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Uruk's Smelting",
+              "Armour Break III",
+              "Hardy Totems II",
+              "Impale",
+              "Urgent Totems III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hammer of the Gods",
+            "supports": [
+              "Bleed III",
+              "Fist of War III",
+              "Heavy Swing",
+              "Rageforged II",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Seismic Cry",
+            "supports": [
+              "Raging Cry",
+              "Tireless",
+              "Olroth's Conviction",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Leap Slam",
+            "supports": [
+              "Stun II",
+              "Brink I",
+              "Rapid Attacks II",
+              "Holy Descent"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Poison III",
+              "Escalating Poison",
+              "Bleed III",
+              "Bursting Plague",
+              "Admixture"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Earthquake",
+            "supports": [
+              "Overabundance I",
+              "Heft",
+              "Poison III",
+              "Bleed III",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Animus Splinters",
+            "supports": [
+              "Sunder",
+              "Brutality II",
+              "Impale",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Daresso's Passion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Bloodhound's Mark",
+            "supports": [
+              "Mark of Siphoning II",
+              "Charged Mark"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Mark For Death (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main2",
+            "name": "Massive Greathammer",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "74% increased Physical Damage",
+              "Adds 49 to 91 Physical Damage",
+              "+161 to Accuracy Rating",
+              "Leeches 8.11% of Physical Damage as Mana",
+              "Causes 76% increased Stun Buildup",
+              "130% increased Physical Damage",
+              "15% reduced Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Tawhoan Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+83 to Armour",
+              "54% increased Armour",
+              "+20% to Fire Resistance",
+              "+41% of Armour also applies to Elemental Damage",
+              "+126 to maximum Life"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Death Mail",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Storm Rune",
+              "Greater Storm Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Constricting Command",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "+119 to maximum Life",
+              "+13 to all Attributes",
+              "9.1 Life Regeneration per second",
+              "Require 4 fewer enemies to be Surrounded"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Runeforged Knightly Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "Adds 8 to 19 Physical Damage to Attacks",
+              "+380 to Accuracy Rating",
+              "+141 to maximum Life",
+              "+30 to Dexterity",
+              "+26% to Cold Resistance"
+            ],
+            "runes": [
+              "Wolf Idol",
+              "Wolf Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Runeforged Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+98 to Armour",
+              "+54 to maximum Life",
+              "+25% to Fire Resistance",
+              "+35% of Armour also applies to Elemental Damage",
+              "+15% to Lightning and Chaos Resistances"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 21 Cold damage to Attacks",
+              "+116 to maximum Life",
+              "+123 to maximum Mana",
+              "+24% to Fire Resistance",
+              "Gain 25 Life per enemy killed",
+              "36% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+333 to Accuracy Rating",
+              "+110 to maximum Life",
+              "8% increased Rarity of Items found",
+              "+29% to Cold Resistance",
+              "+24% to Lightning Resistance",
+              "Leech 7.67% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+440 to Accuracy Rating",
+              "35% increased Armour",
+              "+104 to maximum Life",
+              "+20 to all Attributes",
+              "+33 to Strength",
+              "+14% to Fire and Chaos Resistances"
+            ],
+            "anoint": [
+              "Heavy Weaponry"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+258 to Armour",
+              "+135 to maximum Life",
+              "5% increased Flask Life Recovery rate",
+              "+35% to Fire Resistance",
+              "+186 to Stun Threshold"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "42% increased Amount Recovered",
+              "28% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "53% increased Recovery rate",
+              "26% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 220 Mana when Used",
+              "49% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.20 Charges per Second",
+              "20% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "The Black Cat",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "10% increased Duration",
+              "Lightning Damage of Enemies Hitting you is Unlucky during effect"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Attack Damage",
+              "Melee Damage",
+              "Mace Stun",
+              "Warcry Speed"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Area of Effect",
+              "Bleeding Effect",
+              "Ragewhen Hit",
+              "+1% to Maximum Fire Resistance"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

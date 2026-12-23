@@ -2421,5 +2421,503 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "early",
+        "nodes": [
+          162,
+          535,
+          1420,
+          4346,
+          5207,
+          7054,
+          7207,
+          7294,
+          7576,
+          8246,
+          10364,
+          11252,
+          11604,
+          12253,
+          13724,
+          14262,
+          14725,
+          15829,
+          16109,
+          16387,
+          16705,
+          17088,
+          17246,
+          18314,
+          18357,
+          19206,
+          20236,
+          20677,
+          21142,
+          21336,
+          21945,
+          24647,
+          24958,
+          25070,
+          25361,
+          25809,
+          25971,
+          26034,
+          26556,
+          27513,
+          28371,
+          29408,
+          29527,
+          30634,
+          31288,
+          31765,
+          31840,
+          31888,
+          32183,
+          32443,
+          32545,
+          32671,
+          32683,
+          32903,
+          33463,
+          33866,
+          34233,
+          34300,
+          34324,
+          34621,
+          34814,
+          36352,
+          37026,
+          37691,
+          37742,
+          39307,
+          39911,
+          41017,
+          41877,
+          42078,
+          42750,
+          42805,
+          42857,
+          43691,
+          45012,
+          46146,
+          46442,
+          47569,
+          47976,
+          49220,
+          49356,
+          49996,
+          50587,
+          50635,
+          51741,
+          53065,
+          53149,
+          53150,
+          55829,
+          56045,
+          56453,
+          56838,
+          57821,
+          58389,
+          58593,
+          59538,
+          59657,
+          60184,
+          60239,
+          60560,
+          61196,
+          62984,
+          63064,
+          63084,
+          64462,
+          1053,
+          11312,
+          12799,
+          25344,
+          40007,
+          43404,
+          49159,
+          63282
+        ],
+        "weaponSet1": [
+          10011,
+          11836,
+          11871,
+          12398,
+          27955,
+          28441,
+          32721,
+          38342,
+          44914,
+          51477,
+          53471,
+          61718
+        ],
+        "weaponSet2": [
+          13890,
+          24883,
+          26211,
+          26572,
+          37548,
+          39128,
+          44573,
+          47514,
+          54545,
+          55377,
+          63365,
+          65498
+        ],
+        "attributeNodes": [
+          11604,
+          12253,
+          14262,
+          16387,
+          16705,
+          17088,
+          24647,
+          24958,
+          31765,
+          32183,
+          33463,
+          41017,
+          41877,
+          43691,
+          47976,
+          49996,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 5,
+          "dex": 1,
+          "int": 1
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Shadow Assault",
+            "supports": [
+              "Impale",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Brutality II",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blade of Night",
+            "supports": [
+              "Ancestral Call II",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Momentum",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Into The Shadows",
+            "supports": [
+              "Cooldown Recovery II",
+              "Conceal",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Beguiling Shades",
+              "Conceal",
+              "Cooldown Recovery II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Rapid Casting II",
+              "Reprieve"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Jagged Edge",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shadow Extraction",
+            "supports": [
+              "Ancestral Call II",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Brutality II",
+              "Armour Implosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cloak of Darkness",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siege of Sands",
+            "supports": [
+              "Meginord's Pride",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Sandblast",
+            "supports": [
+              "Prolonged Duration II",
+              "Eroding Sands",
+              "Culling Strike II",
+              "Armour Explosion"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Break Posture (in den Gem-Daten unbekannt)."
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Spectral Kris",
+            "itemClass": "Daggers",
+            "mods": [
+              "117% increased Physical Damage",
+              "Adds 16 to 36 Physical Damage",
+              "+3 to Level of all Melee Skills",
+              "Leeches 7.9% of Physical Damage as Mana",
+              "+7 to Maximum Darkness"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Honed Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "60% increased Physical Damage",
+              "+147 to Accuracy Rating",
+              "Adds 10 to 24 Physical Damage",
+              "91% increased Physical Damage",
+              "30% reduced Attribute Requirements",
+              "Gain 15 Mana per enemy killed",
+              "+7 to Maximum Darkness"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Gothic Sword",
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "129% increased Physical Damage",
+              "Adds 2 to 82 Lightning Damage",
+              "Adds 7 to 14 Fire Damage",
+              "Leeches 5.9% of Physical Damage as Mana",
+              "Grants 5 Life per Enemy Hit",
+              "Causes 47% increased Stun Buildup"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Elysium",
+            "unique": true,
+            "itemClass": "One Hand Swords",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Rambler Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+245 to maximum Life",
+              "+51 to Spirit",
+              "83% increased Evasion and Energy Shield",
+              "+40% to Lightning Resistance",
+              "+27% to Fire Resistance",
+              "+11% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Shaded Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+152 to maximum Life",
+              "71% increased Evasion and Energy Shield",
+              "+93 to Evasion Rating",
+              "+29 to maximum Energy Shield",
+              "+27% to Fire Resistance",
+              "+28% to Lightning Resistance",
+              "+21% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "68% increased Evasion and Energy Shield",
+              "+140 to maximum Life",
+              "Adds 12 to 27 Physical Damage to Attacks",
+              "Gain 5 Life per Enemy Hit with Attacks",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "24% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bladed Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+88 to maximum Mana",
+              "30% increased Movement Speed",
+              "+139 to maximum Life",
+              "+29 to Intelligence",
+              "+26% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 7 to 17 Physical Damage to Attacks",
+              "+139 to maximum Life",
+              "34% increased Cold Damage",
+              "+28 to Strength",
+              "+35% to Fire Resistance",
+              "+38% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 13 to 23 Physical Damage to Attacks",
+              "Adds 20 to 33 Fire damage to Attacks",
+              "+144 to Evasion Rating",
+              "+27 to Strength",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "+27% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+122 to maximum Life",
+              "+76 to maximum Energy Shield",
+              "+24 to all Attributes",
+              "+42% to Cold Resistance",
+              "+15% to all Elemental Resistances",
+              "37% increased Spell Damage"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+108 to maximum Mana",
+              "29% increased Flask Mana Recovery rate",
+              "+29 to Strength",
+              "+36% to Lightning Resistance",
+              "+172 to maximum Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

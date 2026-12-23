@@ -3038,5 +3038,1643 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "end-game",
+        "label": "End Game",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          95,
+          364,
+          1200,
+          1218,
+          1433,
+          2491,
+          2847,
+          3446,
+          4345,
+          6077,
+          7716,
+          7721,
+          7960,
+          8493,
+          8737,
+          8983,
+          9163,
+          10362,
+          11248,
+          11786,
+          14598,
+          14945,
+          15782,
+          16168,
+          17029,
+          18157,
+          18448,
+          20115,
+          21387,
+          21568,
+          22975,
+          23888,
+          25374,
+          25482,
+          25927,
+          26196,
+          26324,
+          26532,
+          26725,
+          26926,
+          27082,
+          27296,
+          27726,
+          27950,
+          28175,
+          28510,
+          29399,
+          29447,
+          30141,
+          31238,
+          32416,
+          32847,
+          32976,
+          33240,
+          33612,
+          34202,
+          35560,
+          35645,
+          36629,
+          37594,
+          38707,
+          39710,
+          40200,
+          40894,
+          41511,
+          41657,
+          42350,
+          43979,
+          44659,
+          44872,
+          44952,
+          45885,
+          45969,
+          45992,
+          46023,
+          46628,
+          47168,
+          47263,
+          48552,
+          49285,
+          49734,
+          50104,
+          50837,
+          51446,
+          51561,
+          51702,
+          51821,
+          52125,
+          53719,
+          54099,
+          54127,
+          54232,
+          54282,
+          54521,
+          55190,
+          59777,
+          59779,
+          59785,
+          60620,
+          61438,
+          61842,
+          62498,
+          63114,
+          64471,
+          762,
+          1988,
+          15044,
+          29162,
+          30151,
+          32637,
+          36252,
+          44371,
+          54892
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1200,
+          1433,
+          2847,
+          3446,
+          8493,
+          11248,
+          15782,
+          16168,
+          18448,
+          20115,
+          21387,
+          21568,
+          22975,
+          25374,
+          27082,
+          27296,
+          28175,
+          28510,
+          30141,
+          31238,
+          36629,
+          38707,
+          39710,
+          42350,
+          44659,
+          44872,
+          45885,
+          45969,
+          46628,
+          47168,
+          47263,
+          48552,
+          49734,
+          50104,
+          51561,
+          51821,
+          52125,
+          53719,
+          54099,
+          54232,
+          54282,
+          54521,
+          59777,
+          59785,
+          61438,
+          62498,
+          63114,
+          64471
+        ],
+        "attributePicks": {
+          "str": 17,
+          "dex": 0,
+          "int": 1
+        },
+        "attributes": {
+          "str": 25,
+          "dex": 45,
+          "int": 80
+        },
+        "gems": [
+          {
+            "skill": "Supporting Fire",
+            "supports": [
+              "Bidding II",
+              "Muster",
+              "Kurgal's Leash",
+              "Lightning Attunement",
+              "Hulking Minions"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Muster",
+              "Bidding II",
+              "Multishot II",
+              "Fire Attunement",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Last Gasp",
+              "Rapid Attacks II",
+              "Muster",
+              "Culling Strike I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Muster",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Mark for Death II",
+              "Charged Mark",
+              "Prolonged Duration II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Upwelling II",
+              "Slow Potency",
+              "Ritualistic Curse",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [
+              "Muster",
+              "Rapid Attacks II",
+              "Armour Break II",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Trenchtimbre",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Rune of Leadership",
+              "Greater Rune of Leadership"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "+17% to all Elemental Resistances",
+              "+25 to maximum Mana",
+              "Allies in your Presence deal 65% increased Damage",
+              "19% increased Spirit",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Xipocado's Soul Core of Dominion",
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Fungal Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 1 to 111 Lightning Damage",
+              "Causes 61% increased Stun Buildup",
+              "87% increased Elemental Damage with Attacks",
+              "26% increased Attack Speed",
+              "+3 to Level of all Attack Skills",
+              "Empowered Attacks deal 86% increased Damage"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "The Brass Dome",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Robust Rune",
+              "Greater Robust Rune",
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+36% to Cold Resistance",
+              "+5 to Strength",
+              "+15 to maximum Mana",
+              "+2 to Level of all Minion Skills",
+              "5% increased Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+160 to maximum Life",
+              "+26% to Fire Resistance",
+              "+11% to Lightning Resistance",
+              "+31 to Strength",
+              "+69 to Armour",
+              "27% increased Armour"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+31 to Strength",
+              "+12 to Armour",
+              "35% increased Movement Speed",
+              "10% increased Armour"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+11 to all Attributes",
+              "15% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "Adds 11 to 21 Fire damage to Attacks",
+              "+31 to Strength",
+              "+90 to maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+120 to maximum Life",
+              "Gain 41 Life per enemy killed",
+              "+36% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "+31 to Strength",
+              "+31 to Intelligence"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+10 to maximum Life",
+              "+5 to Intelligence",
+              "+2 to Level of all Minion Skills"
+            ],
+            "anoint": [
+              "Growing Swarm"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Meginord's Girdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "prefix-heart-of-the-well-"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "deep-late-game",
+        "label": "Deep Late Game",
+        "phase": "mid",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          95,
+          364,
+          1200,
+          1433,
+          2491,
+          2847,
+          3446,
+          4140,
+          4345,
+          5314,
+          6077,
+          6287,
+          7716,
+          7721,
+          7960,
+          8493,
+          8737,
+          9163,
+          10362,
+          11741,
+          11786,
+          14428,
+          14598,
+          15809,
+          15885,
+          16168,
+          17029,
+          17702,
+          18157,
+          18160,
+          21205,
+          21387,
+          22783,
+          23382,
+          25374,
+          25482,
+          25927,
+          26196,
+          26324,
+          26532,
+          26725,
+          26926,
+          26945,
+          27082,
+          27296,
+          27726,
+          27950,
+          28175,
+          28510,
+          28982,
+          29009,
+          29447,
+          29611,
+          30720,
+          31175,
+          31238,
+          32349,
+          32416,
+          32474,
+          32847,
+          32976,
+          33722,
+          34202,
+          35560,
+          35645,
+          36629,
+          39131,
+          41511,
+          41657,
+          41768,
+          42280,
+          42350,
+          43979,
+          44176,
+          44659,
+          44952,
+          45272,
+          45885,
+          45969,
+          45992,
+          46023,
+          46882,
+          47168,
+          47931,
+          48552,
+          49285,
+          49512,
+          50104,
+          50837,
+          51048,
+          51561,
+          52125,
+          53719,
+          54036,
+          54099,
+          54127,
+          54232,
+          54282,
+          54485,
+          54521,
+          55190,
+          55802,
+          57047,
+          57703,
+          58814,
+          59093,
+          59362,
+          59777,
+          59779,
+          59785,
+          60620,
+          61419,
+          61438,
+          62498,
+          63114,
+          64471,
+          762,
+          1988,
+          15044,
+          29162,
+          30151,
+          32560,
+          36252,
+          44371,
+          54892
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1200,
+          1433,
+          2847,
+          3446,
+          4140,
+          5314,
+          8493,
+          11741,
+          15885,
+          16168,
+          17702,
+          21387,
+          23382,
+          25374,
+          27082,
+          27296,
+          28175,
+          28510,
+          28982,
+          29009,
+          29611,
+          31238,
+          32474,
+          33722,
+          36629,
+          39131,
+          41768,
+          42350,
+          44659,
+          45885,
+          45969,
+          47168,
+          47931,
+          48552,
+          49512,
+          50104,
+          51048,
+          51561,
+          52125,
+          53719,
+          54099,
+          54232,
+          54282,
+          54521,
+          55802,
+          57703,
+          58814,
+          59093,
+          59362,
+          59777,
+          59785,
+          61438,
+          62498,
+          63114,
+          64471
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 25,
+          "dex": 45,
+          "int": 140
+        },
+        "gems": [
+          {
+            "skill": "Supporting Fire",
+            "supports": [
+              "Bidding II",
+              "Muster",
+              "Kurgal's Leash",
+              "Uul-Netol's Embrace",
+              "Dialla's Desire"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Despair",
+              "Slow Potency",
+              "Ritualistic Curse",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Voltaic Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Last Gasp",
+              "Fire Attunement",
+              "Multishot II",
+              "Bidding II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Last Gasp",
+              "Rapid Attacks II",
+              "Culling Strike II",
+              "Minion Mastery",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Rapid Casting II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Storm Mage",
+            "supports": [
+              "Lasting Shock",
+              "Rapid Casting II",
+              "Muster"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge, Shock Conduction (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [
+              "Uruk's Smelting",
+              "Muster",
+              "Armour Break III",
+              "Culling Strike II",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Minion Mastery",
+              "Freeze",
+              "Muster",
+              "Rapid Casting II",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Minion Mastery",
+              "Rapid Attacks II",
+              "Muster",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chober Chaber",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Rune of Leadership",
+              "Greater Rune of Leadership",
+              "Greater Rune of Leadership",
+              "Greater Rune of Leadership"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "+17% to all Elemental Resistances",
+              "+25 to maximum Mana",
+              "Allies in your Presence deal 65% increased Damage",
+              "19% increased Spirit",
+              "+5 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Xipocado's Soul Core of Dominion",
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Fungal Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 1 to 111 Lightning Damage",
+              "Causes 61% increased Stun Buildup",
+              "87% increased Elemental Damage with Attacks",
+              "26% increased Attack Speed",
+              "+3 to Level of all Attack Skills",
+              "Empowered Attacks deal 86% increased Damage"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Fox Idol",
+              "Hawk Idol",
+              "Panther Idol",
+              "Carved Majesty",
+              "The Greatwolf's Rune of Willpower"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+36% to Cold Resistance",
+              "+31 to Intelligence",
+              "+15 to maximum Mana",
+              "+2 to Level of all Minion Skills",
+              "5% increased Armour"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+10 to maximum Life",
+              "+31 to Strength",
+              "+31 to Intelligence",
+              "10% increased Armour",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Greater Robust Rune",
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Elegant Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+36% to Lightning Resistance",
+              "+31 to Strength",
+              "+312 to Armour",
+              "+44% of Armour also applies to Elemental Damage",
+              "35% increased Movement Speed",
+              "45% increased Armour"
+            ],
+            "runes": [
+              "Greater Robust Rune",
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+26% to Fire Resistance",
+              "+31% to Lightning Resistance",
+              "+31 to Strength",
+              "+5 to Intelligence",
+              "+203 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+15% to all Elemental Resistances",
+              "+31% to Fire Resistance",
+              "+31 to Strength",
+              "+5 to Intelligence",
+              "Minions deal 60% increased Damage if you've Hit Recently"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+23 to all Attributes",
+              "+160 to maximum Life",
+              "+30 to Spirit",
+              "+34 to Intelligence",
+              "+4 to Level of all Minion Skills"
+            ],
+            "anoint": [
+              "Gigantic Following"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+160 to maximum Life",
+              "+41% to Cold Resistance",
+              "+34 to Strength",
+              "+312 to Armour",
+              "+2 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Megalomaniac",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": []
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Armour",
+              "Increased Intelligence"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Armour",
+              "Increased Intelligence"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Increased Strength"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Increased Strength"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Increased Strength"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "end-game-crit",
+        "label": "End Game Crit",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          95,
+          364,
+          1200,
+          1433,
+          2491,
+          2847,
+          3251,
+          3446,
+          4140,
+          4345,
+          5314,
+          6077,
+          7716,
+          7960,
+          8493,
+          8737,
+          10131,
+          10247,
+          10362,
+          10830,
+          11376,
+          11741,
+          11786,
+          14598,
+          15809,
+          15885,
+          17702,
+          18157,
+          18160,
+          21205,
+          21387,
+          21755,
+          21984,
+          22783,
+          23382,
+          23888,
+          24646,
+          25482,
+          25927,
+          26196,
+          26725,
+          26926,
+          26945,
+          27082,
+          27296,
+          28175,
+          28370,
+          28510,
+          28982,
+          29009,
+          29399,
+          29447,
+          29611,
+          30720,
+          31175,
+          31238,
+          32349,
+          32474,
+          32847,
+          32976,
+          33722,
+          34199,
+          34202,
+          35560,
+          35645,
+          39131,
+          39567,
+          41511,
+          41768,
+          42280,
+          42350,
+          43557,
+          43979,
+          44176,
+          45272,
+          45885,
+          46554,
+          46882,
+          47168,
+          47759,
+          47931,
+          48552,
+          48635,
+          49285,
+          49512,
+          50104,
+          50720,
+          50816,
+          50837,
+          51048,
+          51446,
+          51561,
+          52125,
+          53719,
+          54036,
+          54099,
+          54127,
+          54282,
+          54485,
+          54521,
+          55190,
+          55802,
+          56910,
+          57047,
+          57703,
+          58814,
+          59093,
+          59362,
+          59589,
+          59777,
+          59779,
+          59785,
+          61409,
+          61419,
+          61438,
+          62498,
+          62677,
+          63114,
+          63526,
+          64471,
+          762,
+          1988,
+          15044,
+          29162,
+          30151,
+          32637,
+          36252,
+          44371,
+          54892
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1200,
+          1433,
+          2847,
+          3251,
+          3446,
+          4140,
+          5314,
+          8493,
+          10131,
+          10247,
+          11741,
+          15885,
+          17702,
+          21387,
+          21755,
+          23382,
+          27082,
+          27296,
+          28175,
+          28370,
+          28510,
+          28982,
+          29009,
+          29611,
+          31238,
+          32474,
+          33722,
+          39131,
+          41768,
+          42350,
+          45885,
+          46554,
+          47168,
+          47931,
+          48552,
+          48635,
+          49512,
+          50104,
+          51048,
+          51561,
+          52125,
+          53719,
+          54099,
+          54282,
+          54521,
+          55802,
+          57703,
+          58814,
+          59093,
+          59362,
+          59777,
+          59785,
+          61438,
+          62498,
+          62677,
+          63114,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 44,
+          "dex": 0,
+          "int": 14
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 80,
+          "int": 130
+        },
+        "gems": [
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Life Leech I",
+              "Bleed I",
+              "Behead II",
+              "Rage I",
+              "Volcanic Eruption"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Supporting Fire",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Uul-Netol's Embrace",
+              "Lightning Attunement",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Malice",
+            "supports": [
+              "Clarity II",
+              "Upwelling II",
+              "Her Declaration",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blink",
+            "supports": [
+              "Cooldown Recovery II",
+              "Rapid Casting II",
+              "Mobility"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Storm Mage",
+            "supports": [
+              "Withering Touch",
+              "Chain III",
+              "Last Gasp",
+              "Shock"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Multishot II",
+              "Last Gasp",
+              "Rapid Casting II",
+              "Withering Touch"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Rapid Attacks II",
+              "Heft",
+              "Last Gasp",
+              "Muster",
+              "Withering Touch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Enfeeble",
+              "Magnified Area II",
+              "Ritualistic Curse",
+              "Seraph's Heart"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Multishot II",
+              "Last Gasp",
+              "Rapid Attacks II",
+              "Withering Touch"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Withering Touch",
+              "Last Gasp",
+              "Minion Mastery",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [
+              "Muster",
+              "Heavy Swing",
+              "Rapid Attacks II",
+              "Last Gasp",
+              "Withering Touch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Brutus' Brain",
+              "Rapid Casting II",
+              "Minion Mastery",
+              "Slow Potency"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chober Chaber",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "+81 Intelligence Requirement",
+              "Adds 62 to 111 Physical Damage",
+              "+96 to maximum Mana",
+              "+49 to Spirit",
+              "+4 to Level of all Minion Skills",
+              "Increases and Reductions to Minion Damage also affect you"
+            ],
+            "runes": [
+              "Greater Rune of Leadership",
+              "Greater Rune of Leadership"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Omen Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "+76 to maximum Mana",
+              "Allies in your Presence deal 1 to 21 added Attack Lightning Damage",
+              "+5 to Level of all Minion Skills",
+              "+26 to Strength",
+              "Minions have 38% increased maximum Life",
+              "29% increased Spirit"
+            ],
+            "runes": [
+              "Xipocado's Soul Core of Dominion"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [
+              "326% increased Armour, Evasion and Energy Shield",
+              "+7 to all Attributes per Socket filled",
+              "+9% to all Elemental Resistances per Socket filled",
+              "+13 to Spirit per Socket filled"
+            ],
+            "runes": [
+              "Fox Idol",
+              "Hawk Idol",
+              "The Greatwolf's Rune of Willpower",
+              "Panther Idol",
+              "Carved Majesty"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Masked Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+179 to Armour",
+              "+128 to maximum Life",
+              "+2 to Level of all Minion Skills",
+              "+32% to Fire Resistance",
+              "+22% to Chaos Resistance",
+              "79% increased Armour"
+            ],
+            "runes": [
+              "Idol of Ralakesh"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ornate Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+142 to Armour",
+              "76% increased Armour",
+              "+138 to maximum Life",
+              "+24 to Dexterity",
+              "+23% to Chaos Resistance",
+              "+37% of Armour also applies to Elemental Damage"
+            ],
+            "runes": [
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+186 to Armour",
+              "98% increased Armour",
+              "+23 to Strength",
+              "+36% to Fire Resistance",
+              "+32% to Lightning Resistance",
+              "35% increased Movement Speed"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+108 to Evasion Rating",
+              "+76 to maximum Mana",
+              "+11 to all Attributes",
+              "+29 to Strength",
+              "Minions deal 27% increased Damage",
+              "Minions have 20% increased Critical Damage Bonus"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Pearl Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+115 to maximum Life",
+              "+104 to maximum Mana",
+              "+15 to all Attributes",
+              "+37 to Strength",
+              "+39 to Intelligence"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Bloodstone Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+94 to maximum Life",
+              "7% increased maximum Life",
+              "+81 to maximum Mana",
+              "+3 to Level of all Minion Skills",
+              "Minions have 20% increased Cooldown Recovery Rate"
+            ],
+            "anoint": [
+              "Growing Swarm"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Double Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+188 to Armour",
+              "+131 to maximum Life",
+              "+55% to Cold Resistance",
+              "+54% to Lightning Resistance",
+              "+47% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "64% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Gargantuan Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "65% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "22% Chance to gain a Charges when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Grants Onslaught during effect"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Defend with 200% of Armour during effect"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Elemental Damage",
+              "Minion Damage",
+              "14% increased Critical Hit Chance",
+              "Minion Critical Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Offering Life",
+              "Minion Critical Chance",
+              "Shapeshift Speed"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "26% increased Spell Damage",
+              "Minion Critical Chance",
+              "Minion Critical Multiplier"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield Delay",
+              "Minion Damage",
+              "Minion Critical Chance",
+              "Minion Critical Multiplier"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Withered Effect",
+              "19% increased Critical Hit Chance",
+              "Minion Critical Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Curse Area",
+              "Minion Damage",
+              "Minion Critical Chance",
+              "Minion Critical Multiplier"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Elemental Damage",
+              "Minion Damage",
+              "Minion Critical Chance",
+              "Shock Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Shapeshift Damage",
+              "Minion Critical Chance",
+              "Minion Critical Multiplier"
+            ]
+          },
+          {
+            "name": "Megalomaniac",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

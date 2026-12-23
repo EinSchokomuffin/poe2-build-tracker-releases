@@ -1876,5 +1876,1442 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mapping",
+        "label": "Early Mapping",
+        "phase": "early",
+        "source": {
+          "name": "Minion Army Spirit Walker Leveling and Endgame",
+          "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          712,
+          722,
+          1140,
+          1448,
+          2582,
+          3170,
+          3209,
+          3665,
+          5191,
+          5227,
+          6530,
+          8789,
+          8791,
+          10315,
+          11825,
+          12893,
+          13828,
+          14267,
+          14539,
+          15343,
+          15507,
+          15625,
+          15671,
+          15775,
+          16150,
+          16938,
+          17702,
+          17854,
+          17955,
+          18314,
+          18519,
+          18923,
+          20766,
+          20952,
+          21280,
+          22811,
+          23961,
+          24287,
+          24786,
+          24922,
+          26034,
+          26432,
+          26556,
+          27500,
+          27705,
+          28050,
+          28142,
+          28414,
+          28475,
+          29930,
+          30657,
+          30808,
+          30910,
+          31765,
+          31826,
+          32185,
+          32799,
+          32943,
+          33255,
+          33585,
+          34015,
+          34201,
+          34324,
+          34702,
+          35901,
+          35987,
+          37220,
+          37266,
+          38463,
+          38728,
+          39495,
+          39986,
+          41861,
+          42078,
+          42805,
+          43064,
+          44684,
+          44699,
+          44776,
+          46386,
+          46402,
+          47088,
+          47853,
+          48116,
+          48401,
+          48773,
+          49356,
+          50342,
+          51048,
+          51707,
+          52568,
+          54984,
+          55664,
+          56838,
+          57821,
+          57933,
+          58593,
+          59647,
+          59657,
+          59720,
+          60239,
+          61312,
+          62096,
+          62464,
+          63192,
+          63246,
+          63888,
+          65091,
+          65161,
+          65167,
+          5733,
+          56489,
+          28254,
+          26294,
+          41401,
+          37769,
+          62743,
+          62424
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          1140,
+          2582,
+          11825,
+          14267,
+          15507,
+          15671,
+          15775,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          30657,
+          30808,
+          31765,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48401,
+          48773,
+          51048,
+          54984,
+          57821,
+          61312,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 5,
+          "int": 1
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Feeding Frenzy I",
+              "Loyalty",
+              "Hulking Minions",
+              "Minion Splash II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy I",
+              "Rage III",
+              "Rapid Attacks II",
+              "Hulking Minions",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy I",
+              "Minion Splash II",
+              "Rage III",
+              "Rapid Attacks II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Elemental Army",
+              "Meat Shield II",
+              "Danse Macabre",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Mark for Death II",
+              "Eternal Mark",
+              "Charged Mark",
+              "Second Wind III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Last Gasp",
+              "Deathmarch",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Cursed Ground",
+              "Efficiency II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Meat Shield II",
+              "Rapid Casting II",
+              "Deathmarch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Brutality II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Tyranny's Grip",
+            "unique": true,
+            "itemClass": "Spears",
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence deal 55% increased Damage",
+              "Allies in your Presence deal 7 to 20 added Attack Physical Damage",
+              "Allies in your Presence have 5% increased Attack Speed",
+              "+3 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+119 to Evasion Rating",
+              "+32 to maximum Energy Shield",
+              "75% increased Evasion and Energy Shield",
+              "+41 to Spirit",
+              "+25% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "50% increased Energy Shield",
+              "+99 to maximum Life",
+              "+2 to Level of all Minion Skills",
+              "+15% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+55 to maximum Life",
+              "+25% to Lightning Resistance",
+              "+10 to Evasion Rating",
+              "+8 to maximum Energy Shield",
+              "65% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 15% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Luxurious Slippers",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+25 to maximum Energy Shield",
+              "55% increased Energy Shield",
+              "+15% to Chaos Resistance",
+              "+25% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+99 to maximum Life",
+              "+35% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+99 to maximum Life",
+              "+35% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+2 to Level of all Minion Skills",
+              "22% increased maximum Energy Shield",
+              "+80 to maximum Life"
+            ],
+            "anoint": [
+              "Armed Force"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+139 to maximum Life",
+              "+22% to Cold Resistance",
+              "+22% to Fire Resistance",
+              "+22% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Attackand Cast Speed",
+              "Energy Shield"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mid-ci",
+        "label": "Mid CI",
+        "phase": "mid",
+        "source": {
+          "name": "Minion Army Spirit Walker Leveling and Endgame",
+          "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          712,
+          722,
+          1140,
+          1448,
+          2582,
+          3170,
+          3209,
+          5191,
+          5227,
+          5335,
+          6530,
+          7338,
+          8789,
+          8791,
+          10315,
+          11825,
+          12893,
+          13828,
+          14267,
+          14446,
+          14539,
+          15343,
+          15507,
+          15625,
+          15671,
+          15775,
+          16150,
+          16568,
+          16938,
+          17602,
+          17702,
+          17854,
+          17955,
+          18314,
+          18519,
+          18923,
+          20952,
+          21227,
+          21280,
+          22368,
+          22613,
+          22811,
+          23046,
+          23961,
+          24287,
+          24786,
+          24922,
+          26034,
+          26556,
+          27048,
+          27500,
+          27705,
+          28050,
+          28142,
+          28414,
+          28475,
+          29930,
+          30657,
+          30808,
+          30910,
+          31765,
+          31826,
+          32799,
+          32943,
+          33255,
+          33585,
+          34015,
+          34201,
+          34324,
+          34702,
+          35901,
+          35987,
+          36290,
+          37220,
+          38463,
+          38728,
+          39495,
+          39986,
+          41861,
+          42078,
+          42805,
+          43064,
+          44684,
+          44699,
+          44776,
+          46386,
+          46402,
+          47375,
+          47853,
+          47976,
+          48116,
+          48401,
+          48773,
+          49356,
+          50342,
+          51048,
+          51707,
+          52971,
+          54984,
+          55664,
+          56349,
+          56838,
+          57821,
+          57933,
+          58593,
+          59538,
+          59647,
+          59657,
+          59720,
+          59798,
+          59799,
+          60239,
+          61312,
+          61403,
+          62096,
+          62464,
+          63182,
+          63192,
+          63246,
+          63618,
+          63888,
+          65091,
+          65161,
+          65167,
+          765,
+          5733,
+          21519,
+          26294,
+          37769,
+          39887,
+          45228,
+          62743
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          1140,
+          2582,
+          11825,
+          14267,
+          14446,
+          15507,
+          15671,
+          15775,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24786,
+          24922,
+          27500,
+          27705,
+          28050,
+          30657,
+          30808,
+          31765,
+          34015,
+          34201,
+          35901,
+          38463,
+          47976,
+          48116,
+          48401,
+          48773,
+          51048,
+          54984,
+          57821,
+          59538,
+          61312,
+          61403,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 5,
+          "int": 1
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Feeding Frenzy II",
+              "Loyalty",
+              "Minion Splash II",
+              "Hulking Minions",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Rapid Attacks II",
+              "Feeding Frenzy II",
+              "Rage III",
+              "Tangmazu's Thurible",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy II",
+              "Minion Splash II",
+              "Rage III",
+              "Rapid Attacks II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre",
+              "Prolonged Duration II",
+              "Sacrificial Offering",
+              "Meat Shield II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Mark for Death II",
+              "Eternal Mark",
+              "Charged Mark",
+              "Second Wind III",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Last Gasp",
+              "Deathmarch",
+              "Meat Shield II",
+              "Maim"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Cursed Ground",
+              "Efficiency II",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Meat Shield II",
+              "Rapid Casting II",
+              "Deathmarch",
+              "Last Gasp",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Second Wind II",
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Tyranny's Grip",
+            "unique": true,
+            "itemClass": "Spears",
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence deal 15 to 18 added Attack Physical Damage",
+              "Allies in your Presence deal 71% increased Damage",
+              "Allies in your Presence have 8% increased Attack Speed",
+              "+4 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+135 to Evasion Rating",
+              "+37 to maximum Energy Shield",
+              "85% increased Evasion and Energy Shield",
+              "+48 to Spirit",
+              "+25% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45 to maximum Energy Shield",
+              "75% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "+25% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+40 to maximum Energy Shield",
+              "71% increased Energy Shield",
+              "+25% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Luxurious Slippers",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+33% to Cold Resistance",
+              "+40 to maximum Energy Shield",
+              "75% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Pearl Ring (Unique)",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+2 to Level of all Minion Skills",
+              "+30 to Spirit",
+              "17% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+15% to Fire Resistance",
+              "+40% to Lightning Resistance",
+              "+22 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Minion Attackand Cast Speed",
+              "Minion Resistances"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Minion Attackand Cast Speed",
+              "Minion Resistances"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "late",
+        "label": "Late",
+        "phase": "late",
+        "source": {
+          "name": "Minion Army Spirit Walker Leveling and Endgame",
+          "url": "https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          712,
+          722,
+          1140,
+          1448,
+          2582,
+          3170,
+          3209,
+          5191,
+          5227,
+          5335,
+          6530,
+          7338,
+          8789,
+          8791,
+          10315,
+          11825,
+          12893,
+          13828,
+          14267,
+          14446,
+          14539,
+          15343,
+          15507,
+          15625,
+          15671,
+          15775,
+          16150,
+          16568,
+          16938,
+          17602,
+          17702,
+          17854,
+          17955,
+          18314,
+          18519,
+          18923,
+          20952,
+          21227,
+          21280,
+          22368,
+          22613,
+          22811,
+          23046,
+          23961,
+          24287,
+          24786,
+          24922,
+          26034,
+          26556,
+          27048,
+          27500,
+          27705,
+          28050,
+          28142,
+          28414,
+          28475,
+          29930,
+          30657,
+          30808,
+          30910,
+          31765,
+          31826,
+          32799,
+          32943,
+          33255,
+          33585,
+          34015,
+          34201,
+          34324,
+          34702,
+          35901,
+          35987,
+          36290,
+          37220,
+          38463,
+          38728,
+          39495,
+          39986,
+          41861,
+          42078,
+          42805,
+          43064,
+          44684,
+          44699,
+          44776,
+          46386,
+          46402,
+          47375,
+          47853,
+          47976,
+          48116,
+          48401,
+          48773,
+          49356,
+          50342,
+          51048,
+          51707,
+          52971,
+          54984,
+          55664,
+          56349,
+          56838,
+          57821,
+          57933,
+          58593,
+          59538,
+          59647,
+          59657,
+          59720,
+          59798,
+          59799,
+          60239,
+          61312,
+          61403,
+          62096,
+          62464,
+          63182,
+          63192,
+          63246,
+          63618,
+          63888,
+          65091,
+          65161,
+          65167,
+          765,
+          5733,
+          21519,
+          26294,
+          37769,
+          39887,
+          45228,
+          62743
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          1140,
+          2582,
+          11825,
+          14267,
+          14446,
+          15507,
+          15671,
+          15775,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24786,
+          24922,
+          27500,
+          27705,
+          28050,
+          30657,
+          30808,
+          31765,
+          34015,
+          34201,
+          35901,
+          38463,
+          47976,
+          48116,
+          48401,
+          48773,
+          51048,
+          54984,
+          57821,
+          59538,
+          61312,
+          61403,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 5,
+          "int": 1
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Feeding Frenzy I",
+              "Loyalty",
+              "Hulking Minions",
+              "Rage III",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy II",
+              "Tangmazu's Thurible",
+              "Rage III",
+              "Rapid Attacks II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Feeding Frenzy II",
+              "Tecrod's Revenge",
+              "Rage III",
+              "Rapid Attacks II",
+              "Hulking Minions"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre",
+              "Prolonged Duration II",
+              "Sacrificial Offering",
+              "Magnified Area II",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Mark for Death II",
+              "Eternal Mark",
+              "Charged Mark",
+              "Cooldown Recovery II",
+              "Second Wind III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Last Gasp",
+              "Deathmarch",
+              "Maim",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Cursed Ground",
+              "Efficiency II",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Meat Shield II",
+              "Rapid Casting II",
+              "Last Gasp",
+              "Deathmarch",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Uhtred's Omen"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Uhtred's Constellation",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Trenchtimbre",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": []
+          },
+          {
+            "place": "off1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence deal 75% increased Damage",
+              "55% increased Presence Area of Effect",
+              "Allies in your Presence deal 15 to 25 added Attack Physical Damage",
+              "Allies in your Presence have 12% increased Attack Speed",
+              "+4 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+135 to Evasion Rating",
+              "+37 to maximum Energy Shield",
+              "94% increased Evasion and Energy Shield",
+              "+52 to Spirit",
+              "+25% to Cold Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+59 to maximum Energy Shield",
+              "85% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "11% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Gain Deflection Rating equal to 18% of Evasion Rating",
+              "+25% to Cold Resistance",
+              "+42 to Evasion Rating",
+              "+19 to maximum Energy Shield",
+              "85% increased Evasion and Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+25% to Fire Resistance",
+              "+46 to maximum Energy Shield",
+              "85% increased Energy Shield",
+              "14% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+22 to Intelligence",
+              "+55 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+25% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3 to Level of all Minion Skills",
+              "36% increased maximum Energy Shield",
+              "+40 to Spirit",
+              "+33 to Dexterity"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+25% to Cold Resistance",
+              "+40% to Lightning Resistance",
+              "Minions have 11% increased maximum Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

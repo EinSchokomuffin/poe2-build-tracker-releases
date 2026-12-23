@@ -2318,5 +2318,936 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "atlas-progression",
+        "label": "Atlas Progression",
+        "phase": "early",
+        "nodes": [
+          1433,
+          1755,
+          2254,
+          2335,
+          3025,
+          3091,
+          3215,
+          3251,
+          3472,
+          4739,
+          5314,
+          5501,
+          5936,
+          8531,
+          8616,
+          8631,
+          8782,
+          10131,
+          10398,
+          11672,
+          11679,
+          13294,
+          14543,
+          15618,
+          15885,
+          17672,
+          18845,
+          19355,
+          20718,
+          22290,
+          22439,
+          24035,
+          24060,
+          24483,
+          25829,
+          26135,
+          26682,
+          29009,
+          29148,
+          29502,
+          30979,
+          32404,
+          32660,
+          32951,
+          33292,
+          34840,
+          35896,
+          36302,
+          38732,
+          39280,
+          39567,
+          39990,
+          40783,
+          41965,
+          43303,
+          43893,
+          44372,
+          44669,
+          44733,
+          45319,
+          46554,
+          46819,
+          47307,
+          48030,
+          48821,
+          49512,
+          50498,
+          50755,
+          51184,
+          51194,
+          52229,
+          55101,
+          56640,
+          57710,
+          57791,
+          57928,
+          58016,
+          59256,
+          59362,
+          62230,
+          62436,
+          62677,
+          3165,
+          8415,
+          23416,
+          26383,
+          30117,
+          31223,
+          50192,
+          56162,
+          59342
+        ],
+        "weaponSet1": [
+          8821,
+          11736,
+          13576,
+          13738,
+          14294,
+          17024,
+          18651,
+          19125,
+          21560,
+          26905,
+          28975,
+          33254,
+          37372,
+          37806,
+          39130,
+          44405,
+          46157,
+          48530,
+          53266,
+          53560,
+          53975,
+          55104,
+          60878,
+          63863
+        ],
+        "weaponSet2": [
+          6950,
+          8540,
+          8569,
+          16499,
+          17711,
+          25101,
+          28229,
+          32009,
+          33180,
+          33922,
+          36639,
+          36814,
+          37991,
+          40345,
+          42290,
+          44498,
+          45230,
+          46989,
+          47177,
+          49804,
+          50485,
+          52199,
+          52254,
+          60269
+        ],
+        "attributeNodes": [
+          1433,
+          3025,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11679,
+          14543,
+          15885,
+          17672,
+          29009,
+          29148,
+          30979,
+          34840,
+          35896,
+          38732,
+          40783,
+          44733,
+          46554,
+          46819,
+          49512,
+          57710,
+          59362,
+          62677,
+          8569,
+          47177
+        ],
+        "attributes": {
+          "str": 40,
+          "dex": 25,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Life Remnants",
+            "supports": [
+              "Remnant Potency",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Rapid Casting II",
+              "Second Wind III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Spark",
+            "supports": [
+              "Living Lightning II",
+              "Rapid Casting II",
+              "Prolonged Duration II",
+              "Efficiency II",
+              "Lightning Mastery"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Rapid Casting II",
+              "Spell Echo",
+              "Potent Exposure",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Orb of Storms",
+            "supports": [
+              "Overabundance II",
+              "Unleash",
+              "Rapid Casting II",
+              "Efficiency II",
+              "Living Lightning II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Cursed Ground",
+              "Magnified Area II",
+              "Efficiency II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Arctic Armour",
+            "supports": [
+              "Freeze",
+              "Deep Freeze",
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Remnant Potency",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Rapid Casting II",
+              "Second Wind III"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Voltaic Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "34% increased Cast Speed",
+              "Gain 43% of Damage as Extra Cold Damage",
+              "80% increased Critical Hit Chance for Spells",
+              "67% more Spell Damage",
+              "+4 to Level of all Lightning Spell Skills",
+              "38% increased Critical Spell Damage Bonus"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+180 to maximum Life",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "+74 to maximum Energy Shield",
+              "68% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Jungle Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+26% to Cold Resistance",
+              "+26% to Lightning Resistance",
+              "+80 to maximum Mana",
+              "25% increased Critical Hit Chance",
+              "68% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Nightscale",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Bound Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "30% increased Movement Speed",
+              "+42 to maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+120 to maximum Life",
+              "23% increased Lightning Damage",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+65 to maximum Mana",
+              "16% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+12% to Chaos Resistance",
+              "+120 to maximum Life",
+              "23% increased Lightning Damage",
+              "+31% to Lightning Resistance",
+              "+65 to maximum Mana",
+              "16% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+100 to maximum Life",
+              "+30 to Spirit",
+              "+80 to maximum Mana",
+              "19% increased Cast Speed",
+              "+2 to Level of all Spell Skills",
+              "25% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Heavy Ammunition"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+120 to maximum Life",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "+80 to maximum Mana"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "living-spark-mage",
+        "label": "Living Spark Mage-$$",
+        "phase": "late",
+        "nodes": [
+          1433,
+          1755,
+          2254,
+          2335,
+          2672,
+          3025,
+          3091,
+          3251,
+          3472,
+          4140,
+          4739,
+          5088,
+          5314,
+          5501,
+          5936,
+          8616,
+          8782,
+          8821,
+          10131,
+          10398,
+          11679,
+          11736,
+          13294,
+          14231,
+          14543,
+          15618,
+          15885,
+          17672,
+          18651,
+          18845,
+          20718,
+          22290,
+          22439,
+          24060,
+          25304,
+          25829,
+          26135,
+          26682,
+          26905,
+          28267,
+          28975,
+          29009,
+          29148,
+          29502,
+          30979,
+          32404,
+          32951,
+          33292,
+          33722,
+          34840,
+          35896,
+          36302,
+          38615,
+          38732,
+          39131,
+          39280,
+          39567,
+          39990,
+          40399,
+          40453,
+          40783,
+          41965,
+          43303,
+          43893,
+          44372,
+          44669,
+          44733,
+          45319,
+          45569,
+          46554,
+          46819,
+          47307,
+          47931,
+          48736,
+          48821,
+          49512,
+          49537,
+          50498,
+          50755,
+          51184,
+          51194,
+          52229,
+          55101,
+          55596,
+          56640,
+          57710,
+          57791,
+          57928,
+          58016,
+          59093,
+          59362,
+          61056,
+          61403,
+          61419,
+          62677,
+          63863,
+          3165,
+          8415,
+          23416,
+          26383,
+          30117,
+          31223,
+          50192,
+          56162,
+          59342
+        ],
+        "weaponSet1": [
+          4623,
+          8631,
+          13576,
+          13738,
+          14294,
+          17024,
+          19125,
+          21560,
+          24483,
+          32660,
+          33254,
+          37372,
+          37806,
+          39130,
+          44405,
+          46157,
+          48524,
+          48530,
+          53266,
+          53560,
+          53975,
+          55104,
+          59256,
+          60878
+        ],
+        "weaponSet2": [
+          6950,
+          14446,
+          16499,
+          17711,
+          22710,
+          24035,
+          25101,
+          26268,
+          32009,
+          33180,
+          33922,
+          36639,
+          36814,
+          37991,
+          40345,
+          42290,
+          44498,
+          45111,
+          46989,
+          49804,
+          52199,
+          52254,
+          59214,
+          60269
+        ],
+        "attributeNodes": [
+          1433,
+          3025,
+          3251,
+          4140,
+          5314,
+          8616,
+          10131,
+          11679,
+          14543,
+          15885,
+          17672,
+          29009,
+          29148,
+          30979,
+          33722,
+          34840,
+          35896,
+          38732,
+          39131,
+          40783,
+          44733,
+          46554,
+          46819,
+          47931,
+          48736,
+          49512,
+          57710,
+          59093,
+          59362,
+          61403,
+          62677,
+          14446
+        ],
+        "attributePicks": {
+          "str": 12,
+          "dex": 3,
+          "int": 16
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 20,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Life Remnants",
+            "supports": [
+              "Remnant Potency",
+              "Harmonic Remnants II",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Rapid Casting II",
+              "Second Wind III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Spark",
+            "supports": [
+              "Living Lightning II",
+              "Vilenta's Propulsion",
+              "Prolonged Duration II",
+              "Esh's Radiance",
+              "Efficiency II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Potent Exposure",
+              "Spell Echo",
+              "Cooldown Recovery II",
+              "Abundant Remnants II",
+              "Efficiency II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Orb of Storms",
+            "supports": [
+              "Overabundance II",
+              "Unleash",
+              "Rapid Casting II",
+              "Efficiency II",
+              "Lightning Mastery"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Efficiency II",
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Cursed Ground",
+              "Heightened Curse"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Arc",
+              "Boundless Energy II",
+              "Energy Retention",
+              "Deliberation",
+              "Efficiency II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Remnant Potency",
+              "Harmonic Remnants II",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Voltaic Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "38% increased Cast Speed",
+              "Gain 43% of Damage as Extra Cold Damage",
+              "90% increased Critical Hit Chance for Spells",
+              "67% more Spell Damage",
+              "+5 to Level of all Lightning Spell Skills",
+              "38% increased Critical Spell Damage Bonus"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+34 to Spirit",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "+81 to maximum Energy Shield",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+160 to maximum Life",
+              "+31% to Fire Resistance",
+              "+31% to Lightning Resistance",
+              "30% increased Critical Hit Chance",
+              "+42 to maximum Energy Shield",
+              "92% increased Energy Shield"
+            ],
+            "runes": [
+              "Saqawal's Rune of Erosion",
+              "Idol of Eeshta"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Nightscale",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Fenumus' Rune of Spinning"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Luxurious Slippers",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "35% increased Movement Speed",
+              "56% increased Energy Shield",
+              "Immune to Chill"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "8% increased Rarity of Items found",
+              "+12% to all Elemental Resistances",
+              "+100 to maximum Life",
+              "23% increased Lightning Damage",
+              "+31% to Cold Resistance",
+              "17% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+12% to Chaos Resistance",
+              "+120 to maximum Life",
+              "23% increased Lightning Damage",
+              "+31% to Lightning Resistance",
+              "+90 to maximum Mana",
+              "17% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+31% to Fire Resistance",
+              "33% increased Spell Damage",
+              "+3 to Level of all Spell Skills",
+              "25% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Lightning Rod"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+160 to maximum Life",
+              "+31% to Cold Resistance",
+              "+90 to maximum Mana",
+              "+13% to Fire and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "47% increased maximum Charges",
+              "66% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Elemental Damage",
+              "Critical Damage",
+              "Increased Duration"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

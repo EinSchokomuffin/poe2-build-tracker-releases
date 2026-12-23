@@ -2064,5 +2064,822 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "mapping",
+        "label": "Mapping",
+        "phase": "early",
+        "nodes": [
+          372,
+          1200,
+          1466,
+          3027,
+          3980,
+          4527,
+          5642,
+          5800,
+          6222,
+          6898,
+          8600,
+          9037,
+          9106,
+          9323,
+          9638,
+          10100,
+          10774,
+          11275,
+          11392,
+          11433,
+          11656,
+          12430,
+          13233,
+          13893,
+          14654,
+          14655,
+          16845,
+          16878,
+          17138,
+          17260,
+          17468,
+          17517,
+          17584,
+          17885,
+          18448,
+          18465,
+          19794,
+          20874,
+          22558,
+          22616,
+          22975,
+          23307,
+          23630,
+          24630,
+          26568,
+          26798,
+          27296,
+          27439,
+          27860,
+          28446,
+          28892,
+          28982,
+          30141,
+          31746,
+          32194,
+          32353,
+          32845,
+          34090,
+          35863,
+          35921,
+          36478,
+          37290,
+          37629,
+          38345,
+          39083,
+          39540,
+          40292,
+          40415,
+          40539,
+          41012,
+          41768,
+          42390,
+          43149,
+          44753,
+          46399,
+          46674,
+          47263,
+          48014,
+          48305,
+          48714,
+          50084,
+          50444,
+          50820,
+          51052,
+          51732,
+          51868,
+          51903,
+          52298,
+          53308,
+          53405,
+          53822,
+          54228,
+          54937,
+          55058,
+          55925,
+          55931,
+          55933,
+          56959,
+          57608,
+          58295,
+          59785,
+          59945,
+          60064,
+          60068,
+          61703,
+          62034,
+          62313,
+          63790,
+          64240,
+          64807,
+          64870,
+          65193,
+          65472,
+          1855,
+          16204,
+          33824,
+          42253,
+          46654,
+          58646,
+          61722,
+          61983
+        ],
+        "weaponSet1": [
+          3949,
+          28564,
+          28613,
+          29762,
+          38707,
+          39598,
+          40328
+        ],
+        "weaponSet2": [
+          31419,
+          31805,
+          35787,
+          42813,
+          44461,
+          54998
+        ],
+        "attributeNodes": [
+          1200,
+          4527,
+          8600,
+          10100,
+          14654,
+          16845,
+          17468,
+          18448,
+          20874,
+          22558,
+          22616,
+          22975,
+          23307,
+          27296,
+          27439,
+          28982,
+          30141,
+          32194,
+          37629,
+          41768,
+          47263,
+          48305,
+          51052,
+          52298,
+          53405,
+          55933,
+          58295,
+          59785,
+          59945,
+          38707
+        ],
+        "attributePicks": {
+          "str": 21,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Rampage",
+            "supports": [
+              "Momentum",
+              "Burgeon II",
+              "Close Combat II",
+              "Stomping Ground",
+              "Aftershock II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Prolonged Duration II",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Preview10 Gem XGE6r8j6 (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Maul",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Break III",
+              "Armour Demolisher II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Echoing Cry",
+              "Raging Cry",
+              "Enraged Warcry II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Vitality II",
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Bhatair's Vengeance",
+              "Ancestral Call II",
+              "Freeze",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 114 to 173 Cold Damage",
+              "159% increased Physical Damage",
+              "Adds 41 to 56 Physical Damage",
+              "+3 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Cloak of Flame",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Warmonger Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+202 to Armour",
+              "86% increased Armour",
+              "+30% of Armour also applies to Elemental Damage"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Knightly Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+34% of Armour also applies to Elemental Damage",
+              "+165 to Armour",
+              "83% increased Armour",
+              "Leech 8.9% of Physical Attack Damage as Mana",
+              "+119 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+139 to maximum Life",
+              "+190 to Armour",
+              "+43% of Armour also applies to Elemental Damage"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+13% to all Elemental Resistances",
+              "Adds 14 to 20 Physical Damage to Attacks",
+              "Adds 2 to 46 Lightning damage to Attacks",
+              "+65 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+13% to all Elemental Resistances",
+              "Adds 14 to 20 Physical Damage to Attacks",
+              "Adds 2 to 46 Lightning damage to Attacks",
+              "+65 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Surefooted Sigil",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": []
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Life on Kill"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          372,
+          1200,
+          1466,
+          3027,
+          3980,
+          4527,
+          5642,
+          5800,
+          6222,
+          6898,
+          8600,
+          9037,
+          9106,
+          9323,
+          9638,
+          10100,
+          10774,
+          11275,
+          11392,
+          11433,
+          11656,
+          12430,
+          13233,
+          13893,
+          14654,
+          14655,
+          16845,
+          16878,
+          17138,
+          17260,
+          17468,
+          17517,
+          17584,
+          17885,
+          18448,
+          18465,
+          19794,
+          20874,
+          22558,
+          22616,
+          22975,
+          23307,
+          23630,
+          24630,
+          26568,
+          26798,
+          27296,
+          27439,
+          27860,
+          28446,
+          28892,
+          28982,
+          30141,
+          31746,
+          32194,
+          32353,
+          32845,
+          34090,
+          35863,
+          35921,
+          36478,
+          37290,
+          37629,
+          38345,
+          39083,
+          39540,
+          40292,
+          40415,
+          40539,
+          41012,
+          41768,
+          42390,
+          43149,
+          44753,
+          46399,
+          46674,
+          47263,
+          48014,
+          48305,
+          48714,
+          50084,
+          50444,
+          50820,
+          51052,
+          51732,
+          51868,
+          51903,
+          52298,
+          53308,
+          53405,
+          53822,
+          54228,
+          54937,
+          55058,
+          55925,
+          55931,
+          55933,
+          56959,
+          57608,
+          58295,
+          59785,
+          59945,
+          60064,
+          60068,
+          61703,
+          62034,
+          62313,
+          63790,
+          64240,
+          64807,
+          64870,
+          65193,
+          65472,
+          1855,
+          16204,
+          33824,
+          42253,
+          46654,
+          58646,
+          61722,
+          61983
+        ],
+        "weaponSet1": [
+          3949,
+          28564,
+          28613,
+          29762,
+          38707,
+          39598,
+          40328
+        ],
+        "weaponSet2": [
+          31419,
+          31805,
+          35787,
+          42813,
+          44461,
+          54998
+        ],
+        "attributeNodes": [
+          1200,
+          4527,
+          8600,
+          10100,
+          14654,
+          16845,
+          17468,
+          18448,
+          20874,
+          22558,
+          22616,
+          22975,
+          23307,
+          27296,
+          27439,
+          28982,
+          30141,
+          32194,
+          37629,
+          41768,
+          47263,
+          48305,
+          51052,
+          52298,
+          53405,
+          55933,
+          58295,
+          59785,
+          59945,
+          38707
+        ],
+        "attributePicks": {
+          "str": 21,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Rampage",
+            "supports": [
+              "Momentum",
+              "Burgeon II",
+              "Close Combat II",
+              "Stomping Ground",
+              "Aftershock II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Prolonged Duration II",
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Preview10 Gem XGE6r8j6 (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Maul",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Break III",
+              "Armour Demolisher II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Echoing Cry",
+              "Raging Cry",
+              "Enraged Warcry II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Vitality II",
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Bhatair's Vengeance",
+              "Ancestral Call II",
+              "Freeze",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "179% increased Physical Damage",
+              "Adds 51 to 86 Physical Damage",
+              "+5 to Level of all Melee Skills",
+              "Adds 114 to 173 Cold Damage",
+              "21% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Cloak of Flame",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Warmonger Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+40% of Armour also applies to Elemental Damage",
+              "88% increased Armour",
+              "+42% to Cold Resistance",
+              "+40% to Lightning Resistance",
+              "+174 to maximum Life",
+              "+202 to Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Knightly Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+43% of Armour also applies to Elemental Damage",
+              "+42% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "+149 to maximum Life",
+              "+160 to Armour",
+              "100% increased Armour"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Ornate Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+43% of Armour also applies to Elemental Damage",
+              "+159 to maximum Life",
+              "+45% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "100% increased Armour"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+139 to maximum Life",
+              "+40% to Fire Resistance",
+              "+38% to Cold Resistance",
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Polcirkeln",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Defiance of Destiny",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Roaring Cries"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Life on Kill"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

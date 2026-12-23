@@ -3000,5 +3000,1014 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "budget-version-level-91",
+        "label": "Budget Version Level 91",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          60,
+          1801,
+          2334,
+          2408,
+          3209,
+          3893,
+          3994,
+          4313,
+          4709,
+          5227,
+          6789,
+          7294,
+          8810,
+          9085,
+          11855,
+          12451,
+          12890,
+          13419,
+          13783,
+          14539,
+          14958,
+          15301,
+          16484,
+          17118,
+          17548,
+          17854,
+          18882,
+          18923,
+          19338,
+          19442,
+          19808,
+          20916,
+          21280,
+          21746,
+          24070,
+          24647,
+          24922,
+          25170,
+          26786,
+          27513,
+          27705,
+          28038,
+          28050,
+          28992,
+          29517,
+          30047,
+          30695,
+          30820,
+          30829,
+          32701,
+          32763,
+          33751,
+          34908,
+          35234,
+          35696,
+          35901,
+          37026,
+          37951,
+          38728,
+          38814,
+          39307,
+          40632,
+          41017,
+          41020,
+          42118,
+          42250,
+          43691,
+          44014,
+          44776,
+          46402,
+          46782,
+          48773,
+          48889,
+          49993,
+          50342,
+          51707,
+          53698,
+          55275,
+          56045,
+          56488,
+          56651,
+          56999,
+          58397,
+          58426,
+          59720,
+          60505,
+          61196,
+          62464,
+          63888,
+          64064,
+          64434,
+          65009,
+          65091,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          41736,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [
+          2745,
+          11882,
+          12174,
+          12890,
+          18864,
+          33838,
+          42460,
+          46182,
+          49107,
+          49485,
+          51213,
+          54562,
+          63888,
+          64747
+        ],
+        "weaponSet2": [
+          1869,
+          5390,
+          16142,
+          20787,
+          21080,
+          24647,
+          27095,
+          27705,
+          31950,
+          32683,
+          40068,
+          48658,
+          53149,
+          58329,
+          61196
+        ],
+        "attributeNodes": [
+          2408,
+          12890,
+          16484,
+          17118,
+          18882,
+          18923,
+          21280,
+          21746,
+          24647,
+          24922,
+          26786,
+          27705,
+          28050,
+          29517,
+          30047,
+          32701,
+          35696,
+          35901,
+          38814,
+          41017,
+          42118,
+          42250,
+          43691,
+          48773,
+          56045,
+          60505,
+          61196,
+          63888,
+          65009,
+          31950,
+          58329
+        ],
+        "attributePicks": {
+          "str": 17,
+          "dex": 6,
+          "int": 8
+        },
+        "attributes": {
+          "str": 120,
+          "dex": 65,
+          "int": 40
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Break III",
+              "Rage III",
+              "Uruk's Smelting",
+              "Incision"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Knockback",
+              "Bleed III",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Charged Mark",
+              "Mark for Death II",
+              "Mark of Siphoning II",
+              "Holy Descent",
+              "Bleed III"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Arctic Howl",
+            "supports": [
+              "Raging Cry",
+              "Frost Nexus",
+              "Bhatair's Vengeance",
+              "Deep Freeze",
+              "Echoing Cry"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Poison III",
+              "Bleed II",
+              "Bursting Plague"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Daresso's Passion",
+              "Precision II",
+              "Cannibalism II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Elemental Armament II",
+              "Prolonged Duration II",
+              "Culling Strike II",
+              "Bleed III"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Ancestral Call II",
+              "Rapid Attacks II",
+              "Rage III",
+              "Freeze",
+              "Defy II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Bleed III",
+              "Exploit Weakness",
+              "Heavy Swing",
+              "Blindside",
+              "Pinpoint Critical"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Jade Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "+346 to Accuracy Rating",
+              "Adds 2 to 30 Lightning Damage",
+              "79% increased Physical Damage",
+              "+200 to Accuracy Rating",
+              "+7 to Level of all Melee Skills",
+              "13% increased Attack Speed",
+              "+5% to Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Vision Rune",
+              "Greater Vision Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Jade Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "+346 to Accuracy Rating",
+              "Adds 2 to 30 Lightning Damage",
+              "79% increased Physical Damage",
+              "+200 to Accuracy Rating",
+              "+7 to Level of all Melee Skills",
+              "13% increased Attack Speed",
+              "+5% to Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Vision Rune",
+              "Greater Vision Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+33 to Dexterity",
+              "+15% to Chaos Resistance",
+              "50% increased Evasion Rating",
+              "+62 to Evasion Rating",
+              "38% increased Evasion Rating",
+              "+42 to Spirit",
+              "Gain Deflection Rating equal to 17% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+27 to Intelligence",
+              "+40% to Fire Resistance",
+              "+35% to Lightning Resistance",
+              "+118 to maximum Life",
+              "44% increased Evasion Rating",
+              "42% increased Evasion Rating"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Zealot Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+60 to Accuracy Rating",
+              "+20% to Cold Resistance",
+              "+19% to Chaos Resistance",
+              "+174 to maximum Life",
+              "26% increased Armour and Evasion",
+              "Leech 7.9% of Physical Attack Damage as Mana"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Steeltoe Boots",
+            "itemClass": "Boots",
+            "mods": [
+              "+30% to Cold Resistance",
+              "+25% to Lightning Resistance",
+              "+119 to maximum Life",
+              "+64 to maximum Mana",
+              "25% increased Movement Speed",
+              "Gain Deflection Rating equal to 20% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Venopuncture",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "2 Life Regeneration per second",
+              "+236 to Accuracy Rating",
+              "+24 to Dexterity",
+              "+30% to Fire Resistance",
+              "+119 to maximum Life",
+              "19% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+346 to Accuracy Rating",
+              "+30% to Lightning Resistance",
+              "+16% to all Elemental Resistances",
+              "+27% to Chaos Resistance",
+              "34% increased Spell Damage",
+              "50% increased Evasion Rating from Equipped Body Armour"
+            ],
+            "anoint": [
+              "Deadly Flourish"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+30% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "+174 to maximum Life",
+              "+64 to maximum Mana",
+              "34% increased Flask Mana Recovery rate",
+              "+17% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "70% increased Recovery rate"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "70% increased Recovery rate"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "40% increased Duration"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "38% increased Charges",
+              "20% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "40% increased Duration"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Ruby",
+            "mods": [
+              "Radius Bleeding Chance",
+              "Radius Large Size",
+              "Radius Bleeding Duration",
+              "Radius Stun Threshold"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "final-version-level-97",
+        "label": "Final Version Level 97",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          60,
+          1801,
+          1841,
+          2334,
+          2408,
+          3209,
+          3458,
+          3994,
+          4709,
+          7294,
+          7353,
+          8246,
+          9046,
+          9085,
+          9405,
+          11882,
+          12066,
+          12120,
+          12890,
+          13828,
+          14262,
+          14539,
+          15301,
+          16484,
+          17854,
+          17955,
+          18882,
+          18897,
+          18923,
+          19338,
+          19442,
+          20831,
+          21280,
+          21945,
+          23786,
+          24070,
+          24922,
+          25170,
+          26572,
+          26786,
+          27513,
+          27705,
+          28050,
+          29843,
+          30047,
+          30820,
+          31409,
+          32763,
+          33391,
+          33838,
+          34201,
+          34892,
+          34908,
+          35696,
+          35901,
+          35987,
+          36085,
+          37026,
+          37220,
+          37548,
+          37951,
+          38342,
+          38728,
+          39307,
+          39569,
+          39570,
+          41017,
+          41020,
+          42118,
+          42226,
+          42250,
+          42460,
+          44776,
+          45012,
+          45609,
+          46182,
+          46402,
+          46882,
+          47514,
+          48585,
+          48734,
+          48773,
+          49394,
+          49661,
+          49691,
+          50437,
+          51213,
+          51606,
+          51707,
+          53185,
+          55275,
+          56325,
+          56776,
+          58397,
+          58426,
+          59720,
+          60735,
+          61718,
+          62464,
+          63888,
+          64064,
+          64747,
+          64990,
+          65091,
+          528,
+          6109,
+          9294,
+          35033,
+          41008,
+          41736,
+          46071,
+          55796,
+          63254
+        ],
+        "weaponSet1": [
+          2745,
+          12174,
+          12890,
+          18864,
+          49107,
+          49485,
+          54562
+        ],
+        "weaponSet2": [
+          5390,
+          8456,
+          10267,
+          16142,
+          20787,
+          27705,
+          38329,
+          42118
+        ],
+        "attributeNodes": [
+          2408,
+          12890,
+          14262,
+          16484,
+          18882,
+          18923,
+          21280,
+          24922,
+          26786,
+          27705,
+          28050,
+          30047,
+          34201,
+          35696,
+          35901,
+          41017,
+          42118,
+          42250,
+          48773,
+          63888
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 4,
+          "int": 6
+        },
+        "attributes": {
+          "str": 110,
+          "dex": 85,
+          "int": 40
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Break III",
+              "Rage III",
+              "Life Leech III",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Overextend",
+              "Exploit Weakness",
+              "Brutality II",
+              "Blindside",
+              "Atalui's Bloodletting"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Culling Strike II",
+              "Efficiency II"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Charged Mark",
+              "Mark for Death II",
+              "Mark of Siphoning II",
+              "Eternal Mark",
+              "Holy Descent"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Arctic Howl",
+            "supports": [
+              "Raging Cry",
+              "Deep Freeze",
+              "Echoing Cry",
+              "Second Wind III",
+              "Bhatair's Vengeance"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Poison III",
+              "Admixture",
+              "Bursting Plague"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Cannibalism I",
+              "Magnified Area II",
+              "Precision II",
+              "Daresso's Passion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Knockback",
+              "Magnified Area II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Ancestral Call II",
+              "Rapid Attacks II",
+              "Rage III",
+              "Freeze",
+              "Defy II"
+            ],
+            "weaponSet": 2
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Spiny Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "+550 to Accuracy Rating",
+              "233% increased Physical Damage",
+              "+200 to Accuracy Rating",
+              "+4.4% to Critical Hit Chance",
+              "+5 to Level of all Attack Skills",
+              "25% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Greater Vision Rune",
+              "Greater Vision Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Soul Core of Jiquani",
+              "Soul Core of Tacati",
+              "Soul Core of Jiquani",
+              "Soul Core of Jiquani",
+              "Soul Core of Jiquani"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+346 to Accuracy Rating",
+              "+35% to Fire Resistance",
+              "+123 to Evasion Rating",
+              "+79 to Evasion Rating",
+              "42% increased Evasion Rating",
+              "34% increased Critical Hit Chance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating"
+            ],
+            "runes": [
+              "Ulamans Gaze"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+41 to maximum Life",
+              "+69 to Evasion Rating",
+              "+79 to Evasion Rating",
+              "80% increased Evasion Rating",
+              "+2 to Level of all Melee Skills",
+              "34% increased Critical Damage Bonus",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+40% to Lightning Resistance",
+              "+19% to Chaos Resistance",
+              "+69 to Evasion Rating",
+              "+79 to Evasion Rating",
+              "42% increased Evasion Rating",
+              "30% increased Movement Speed",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Venopuncture",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+550 to Accuracy Rating",
+              "+35% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "+16% to all Elemental Resistances",
+              "+84 to Accuracy Rating",
+              "22% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+16% to Chaos Resistance",
+              "+160 to maximum Life",
+              "+43 to Spirit",
+              "+28 to Dexterity",
+              "5% increased maximum Life",
+              "+3 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Long Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+25% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "+27% to Chaos Resistance",
+              "+174 to maximum Life",
+              "40% increased Flask Mana Recovery rate",
+              "Charms gain 0.2 charges per Second"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "70% increased Recovery rate"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "70% increased Recovery rate"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "40% increased Duration"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "40% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "38% increased Charges",
+              "20% increased Duration"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Ruby",
+            "mods": [
+              "Radius Large Size",
+              "Radius Bleeding Duration",
+              "Radius Increased Duration"
+            ]
+          },
+          {
+            "name": "Time Lost Ruby",
+            "mods": [
+              "Radius Bleeding Chance",
+              "Radius Large Size",
+              "Radius Bleeding Duration",
+              "Radius Increased Duration"
+            ]
+          },
+          {
+            "name": "Time Lost Ruby",
+            "mods": [
+              "Radius Bleeding Chance",
+              "Radius Large Size",
+              "Radius Bleeding Duration",
+              "Radius Shapeshift Speed"
+            ]
+          },
+          {
+            "name": "Megalomaniac",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

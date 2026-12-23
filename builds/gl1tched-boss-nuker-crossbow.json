@@ -2395,5 +2395,726 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "mapping-after-sekh",
+        "label": "Mapping After Sekh",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5. Weitere Skills des Guides, die die Gem-Daten nicht kennen: Galvanic Shards.",
+        "nodes": [
+          535,
+          630,
+          2582,
+          3209,
+          3431,
+          4313,
+          4346,
+          5305,
+          5988,
+          6772,
+          6789,
+          10944,
+          11604,
+          11825,
+          13419,
+          13724,
+          14262,
+          14539,
+          15975,
+          16460,
+          16705,
+          17088,
+          17548,
+          18818,
+          20236,
+          20677,
+          21746,
+          21945,
+          24287,
+          24647,
+          24786,
+          25055,
+          26572,
+          26598,
+          27705,
+          28050,
+          28992,
+          29517,
+          30456,
+          30657,
+          31433,
+          32683,
+          32701,
+          32763,
+          33366,
+          34015,
+          34621,
+          35234,
+          35901,
+          36576,
+          37691,
+          37695,
+          38044,
+          38342,
+          38459,
+          38463,
+          38541,
+          38728,
+          40068,
+          41580,
+          42750,
+          42794,
+          43082,
+          43691,
+          44776,
+          46882,
+          47514,
+          48116,
+          48198,
+          48773,
+          49461,
+          50912,
+          51707,
+          53149,
+          53185,
+          54984,
+          55193,
+          56045,
+          56453,
+          56651,
+          59720,
+          60505,
+          60735,
+          60891,
+          61196,
+          61373,
+          61601,
+          61718,
+          61834,
+          62984,
+          63888,
+          64990,
+          65009,
+          65091,
+          5563,
+          9294,
+          35033,
+          35187,
+          41736,
+          43095,
+          46071,
+          47312,
+          55796
+        ],
+        "weaponSet1": [
+          2021,
+          10472,
+          12120,
+          12761,
+          17367,
+          17854,
+          20916,
+          27422,
+          27910,
+          28044,
+          28835,
+          36931,
+          38676,
+          43877,
+          46782,
+          51522,
+          51606,
+          53698,
+          53938,
+          53941,
+          56493,
+          56847,
+          62464,
+          62841
+        ],
+        "weaponSet2": [
+          4806,
+          4850,
+          7405,
+          12253,
+          12925,
+          14724,
+          23764,
+          31950,
+          32183,
+          32301,
+          35503,
+          36479,
+          36778,
+          37304,
+          37813,
+          41017,
+          44932,
+          49220,
+          49388,
+          50277,
+          50701,
+          58329,
+          62185,
+          64543
+        ],
+        "attributeNodes": [
+          2582,
+          6772,
+          11604,
+          11825,
+          14262,
+          16460,
+          16705,
+          17088,
+          21746,
+          24287,
+          24647,
+          24786,
+          26598,
+          27705,
+          28050,
+          29517,
+          30657,
+          32701,
+          34015,
+          35901,
+          38463,
+          43691,
+          48116,
+          48773,
+          54984,
+          56045,
+          60505,
+          61196,
+          63888,
+          65009,
+          12253,
+          31950,
+          32183,
+          41017,
+          58329
+        ],
+        "attributes": {
+          "str": 25,
+          "dex": 55,
+          "int": 45
+        },
+        "gems": [
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Pinpoint Critical",
+              "Vorana's Siege",
+              "Rakiata's Flow",
+              "Deliberation",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mortar Cannon",
+            "supports": [
+              "Explosive Grenade",
+              "Urgent Totems III",
+              "Short Fuse II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Lightning Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Stormcaller Arrow",
+            "supports": [
+              "Shock",
+              "Commiserate",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Repulsion",
+              "Cooldown Recovery II",
+              "Atziri's Communion",
+              "Ritualistic Curse",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 1 to 283 Lightning Damage",
+              "170% increased Physical Damage",
+              "+551 to Accuracy Rating",
+              "17% increased Attack Speed",
+              "Adds 34 to 58 Physical Damage",
+              "+4.41% to Critical Hit Chance",
+              "+4 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Greater Vision Rune",
+              "Saqawal's Rune of the Sky",
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Warmonger Bow",
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Primed Quiver",
+            "itemClass": "Quivers",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+10 to maximum Energy Shield",
+              "15% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Maligaro's Virtuosity",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Decree of Flight",
+            "unique": true,
+            "itemClass": "Boots",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+47 to Spirit",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Heavy Ammunition"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "crit-tree-only-if-crit-on-weapon",
+        "label": "Crit Tree Only If Crit On Weapon",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5. Weitere Skills des Guides, die die Gem-Daten nicht kennen: Galvanic Shards.",
+        "nodes": [
+          630,
+          2491,
+          2582,
+          2847,
+          3431,
+          4313,
+          5305,
+          5332,
+          5988,
+          6772,
+          6789,
+          8493,
+          10273,
+          11825,
+          12925,
+          13419,
+          16347,
+          16460,
+          16618,
+          17548,
+          17702,
+          18818,
+          21746,
+          22864,
+          23259,
+          24287,
+          24511,
+          24647,
+          24786,
+          25055,
+          26068,
+          27705,
+          28050,
+          28175,
+          28304,
+          28992,
+          29517,
+          30657,
+          31433,
+          32436,
+          32701,
+          32763,
+          33946,
+          34015,
+          34074,
+          34813,
+          35234,
+          35901,
+          36479,
+          36576,
+          37276,
+          38459,
+          38463,
+          41580,
+          42794,
+          43082,
+          43691,
+          45272,
+          46882,
+          48116,
+          48773,
+          49461,
+          49696,
+          50912,
+          51048,
+          52125,
+          52373,
+          52556,
+          54099,
+          54127,
+          54282,
+          54984,
+          55802,
+          56045,
+          56651,
+          58814,
+          60505,
+          60735,
+          61196,
+          61373,
+          62505,
+          63888,
+          64471,
+          65009,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          41736,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [
+          244,
+          2021,
+          9020,
+          10472,
+          20916,
+          27422,
+          27910,
+          28044,
+          28061,
+          28835,
+          35878,
+          36931,
+          37389,
+          37767,
+          38676,
+          43877,
+          46782,
+          50884,
+          51522,
+          53698,
+          53938,
+          56493,
+          56847,
+          63731
+        ],
+        "weaponSet2": [
+          336,
+          4806,
+          4850,
+          7405,
+          12253,
+          14262,
+          14724,
+          23764,
+          31950,
+          32183,
+          32301,
+          35503,
+          36778,
+          37304,
+          37813,
+          41017,
+          44932,
+          49220,
+          49388,
+          50277,
+          50701,
+          58329,
+          62185,
+          64543
+        ],
+        "attributeNodes": [
+          2582,
+          2847,
+          6772,
+          8493,
+          11825,
+          16460,
+          17702,
+          21746,
+          24287,
+          24647,
+          24786,
+          27705,
+          28050,
+          28175,
+          28304,
+          29517,
+          30657,
+          32701,
+          34015,
+          35901,
+          38463,
+          43691,
+          48116,
+          48773,
+          51048,
+          52125,
+          54099,
+          54282,
+          54984,
+          55802,
+          56045,
+          58814,
+          60505,
+          61196,
+          63888,
+          64471,
+          65009,
+          12253,
+          14262,
+          31950,
+          32183,
+          41017,
+          58329
+        ],
+        "attributes": {
+          "str": 45,
+          "dex": 45,
+          "int": 45
+        },
+        "gems": [
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Pinpoint Critical",
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Deliberation",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mortar Cannon",
+            "supports": [
+              "Explosive Grenade",
+              "Urgent Totems III",
+              "Short Fuse II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Potent Exposure",
+              "Short Fuse I",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Rapid Casting II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Lightning Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Stormcaller Arrow",
+            "supports": [
+              "Shock",
+              "Commiserate",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 1 to 283 Lightning Damage",
+              "170% increased Physical Damage",
+              "+551 to Accuracy Rating",
+              "17% increased Attack Speed",
+              "Adds 34 to 58 Physical Damage",
+              "+4.41% to Critical Hit Chance",
+              "+4 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Greater Vision Rune",
+              "Saqawal's Rune of the Sky",
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Warmonger Bow",
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Primed Quiver",
+            "itemClass": "Quivers",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Thrillsteel",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Idol of Egrin",
+              "Tzamoto's Soul Core of Ferocity"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Maligaro's Virtuosity",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+47 to Spirit",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Heavy Ammunition"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

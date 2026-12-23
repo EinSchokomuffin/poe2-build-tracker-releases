@@ -2370,5 +2370,873 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "maps",
+        "label": "Maps",
+        "phase": "early",
+        "nodes": [
+          535,
+          722,
+          1420,
+          3215,
+          3419,
+          3463,
+          5186,
+          5655,
+          6800,
+          7054,
+          7576,
+          8569,
+          9782,
+          10364,
+          11604,
+          11672,
+          12237,
+          12419,
+          14446,
+          14725,
+          14799,
+          15975,
+          16387,
+          16705,
+          17088,
+          18913,
+          19359,
+          20677,
+          20782,
+          21336,
+          26034,
+          26885,
+          27910,
+          28021,
+          30973,
+          31765,
+          31950,
+          32438,
+          32545,
+          33104,
+          33866,
+          34233,
+          34324,
+          34473,
+          34621,
+          35095,
+          36931,
+          37250,
+          37691,
+          38676,
+          39987,
+          41601,
+          41886,
+          42064,
+          42750,
+          42805,
+          42857,
+          44360,
+          47009,
+          47177,
+          47976,
+          48030,
+          48198,
+          49220,
+          49320,
+          51741,
+          52191,
+          52215,
+          52245,
+          53938,
+          54883,
+          55149,
+          55982,
+          56045,
+          56063,
+          56176,
+          56366,
+          56453,
+          56838,
+          57724,
+          57821,
+          58022,
+          58329,
+          59538,
+          59775,
+          61196,
+          62436,
+          62984,
+          64667,
+          1347,
+          3781,
+          11771,
+          32771,
+          34817,
+          47344,
+          50098,
+          52395
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          3463,
+          8569,
+          11604,
+          11672,
+          14446,
+          16387,
+          16705,
+          17088,
+          31765,
+          31950,
+          47177,
+          47976,
+          51741,
+          56045,
+          57821,
+          58329,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 7,
+          "int": 8
+        },
+        "attributes": {
+          "str": 15,
+          "dex": 50,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Abundant Remnants II",
+              "Remnant Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Chayula",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whispers of the Damned",
+            "supports": [
+              "Second Wind I",
+              "Cooldown Recovery I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Viper's Bite",
+            "supports": [
+              "Deadly Poison II",
+              "Swift Affliction II",
+              "Impale",
+              "Vampirism"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whirling Blades",
+            "supports": [
+              "Fork",
+              "Brutality II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Duplicity",
+            "supports": [
+              "Abundant Remnants I",
+              "Volatile Shades"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Chaos Attunement",
+              "Ancestral Call II",
+              "Bursting Plague",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Parrying Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "47% increased Physical Damage",
+              "Adds 11 to 26 Physical Damage",
+              "Adds 2 to 3 Cold Damage",
+              "+111 to Accuracy Rating",
+              "+14 to Dexterity",
+              "Causes 32% increased Stun Buildup",
+              "Leeches 6.02% of Physical Damage as Life"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Charged Dirk",
+            "itemClass": "Daggers",
+            "mods": [
+              "28% increased Physical Damage",
+              "Adds 28 to 39 Cold Damage",
+              "Adds 1 to 117 Lightning Damage",
+              "+51 to Accuracy Rating",
+              "Leeches 7.6% of Physical Damage as Mana",
+              "Causes 42% increased Stun Buildup",
+              "41% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ascetic Garb",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "11 to 18 Physical Thorns damage",
+              "65% increased Evasion and Energy Shield",
+              "+61 to maximum Life",
+              "+12% to Cold Resistance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "+11 to Intelligence"
+            ],
+            "runes": [
+              "Lesser Iron Rune",
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Magus Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "25% increased Energy Shield",
+              "+334 to Accuracy Rating",
+              "+142 to maximum Life",
+              "30% reduced Attribute Requirements",
+              "+1 to Level of all Minion Skills",
+              "+22% to Lightning Resistance"
+            ],
+            "runes": [
+              "Lesser Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ornate Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "Adds 4 to 6 Physical Damage to Attacks",
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 1 to 29 Lightning damage to Attacks",
+              "8% increased Attack Speed",
+              "+21% of Armour also applies to Elemental Damage",
+              "Leech 7.17% of Physical Attack Damage as Life"
+            ],
+            "runes": [
+              "Lesser Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Flax Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "+29 to maximum Energy Shield",
+              "18% increased Energy Shield",
+              "+15 to Intelligence",
+              "+14% to Cold Resistance",
+              "+27% to Lightning Resistance"
+            ],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "+95 to Evasion Rating",
+              "+66 to maximum Life",
+              "18% increased Rarity of Items found",
+              "+25% to Cold Resistance",
+              "Leech 5.01% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Original Sin",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "100% of Elemental Damage Converted to Chaos Damage",
+              "+17% to Chaos Resistance",
+              "Chaos Resistance of Enemies in your Presence is 0"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "32% increased maximum Energy Shield",
+              "+54 to maximum Mana",
+              "18% increased Rarity of Items found",
+              "+1 to Level of all Projectile Skills",
+              "+4 to all Attributes",
+              "+23% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mail Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+33 to maximum Life",
+              "+17% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "21% increased Charm Charges gained",
+              "Flasks gain 0.38 charges per Second",
+              "2 to 3 Physical Thorns damage"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "48% increased Amount Recovered",
+              "35% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "56% increased Amount Recovered",
+              "20% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "16% increased Duration",
+              "38% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Antidote Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 38 Mana when Used",
+              "38% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Sapphire Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "38% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "voller-baum",
+        "label": "Voller Baum",
+        "phase": "mid",
+        "nodes": [
+          517,
+          535,
+          722,
+          1420,
+          2226,
+          2254,
+          3215,
+          3419,
+          3463,
+          4328,
+          4423,
+          5186,
+          5655,
+          6800,
+          7054,
+          7576,
+          8569,
+          9642,
+          9782,
+          10364,
+          11604,
+          11672,
+          12237,
+          12419,
+          14446,
+          14666,
+          14725,
+          14799,
+          15343,
+          15775,
+          16387,
+          16705,
+          17088,
+          18913,
+          19359,
+          20677,
+          20782,
+          21377,
+          21746,
+          24647,
+          26034,
+          26556,
+          26762,
+          26885,
+          27910,
+          28021,
+          30973,
+          31765,
+          31950,
+          32438,
+          32545,
+          32701,
+          32984,
+          33104,
+          33387,
+          33755,
+          33866,
+          34233,
+          34324,
+          34473,
+          34621,
+          35095,
+          35380,
+          35755,
+          36931,
+          37250,
+          37691,
+          38676,
+          39037,
+          39105,
+          39987,
+          41601,
+          41886,
+          42064,
+          42078,
+          42747,
+          42750,
+          42805,
+          42857,
+          43691,
+          44360,
+          44373,
+          45922,
+          47009,
+          47055,
+          47177,
+          47976,
+          48030,
+          49220,
+          49320,
+          49356,
+          51741,
+          52191,
+          52215,
+          52245,
+          53756,
+          53938,
+          54058,
+          54883,
+          55149,
+          55982,
+          56045,
+          56063,
+          56176,
+          56366,
+          56453,
+          56838,
+          57724,
+          57821,
+          58022,
+          58329,
+          58692,
+          59538,
+          59657,
+          59775,
+          60239,
+          61196,
+          62436,
+          64667,
+          1347,
+          3781,
+          11771,
+          32771,
+          34817,
+          47344,
+          50098,
+          52395
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          3463,
+          4328,
+          8569,
+          11604,
+          11672,
+          14446,
+          15775,
+          16387,
+          16705,
+          17088,
+          21746,
+          24647,
+          31765,
+          31950,
+          32701,
+          39037,
+          43691,
+          47177,
+          47976,
+          51741,
+          56045,
+          57821,
+          58329,
+          59538,
+          61196
+        ],
+        "attributes": {
+          "str": 25,
+          "dex": 55,
+          "int": 25
+        },
+        "gems": [
+          {
+            "skill": "Viper Strike",
+            "supports": [
+              "Vampirism",
+              "Ancestral Call II",
+              "Escalating Poison",
+              "Deadly Poison II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Viper's Bite",
+            "supports": [
+              "Impale",
+              "Ancestral Call II",
+              "Escalating Poison",
+              "Bursting Plague"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Second Wind I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blade Vortex",
+            "supports": [
+              "Prolonged Duration II",
+              "Brutality II",
+              "Chaos Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whispers of the Damned",
+            "supports": [
+              "Cooldown Recovery I",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Pin",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blade of Night",
+            "supports": [
+              "Brutality II",
+              "Rapid Attacks I",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Parrying Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "47% increased Physical Damage",
+              "Adds 11 to 26 Physical Damage",
+              "Adds 2 to 3 Cold Damage",
+              "+111 to Accuracy Rating",
+              "+14 to Dexterity",
+              "Causes 32% increased Stun Buildup",
+              "Leeches 6.02% of Physical Damage as Life"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Charged Dirk",
+            "itemClass": "Daggers",
+            "mods": [
+              "28% increased Physical Damage",
+              "Adds 28 to 39 Cold Damage",
+              "Adds 1 to 117 Lightning Damage",
+              "+51 to Accuracy Rating",
+              "Leeches 7.6% of Physical Damage as Mana",
+              "Causes 42% increased Stun Buildup",
+              "41% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ascetic Garb",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "11 to 18 Physical Thorns damage",
+              "65% increased Evasion and Energy Shield",
+              "+61 to maximum Life",
+              "+12% to Cold Resistance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "+11 to Intelligence"
+            ],
+            "runes": [
+              "Lesser Iron Rune",
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Magus Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "25% increased Energy Shield",
+              "+334 to Accuracy Rating",
+              "+142 to maximum Life",
+              "30% reduced Attribute Requirements",
+              "+1 to Level of all Minion Skills",
+              "+22% to Lightning Resistance"
+            ],
+            "runes": [
+              "Lesser Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ornate Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "Adds 4 to 6 Physical Damage to Attacks",
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 1 to 29 Lightning damage to Attacks",
+              "8% increased Attack Speed",
+              "+21% of Armour also applies to Elemental Damage",
+              "Leech 7.17% of Physical Attack Damage as Life"
+            ],
+            "runes": [
+              "Lesser Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Flax Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "+29 to maximum Energy Shield",
+              "18% increased Energy Shield",
+              "+15 to Intelligence",
+              "+14% to Cold Resistance",
+              "+27% to Lightning Resistance"
+            ],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "+95 to Evasion Rating",
+              "+66 to maximum Life",
+              "18% increased Rarity of Items found",
+              "+25% to Cold Resistance",
+              "Leech 5.01% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Original Sin",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "100% of Elemental Damage Converted to Chaos Damage",
+              "+17% to Chaos Resistance",
+              "Chaos Resistance of Enemies in your Presence is 0"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "32% increased maximum Energy Shield",
+              "+54 to maximum Mana",
+              "18% increased Rarity of Items found",
+              "+1 to Level of all Projectile Skills",
+              "+4 to all Attributes",
+              "+23% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mail Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+33 to maximum Life",
+              "+17% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "21% increased Charm Charges gained",
+              "Flasks gain 0.38 charges per Second",
+              "2 to 3 Physical Thorns damage"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "48% increased Amount Recovered",
+              "35% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "56% increased Amount Recovered",
+              "20% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "16% increased Duration",
+              "38% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Antidote Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 38 Mana when Used",
+              "38% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Sapphire Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "38% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

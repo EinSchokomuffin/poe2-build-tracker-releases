@@ -2129,5 +2129,1040 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "progressing-maps",
+        "label": "Progressing maps",
+        "phase": "early",
+        "gearSource": {
+          "name": "Chaos Trapper Chayula League Starter",
+          "url": "https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter",
+          "author": "Jungroan"
+        },
+        "nodes": [
+          535,
+          1506,
+          3251,
+          4059,
+          4664,
+          4925,
+          5186,
+          5314,
+          6800,
+          10131,
+          10382,
+          11604,
+          13909,
+          14446,
+          14543,
+          15975,
+          16387,
+          16705,
+          17088,
+          17366,
+          18744,
+          18970,
+          19779,
+          20677,
+          21227,
+          22613,
+          23046,
+          24647,
+          24958,
+          26034,
+          26762,
+          27834,
+          27910,
+          29009,
+          29361,
+          31037,
+          31765,
+          32399,
+          32438,
+          32683,
+          34324,
+          34449,
+          34621,
+          34866,
+          34912,
+          35380,
+          36290,
+          36931,
+          37688,
+          38676,
+          40068,
+          40166,
+          40985,
+          42339,
+          42805,
+          42999,
+          43938,
+          44373,
+          46554,
+          46819,
+          47055,
+          47759,
+          47976,
+          48198,
+          48736,
+          50121,
+          51741,
+          52971,
+          52980,
+          53149,
+          53938,
+          53941,
+          55149,
+          56045,
+          56838,
+          57821,
+          58022,
+          59362,
+          59451,
+          59538,
+          60324,
+          60974,
+          61403,
+          61834,
+          62624,
+          62677,
+          62841,
+          62984,
+          63074,
+          63659,
+          63891,
+          1347,
+          3781,
+          11771,
+          24475,
+          47344,
+          50098,
+          52395,
+          59759
+        ],
+        "weaponSet1": [
+          1420,
+          4959,
+          7054,
+          9050,
+          19722,
+          20380,
+          21142,
+          22713,
+          25971,
+          29474,
+          29726,
+          30643,
+          35304,
+          37691,
+          49652,
+          50635,
+          53287,
+          55114,
+          55829,
+          56453
+        ],
+        "weaponSet2": [
+          3025,
+          4328,
+          16499,
+          21208,
+          21748,
+          24165,
+          25557,
+          32009,
+          32951,
+          36639,
+          36814,
+          37991,
+          38732,
+          39280,
+          40345,
+          42290,
+          44669,
+          52254,
+          54725,
+          56336
+        ],
+        "attributeNodes": [
+          3251,
+          4059,
+          5314,
+          10131,
+          10382,
+          11604,
+          14446,
+          14543,
+          16387,
+          16705,
+          17088,
+          24647,
+          24958,
+          29009,
+          31765,
+          46554,
+          46819,
+          47976,
+          48736,
+          51741,
+          56045,
+          57821,
+          59362,
+          59538,
+          61403,
+          62677,
+          3025,
+          4328,
+          24165,
+          25557,
+          38732
+        ],
+        "attributes": {
+          "str": 20,
+          "dex": 35,
+          "int": 85
+        },
+        "gems": [
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Rapid Attacks II",
+              "Second Wind II",
+              "Cooldown Recovery II",
+              "Conceal"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Null Trap",
+            "supports": [
+              "Magnified Area II",
+              "Ice Bite II",
+              "Freeze",
+              "Withering Touch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Concussive Trap",
+            "supports": [
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Freezing Trap",
+            "supports": [
+              "Freeze",
+              "Deep Freeze",
+              "Rearm II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Longshot II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Abundant Remnants II",
+              "Magnetic Remnants"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Cursed Ground",
+              "Heightened Curse",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Freezing Mark",
+            "supports": [
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Mechanised Trap",
+            "itemClass": "Traps",
+            "mods": [
+              "+4 to Level of all Trap Skills",
+              "+28 to Dexterity",
+              "29% Surpassing chance to extract an additional Impale",
+              "150% increased Physical Damage",
+              "Adds 53 to 93 Fire Damage",
+              "Adds 32 to 50 Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Mail Breaker",
+            "itemClass": "Daggers",
+            "mods": [
+              "49% increased Physical Damage",
+              "21% increased Attack Speed",
+              "+5 to Intelligence"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "57% increased Physical Damage",
+              "Adds 4 to 80 Lightning Damage",
+              "23% increased Attack Speed",
+              "Causes 22% increased Stun Buildup",
+              "+6 to Maximum Darkness"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+58 to maximum Energy Shield",
+              "+17 to maximum Energy Shield",
+              "132% increased Energy Shield",
+              "+17 to Intelligence",
+              "+36% to Fire Resistance",
+              "30% reduced effect of Curses on you"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Twilight Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45 to maximum Energy Shield",
+              "32% increased Energy Shield",
+              "+26 to maximum Mana",
+              "33% increased Critical Hit Chance",
+              "+34% to Fire Resistance",
+              "+40% to Cold Resistance",
+              "89% increased Energy Shield"
+            ],
+            "runes": [
+              "Rune of Reach"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Essentia Sanguis",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "50% increased Evasion and Energy Shield",
+              "Adds 1 to 47 Lightning damage to Attacks",
+              "+15 to Intelligence",
+              "+28% to Lightning Resistance",
+              "Life Leech is Converted to Energy Shield Leech"
+            ],
+            "runes": [
+              "Fenumus' Rune of Draining",
+              "Idol of Sirrius"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bound Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+34% to Lightning Resistance",
+              "+202 to Stun Threshold",
+              "54% reduced Chill Duration on you",
+              "30% increased Movement Speed",
+              "+46 to maximum Energy Shield",
+              "93% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 23 Lightning damage to Attacks",
+              "11% increased Lightning Damage",
+              "12% increased Rarity of Items found",
+              "+11% to all Elemental Resistances",
+              "+27% to Lightning Resistance",
+              "Leech 7.89% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 14 Physical Damage to Attacks",
+              "Adds 14 to 22 Cold damage to Attacks",
+              "14% increased Rarity of Items found",
+              "+13 to all Attributes",
+              "+25% to Fire Resistance",
+              "+31% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "31% increased Spell Damage",
+              "+37% to Cold Resistance",
+              "+47 to Spirit",
+              "+2 to Level of all Trap Skills",
+              "26% increased Critical Hit Chance",
+              "42% increased Energy Shield from Equipped Body Armour"
+            ],
+            "anoint": [
+              "Hindering Obstacles"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Coward's Legacy",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "5% increased Movement Speed",
+              "-15 to Strength",
+              "+23 to Dexterity",
+              "33% increased Life and Mana Recovery from Flasks",
+              "You are Cursed with Despair",
+              "You count as on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "70% increased Amount Recovered",
+              "17% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "Recover 148 Life when Used"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "ci-swap",
+        "label": "CI Swap",
+        "phase": "late",
+        "source": {
+          "name": "Chaos Trapper Chayula League Starter",
+          "url": "https://mobalytics.gg/poe-2/builds/chaos-trapper-chayula-league-starter",
+          "author": "Jungroan"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          1506,
+          3251,
+          4059,
+          4664,
+          4959,
+          5186,
+          5314,
+          6800,
+          10131,
+          10382,
+          11252,
+          11604,
+          12249,
+          12761,
+          13909,
+          14446,
+          14543,
+          14725,
+          15975,
+          16387,
+          17088,
+          17366,
+          17367,
+          18744,
+          18970,
+          19355,
+          19722,
+          21336,
+          22713,
+          24647,
+          24958,
+          25070,
+          26034,
+          26762,
+          27834,
+          29009,
+          29361,
+          31037,
+          31765,
+          32438,
+          32683,
+          34233,
+          34449,
+          34866,
+          34912,
+          35380,
+          36130,
+          37688,
+          37974,
+          39567,
+          40068,
+          40985,
+          42339,
+          42805,
+          43938,
+          44373,
+          46554,
+          46819,
+          47055,
+          47759,
+          47976,
+          48198,
+          48736,
+          49220,
+          50121,
+          50755,
+          51741,
+          52980,
+          53149,
+          53941,
+          55149,
+          56045,
+          56349,
+          56838,
+          57821,
+          58022,
+          59362,
+          59451,
+          59538,
+          60324,
+          61403,
+          61834,
+          62230,
+          62496,
+          62677,
+          62679,
+          62841,
+          62984,
+          63064,
+          63659,
+          65437,
+          1347,
+          3781,
+          11771,
+          25781,
+          36788,
+          47344,
+          50098,
+          52395
+        ],
+        "weaponSet1": [
+          1420,
+          4157,
+          7054,
+          11252,
+          17088,
+          20380,
+          24958,
+          25070,
+          25361,
+          27910,
+          29474,
+          29726,
+          30643,
+          32903,
+          34168,
+          35304,
+          36931,
+          37250,
+          37691,
+          38676,
+          39911,
+          42750,
+          47009,
+          49220,
+          49652,
+          53287,
+          53938,
+          55114,
+          56045,
+          56453
+        ],
+        "weaponSet2": [
+          3025,
+          4925,
+          10131,
+          14446,
+          14543,
+          16499,
+          19779,
+          22710,
+          26268,
+          32009,
+          32951,
+          36639,
+          36814,
+          37991,
+          38732,
+          39280,
+          40345,
+          42290,
+          42999,
+          44669,
+          45111,
+          46554,
+          52254,
+          59214,
+          62677,
+          63074,
+          63891
+        ],
+        "attributeNodes": [
+          3251,
+          4059,
+          5314,
+          10131,
+          10382,
+          11604,
+          14446,
+          14543,
+          16387,
+          17088,
+          24647,
+          24958,
+          29009,
+          31765,
+          46554,
+          46819,
+          47976,
+          48736,
+          51741,
+          56045,
+          57821,
+          59362,
+          59538,
+          61403,
+          62677,
+          3025,
+          38732
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 6,
+          "int": 11
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 25,
+          "int": 85
+        },
+        "gems": [
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Abundant Remnants II",
+              "Remnant Resonance",
+              "Khatal's Rejuvenation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shrapnel Trap",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Cooldown Recovery II",
+              "Reprieve"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Null Trap",
+            "supports": [
+              "Chaos Mastery",
+              "Withering Touch",
+              "Freeze",
+              "Execute III",
+              "Vorana's Siege"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Concussive Trap",
+            "supports": [
+              "Concentrated Area",
+              "Longshot II",
+              "Execute III",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Efficiency II",
+              "Prolonged Duration I",
+              "Heightened Curse",
+              "Focused Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Magnified Area II",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Detonate",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scrap Collector",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II",
+              "Direstrike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Focus",
+              "Longshot II",
+              "Execute III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Weaver's Trap",
+            "supports": [
+              "Poison Trap",
+              "Fire Trap",
+              "Concentrated Area",
+              "Execute III"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Mechanised Trap",
+            "itemClass": "Traps",
+            "mods": [
+              "+4 to Level of all Trap Skills",
+              "+28 to Dexterity",
+              "29% Surpassing chance to extract an additional Impale",
+              "150% increased Physical Damage",
+              "Adds 53 to 93 Fire Damage",
+              "Adds 32 to 50 Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Mail Breaker",
+            "itemClass": "Daggers",
+            "mods": [
+              "49% increased Physical Damage",
+              "21% increased Attack Speed",
+              "+5 to Intelligence"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Cinquedea",
+            "itemClass": "Daggers",
+            "mods": [
+              "57% increased Physical Damage",
+              "Adds 4 to 80 Lightning Damage",
+              "23% increased Attack Speed",
+              "Causes 22% increased Stun Buildup",
+              "+6 to Maximum Darkness"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+58 to maximum Energy Shield",
+              "+17 to maximum Energy Shield",
+              "132% increased Energy Shield",
+              "+17 to Intelligence",
+              "+36% to Fire Resistance",
+              "30% reduced effect of Curses on you"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Twilight Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45 to maximum Energy Shield",
+              "32% increased Energy Shield",
+              "+26 to maximum Mana",
+              "33% increased Critical Hit Chance",
+              "+34% to Fire Resistance",
+              "+40% to Cold Resistance",
+              "89% increased Energy Shield"
+            ],
+            "runes": [
+              "Rune of Reach"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Essentia Sanguis",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "50% increased Evasion and Energy Shield",
+              "Adds 1 to 47 Lightning damage to Attacks",
+              "+15 to Intelligence",
+              "+28% to Lightning Resistance",
+              "Life Leech is Converted to Energy Shield Leech"
+            ],
+            "runes": [
+              "Fenumus' Rune of Draining",
+              "Idol of Sirrius"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bound Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+34% to Lightning Resistance",
+              "+202 to Stun Threshold",
+              "54% reduced Chill Duration on you",
+              "30% increased Movement Speed",
+              "+46 to maximum Energy Shield",
+              "93% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 23 Lightning damage to Attacks",
+              "11% increased Lightning Damage",
+              "12% increased Rarity of Items found",
+              "+11% to all Elemental Resistances",
+              "+27% to Lightning Resistance",
+              "Leech 7.89% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 14 Physical Damage to Attacks",
+              "Adds 14 to 22 Cold damage to Attacks",
+              "14% increased Rarity of Items found",
+              "+13 to all Attributes",
+              "+25% to Fire Resistance",
+              "+31% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "31% increased Spell Damage",
+              "+37% to Cold Resistance",
+              "+47 to Spirit",
+              "+2 to Level of all Trap Skills",
+              "26% increased Critical Hit Chance",
+              "42% increased Energy Shield from Equipped Body Armour"
+            ],
+            "anoint": [
+              "Hindering Obstacles"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Coward's Legacy",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "5% increased Movement Speed",
+              "-15 to Strength",
+              "+23 to Dexterity",
+              "33% increased Life and Mana Recovery from Flasks",
+              "You are Cursed with Despair",
+              "You count as on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "70% increased Amount Recovered",
+              "17% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "Recover 148 Life when Used"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "14% increased Spell Damage",
+              "Freeze Amount",
+              "Hazard Rearm Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Cold Damage",
+              "14% increased maximum Energy Shield",
+              "Life Recoup",
+              "Life on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "Trap Damage",
+              "19% increased Critical Damage Bonus",
+              "Freeze Amount"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

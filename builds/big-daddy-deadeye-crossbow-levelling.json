@@ -2310,5 +2310,462 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-maps",
+        "label": "Early Maps",
+        "phase": "early",
+        "note": "Weitere Skills des Guides, die die Gem-Daten nicht kennen: Shockburst Rounds.",
+        "nodes": [
+          244,
+          331,
+          3170,
+          3431,
+          3717,
+          3985,
+          3994,
+          4313,
+          4364,
+          5295,
+          5305,
+          5704,
+          5961,
+          6789,
+          7062,
+          9020,
+          9089,
+          9275,
+          11153,
+          11315,
+          11825,
+          12120,
+          12337,
+          12611,
+          13624,
+          13783,
+          15625,
+          16680,
+          17077,
+          17702,
+          17854,
+          19337,
+          19808,
+          19998,
+          20952,
+          22811,
+          23702,
+          23736,
+          23788,
+          24287,
+          24786,
+          24922,
+          25055,
+          25619,
+          25700,
+          26068,
+          27500,
+          28050,
+          28061,
+          28258,
+          28992,
+          30372,
+          30657,
+          30695,
+          30905,
+          31345,
+          31433,
+          31683,
+          32155,
+          32891,
+          33887,
+          34015,
+          34201,
+          34908,
+          35234,
+          35878,
+          35901,
+          36576,
+          36976,
+          37389,
+          37767,
+          37951,
+          38463,
+          41096,
+          41580,
+          42065,
+          42103,
+          42177,
+          42794,
+          43082,
+          43183,
+          43562,
+          44430,
+          44566,
+          44841,
+          48137,
+          48846,
+          49231,
+          50884,
+          51048,
+          51463,
+          51606,
+          54127,
+          54675,
+          54984,
+          55400,
+          55802,
+          56651,
+          58814,
+          59064,
+          60505,
+          62166,
+          62464,
+          63445,
+          63731,
+          63830,
+          63888,
+          64140,
+          65161,
+          30,
+          3987,
+          5817,
+          39723,
+          42416,
+          49165,
+          59913,
+          61461
+        ],
+        "weaponSet1": [
+          17077,
+          23360,
+          36114,
+          44756,
+          44841,
+          53566
+        ],
+        "weaponSet2": [
+          32301,
+          44932,
+          50277,
+          50701,
+          54984
+        ],
+        "attributeNodes": [
+          11825,
+          17702,
+          20952,
+          24287,
+          24786,
+          24922,
+          27500,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          51048,
+          54984,
+          55802,
+          58814,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 6,
+          "int": 7
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 45,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Rapid Attacks II",
+              "Electrocute",
+              "Efficiency II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Elemental Focus",
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Longshot II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Explosive Shot",
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Multishot II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Called Shots",
+            "supports": [
+              "Voltaic Mark",
+              "Eternal Mark",
+              "Mark of Siphoning II",
+              "Efficiency II",
+              "Charged Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Emergency Reload",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 67 to 102 Cold Damage",
+              "Adds 7 to 197 Lightning Damage",
+              "12% increased Attack Speed",
+              "+3 to Level of all Projectile Skills"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 67 to 102 Cold Damage",
+              "Adds 7 to 197 Lightning Damage",
+              "12% increased Attack Speed",
+              "+3 to Level of all Projectile Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Corsair Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+132 to Evasion Rating",
+              "67% increased Evasion Rating",
+              "+60 to Spirit",
+              "+26 to Dexterity",
+              "+32% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+172 to Evasion Rating",
+              "91% increased Evasion Rating",
+              "16% increased Rarity of Items found",
+              "+37% to Cold Resistance",
+              "+38% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Leopold's Applause",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "89% increased Evasion Rating",
+              "16% increased Rarity of Items found",
+              "+29 to Dexterity",
+              "+35% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 2 to 45 Lightning damage to Attacks",
+              "+32 to Strength",
+              "+16% to all Elemental Resistances",
+              "+36% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 2 to 45 Lightning damage to Attacks",
+              "+16% to all Elemental Resistances",
+              "+36% to Cold Resistance",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+23 to all Attributes",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Glaciation"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Darkness Enthroned",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "49% increased Amount Recovered",
+              "34% increased Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "26% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "23% increased Duration",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration",
+              "28% Chance to gain a Charge when you kill an enemy"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

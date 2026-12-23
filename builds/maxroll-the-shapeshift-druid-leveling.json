@@ -2624,5 +2624,1469 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "shapeshift-druid-budget-endgame",
+        "label": "Shapeshift Druid: Budget Endgame",
+        "phase": "early",
+        "nodes": [
+          3601,
+          5728,
+          6304,
+          6872,
+          6898,
+          7960,
+          8554,
+          9352,
+          9908,
+          11392,
+          11741,
+          12430,
+          12462,
+          13233,
+          14439,
+          14654,
+          15484,
+          16311,
+          16878,
+          17517,
+          17584,
+          17655,
+          17820,
+          17885,
+          18448,
+          18822,
+          19794,
+          19873,
+          20303,
+          20874,
+          20989,
+          21184,
+          21568,
+          23630,
+          24430,
+          25429,
+          27860,
+          27980,
+          28002,
+          28446,
+          28892,
+          28950,
+          28981,
+          28982,
+          29611,
+          30141,
+          30494,
+          31295,
+          31746,
+          32071,
+          32194,
+          32474,
+          32600,
+          32845,
+          33722,
+          33939,
+          34871,
+          37290,
+          37509,
+          38103,
+          38707,
+          39131,
+          41012,
+          41768,
+          42452,
+          42984,
+          47191,
+          47263,
+          47753,
+          47931,
+          49256,
+          49938,
+          50084,
+          50558,
+          51743,
+          51868,
+          52764,
+          55888,
+          55925,
+          57242,
+          57617,
+          57921,
+          58295,
+          60068,
+          62034,
+          63037,
+          64299,
+          26063,
+          28022,
+          28745,
+          54512,
+          56933,
+          58646,
+          61722,
+          62523
+        ],
+        "weaponSet1": [
+          6008,
+          8660,
+          10029,
+          11248,
+          15180,
+          18846,
+          19277,
+          21567,
+          22949,
+          28482,
+          29652,
+          32271,
+          34096,
+          35171,
+          41838,
+          44783,
+          44872,
+          51795,
+          52618,
+          53632,
+          54311,
+          58096,
+          59710,
+          61444
+        ],
+        "weaponSet2": [
+          3348,
+          6222,
+          6735,
+          9037,
+          10873,
+          15427,
+          17260,
+          17625,
+          18465,
+          19563,
+          20251,
+          32353,
+          36100,
+          36602,
+          39540,
+          41935,
+          43460,
+          43941,
+          47790,
+          48314,
+          57379,
+          61393,
+          63085,
+          65189
+        ],
+        "attributeNodes": [
+          11741,
+          14654,
+          18448,
+          20874,
+          21568,
+          28002,
+          28982,
+          29611,
+          30141,
+          30494,
+          32194,
+          32474,
+          33722,
+          38707,
+          39131,
+          41768,
+          47263,
+          47931,
+          49938,
+          58295,
+          11248,
+          44872
+        ],
+        "attributePicks": {
+          "str": 16,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Fury of the Mountain",
+            "supports": [
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Aftershock II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rampage",
+            "supports": [
+              "Tectonic Slams",
+              "Fire Attunement",
+              "Hit and Run",
+              "Burgeon II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Volcano",
+            "supports": [
+              "Retreat II",
+              "Prolonged Duration II",
+              "Wildshards II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Holy Descent",
+              "Mark of Siphoning II",
+              "Rapid Attacks II",
+              "Fist of War II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Rapid Attacks II",
+              "Urgent Totems III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Clarity I",
+              "Vitality I",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Raging Cry",
+              "Ancestral Cry",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Apocalypse",
+            "supports": [
+              "Controlled Destruction",
+              "Prolonged Duration II",
+              "Elemental Focus",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Blazing Critical",
+              "Prolonged Duration II",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sanctified Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "64% increased Critical Hit Chance for Spells",
+              "Gain 53% of Damage as Extra Fire Damage",
+              "168% increased Fire Damage",
+              "+6 to Level of all Fire Spell Skills",
+              "27% increased Cast Speed",
+              "+176 to maximum Mana"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Alpha Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "+5 to Strength",
+              "Adds 143 to 216 Fire Damage",
+              "+2 to Level of all Melee Skills",
+              "91% increased Physical Damage",
+              "Leeches 6.9% of Physical Damage as Mana"
+            ],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Death Mantle",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+27 to Strength",
+              "+102 to Armour",
+              "+27 to maximum Energy Shield",
+              "41% increased Armour and Energy Shield",
+              "+45 to maximum Life",
+              "+250 to maximum Life",
+              "+39% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Warmonger Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+18 to Strength",
+              "+159 to Armour",
+              "+167 to maximum Life",
+              "+32 to maximum Mana",
+              "+16% to Chaos Resistance",
+              "+31% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+18 to Strength",
+              "87% increased Armour",
+              "+149 to maximum Life",
+              "+2 to Level of all Melee Skills",
+              "+33% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Apostle Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+143 to maximum Life",
+              "+10 to maximum Mana",
+              "23 Life Regeneration per second",
+              "30% increased Movement Speed",
+              "37% reduced Chill Duration on you",
+              "+37% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+28% to Cold Resistance",
+              "22% increased Fire Damage",
+              "+82 to maximum Life",
+              "+27 to Intelligence",
+              "16% increased Rarity of Items found",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 17 to 32 Fire damage to Attacks",
+              "Adds 4 to 5 Physical Damage to Attacks",
+              "+32% to Fire Resistance",
+              "+273 to Accuracy Rating",
+              "+35% to Lightning Resistance",
+              "+27 to Strength"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+39% to Cold Resistance",
+              "+36% to Fire Resistance",
+              "+139 to maximum Life",
+              "+26 to Strength",
+              "+16 to maximum Energy Shield",
+              "43% increased Armour"
+            ],
+            "anoint": [
+              "Heatproof"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Vivid Vessel",
+            "mods": [
+              "Ignite Effect",
+              "Mana on Kill",
+              "Triggered Spell Damage"
+            ]
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "shapeshift-druid-mid-endgame-whisper-swap",
+        "label": "Shapeshift Druid: Mid Endgame Whisper Swap",
+        "phase": "mid",
+        "nodes": [
+          3601,
+          5728,
+          6304,
+          6872,
+          6898,
+          7960,
+          8554,
+          9352,
+          9908,
+          11392,
+          11741,
+          12430,
+          12462,
+          13233,
+          14439,
+          14654,
+          15484,
+          16311,
+          16878,
+          17517,
+          17584,
+          17655,
+          17820,
+          17885,
+          18448,
+          18822,
+          19794,
+          19873,
+          20303,
+          20874,
+          20989,
+          21184,
+          21568,
+          23630,
+          24430,
+          25429,
+          27860,
+          27980,
+          28002,
+          28446,
+          28892,
+          28950,
+          28981,
+          28982,
+          29611,
+          30141,
+          30494,
+          31295,
+          31746,
+          32071,
+          32194,
+          32474,
+          32600,
+          32845,
+          33722,
+          33939,
+          34871,
+          37290,
+          37509,
+          38103,
+          38707,
+          39131,
+          41012,
+          41768,
+          42452,
+          42984,
+          47191,
+          47263,
+          47753,
+          47931,
+          49256,
+          49938,
+          50084,
+          50558,
+          51743,
+          51868,
+          52764,
+          55888,
+          55925,
+          57242,
+          57617,
+          57921,
+          58295,
+          60068,
+          62034,
+          63037,
+          64299,
+          26063,
+          28022,
+          28745,
+          54512,
+          56933,
+          58646,
+          61722,
+          62523
+        ],
+        "weaponSet1": [
+          6008,
+          8660,
+          10029,
+          11248,
+          15180,
+          18846,
+          19277,
+          21567,
+          22949,
+          28482,
+          29652,
+          32271,
+          34096,
+          35171,
+          41838,
+          44783,
+          44872,
+          51795,
+          52618,
+          53632,
+          54311,
+          58096,
+          59710,
+          61444
+        ],
+        "weaponSet2": [
+          3348,
+          6222,
+          6735,
+          9037,
+          10873,
+          15427,
+          17260,
+          17625,
+          18465,
+          19563,
+          20251,
+          32353,
+          36100,
+          36602,
+          39540,
+          41935,
+          43460,
+          43941,
+          47790,
+          48314,
+          57379,
+          61393,
+          63085,
+          65189
+        ],
+        "attributeNodes": [
+          11741,
+          14654,
+          18448,
+          20874,
+          21568,
+          28002,
+          28982,
+          29611,
+          30141,
+          30494,
+          32194,
+          32474,
+          33722,
+          38707,
+          39131,
+          41768,
+          47263,
+          47931,
+          49938,
+          58295,
+          11248,
+          44872
+        ],
+        "attributePicks": {
+          "str": 16,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Fury of the Mountain",
+            "supports": [
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Rage III",
+              "Kaom's Madness"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rampage",
+            "supports": [
+              "Tectonic Slams",
+              "Fire Attunement",
+              "Hit and Run",
+              "Burgeon II",
+              "Momentum"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Volcano",
+            "supports": [
+              "Retreat II",
+              "Prolonged Duration II",
+              "Wildshards II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Holy Descent",
+              "Mark of Siphoning II",
+              "Rapid Attacks II",
+              "Fist of War II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Rapid Attacks II",
+              "Urgent Totems III",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Clarity I",
+              "Prolonged Duration II",
+              "Vitality II",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Raging Cry",
+              "Ancestral Cry",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Apocalypse",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Pinpoint Critical",
+              "Rising Tempest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Blazing Critical",
+              "Prolonged Duration II",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "The Whispering Ice",
+            "unique": true,
+            "itemClass": "Staves",
+            "mods": [],
+            "runes": [
+              "Greater Glacial Rune",
+              "Greater Glacial Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 119 to 182 Fire Damage",
+              "+2 to Level of all Melee Skills",
+              "Adds 23 to 45 Physical Damage",
+              "14% increased Attack Speed",
+              "77% increased Physical Damage",
+              "Causes 53% increased Stun Buildup"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Death Mantle",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+27 to Strength",
+              "+102 to Armour",
+              "+27 to maximum Energy Shield",
+              "41% increased Armour and Energy Shield",
+              "+45 to maximum Life",
+              "+250 to maximum Life",
+              "+39% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Warmonger Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+18 to Strength",
+              "+159 to Armour",
+              "+167 to maximum Life",
+              "+32 to maximum Mana",
+              "+16% to Chaos Resistance",
+              "+31% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+18 to Strength",
+              "87% increased Armour",
+              "+149 to maximum Life",
+              "+2 to Level of all Melee Skills",
+              "+33% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Shamanistic Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+26 to Strength",
+              "23% increased Armour and Energy Shield",
+              "+27 to Stun Threshold",
+              "+159 to maximum Life",
+              "35% increased Movement Speed",
+              "+34% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+28% to Cold Resistance",
+              "22% increased Fire Damage",
+              "+82 to maximum Life",
+              "+27 to Intelligence",
+              "16% increased Rarity of Items found",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 17 to 32 Fire damage to Attacks",
+              "Adds 4 to 5 Physical Damage to Attacks",
+              "+32% to Fire Resistance",
+              "+273 to Accuracy Rating",
+              "+35% to Lightning Resistance",
+              "+27 to Strength"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+39% to Cold Resistance",
+              "+36% to Fire Resistance",
+              "+139 to maximum Life",
+              "+26 to Strength",
+              "+16 to maximum Energy Shield",
+              "43% increased Armour"
+            ],
+            "anoint": [
+              "Heatproof"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Vivid Vessel",
+            "mods": [
+              "Ignite Effect",
+              "Mana on Kill",
+              "Triggered Spell Damage"
+            ]
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "shapeshift-druid-high-budget",
+        "label": "Shapeshift Druid: High Budget",
+        "phase": "late",
+        "nodes": [
+          3601,
+          5728,
+          6304,
+          6872,
+          6898,
+          7960,
+          8554,
+          9352,
+          9908,
+          11392,
+          11741,
+          12430,
+          12462,
+          13233,
+          14439,
+          14654,
+          15484,
+          16311,
+          16878,
+          17517,
+          17584,
+          17655,
+          17820,
+          17885,
+          18448,
+          18822,
+          19794,
+          19873,
+          20303,
+          20874,
+          20989,
+          21184,
+          21568,
+          23630,
+          24430,
+          25429,
+          27860,
+          27980,
+          28002,
+          28446,
+          28892,
+          28950,
+          28981,
+          28982,
+          29611,
+          30141,
+          30494,
+          31295,
+          31746,
+          32071,
+          32194,
+          32474,
+          32600,
+          32845,
+          33722,
+          33939,
+          34871,
+          37290,
+          37509,
+          38103,
+          38707,
+          39131,
+          41012,
+          41768,
+          42452,
+          42984,
+          47191,
+          47263,
+          47753,
+          47931,
+          49256,
+          49938,
+          50084,
+          50558,
+          51743,
+          51868,
+          52764,
+          55888,
+          55925,
+          57242,
+          57617,
+          57921,
+          58295,
+          60068,
+          62034,
+          63037,
+          64299,
+          26063,
+          28022,
+          28745,
+          54512,
+          56933,
+          58646,
+          61722,
+          62523
+        ],
+        "weaponSet1": [
+          6008,
+          8660,
+          10029,
+          11248,
+          15180,
+          18846,
+          19277,
+          21567,
+          22949,
+          28482,
+          29652,
+          32271,
+          34096,
+          35171,
+          41838,
+          44783,
+          44872,
+          51795,
+          52618,
+          53632,
+          54311,
+          58096,
+          59710,
+          61444
+        ],
+        "weaponSet2": [
+          3348,
+          6222,
+          6735,
+          9037,
+          10873,
+          15427,
+          17260,
+          17625,
+          18465,
+          19563,
+          20251,
+          32353,
+          36100,
+          36602,
+          39540,
+          41935,
+          43460,
+          43941,
+          47790,
+          48314,
+          57379,
+          61393,
+          63085,
+          65189
+        ],
+        "attributeNodes": [
+          11741,
+          14654,
+          18448,
+          20874,
+          21568,
+          28002,
+          28982,
+          29611,
+          30141,
+          30494,
+          32194,
+          32474,
+          33722,
+          38707,
+          39131,
+          41768,
+          47263,
+          47931,
+          49938,
+          58295,
+          11248,
+          44872
+        ],
+        "attributePicks": {
+          "str": 16,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Fury of the Mountain",
+            "supports": [
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Rage III",
+              "Kaom's Madness"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rampage",
+            "supports": [
+              "Tectonic Slams",
+              "Fire Attunement",
+              "Hit and Run",
+              "Burgeon II",
+              "Momentum"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Holy Descent",
+              "Mark of Siphoning II",
+              "Rapid Attacks II",
+              "Fist of War II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Rapid Attacks II",
+              "Urgent Totems III",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Clarity I",
+              "Prolonged Duration II",
+              "Vitality II",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Raging Cry",
+              "Ancestral Cry",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Apocalypse",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Pinpoint Critical",
+              "Rising Tempest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Blazing Critical",
+              "Prolonged Duration II",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Heart of Ice",
+            "supports": [
+              "Clarity II",
+              "Slow Potency",
+              "Cold Mastery"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "The Whispering Ice",
+            "unique": true,
+            "itemClass": "Staves",
+            "mods": [],
+            "runes": [
+              "Greater Storm Rune",
+              "Greater Storm Rune",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 116 to 182 Fire Damage",
+              "Gain 68 Life per enemy killed",
+              "164% increased Physical Damage",
+              "51% increased Physical Damage",
+              "+113 to Accuracy Rating",
+              "+3 to Level of all Attack Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+248 to Armour",
+              "+224 to maximum Life",
+              "146 to 172 Physical Thorns damage",
+              "+19% to Chaos Resistance",
+              "+33% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Hallowed Crown",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+35 to Intelligence",
+              "33% increased Armour and Energy Shield",
+              "+38 to maximum Life",
+              "+166 to maximum Life",
+              "+77 to maximum Mana",
+              "+33% to Cold Resistance",
+              "+43% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ancient Cuffs",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "42% increased Armour and Energy Shield",
+              "+47 to maximum Life",
+              "+30 to Dexterity",
+              "+140 to maximum Life",
+              "+2 to Level of all Melee Skills",
+              "+16% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Apostle Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+30 to Strength",
+              "+119 to maximum Life",
+              "35% increased Movement Speed",
+              "+24% to Fire Resistance",
+              "+33% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+23% to Chaos Resistance",
+              "28% increased Cold Damage",
+              "+139 to maximum Life",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "+33 to Strength"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 17 to 29 Physical Damage to Attacks",
+              "+21% to Cold Resistance",
+              "+38% to Fire Resistance",
+              "+139 to Accuracy Rating",
+              "+119 to maximum Life",
+              "+31% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+18 to all Attributes",
+              "+32% to Cold Resistance",
+              "+30% to Fire Resistance",
+              "+159 to maximum Life",
+              "+84 to maximum Energy Shield"
+            ],
+            "anoint": [
+              "Heatproof"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Vivid Vessel",
+            "mods": [
+              "Ignite Effect",
+              "Mana on Kill",
+              "Triggered Spell Damage"
+            ]
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

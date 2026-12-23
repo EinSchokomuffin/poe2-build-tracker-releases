@@ -2445,5 +2445,997 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame-starter",
+        "label": "ENDGAME STARTER",
+        "phase": "early",
+        "nodes": [
+          1207,
+          2491,
+          3446,
+          3936,
+          4128,
+          4331,
+          5410,
+          5710,
+          6529,
+          6923,
+          7094,
+          7716,
+          7720,
+          7721,
+          8493,
+          8881,
+          11786,
+          13241,
+          13397,
+          14176,
+          14205,
+          14511,
+          16234,
+          16347,
+          16725,
+          17029,
+          17112,
+          18004,
+          18157,
+          19011,
+          19598,
+          20350,
+          20785,
+          21286,
+          21507,
+          21762,
+          22928,
+          23537,
+          25482,
+          25753,
+          25990,
+          26092,
+          26324,
+          27082,
+          27290,
+          27373,
+          27726,
+          27950,
+          28175,
+          28304,
+          28542,
+          29372,
+          29447,
+          30123,
+          31903,
+          32416,
+          32932,
+          34210,
+          35265,
+          36389,
+          37258,
+          37276,
+          37739,
+          37963,
+          38323,
+          38564,
+          38971,
+          39621,
+          40121,
+          40318,
+          40321,
+          43174,
+          43370,
+          43461,
+          44424,
+          45363,
+          45824,
+          45992,
+          47006,
+          48670,
+          48811,
+          51299,
+          51422,
+          51561,
+          51921,
+          52373,
+          52392,
+          52556,
+          53719,
+          53739,
+          53989,
+          54138,
+          54283,
+          54485,
+          54811,
+          54999,
+          55190,
+          55483,
+          57703,
+          58528,
+          59263,
+          60598,
+          61441,
+          61472,
+          62498,
+          64471,
+          64900,
+          64939,
+          1994,
+          6127,
+          18585,
+          36659,
+          38769,
+          47097,
+          49380,
+          58704
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1207,
+          3446,
+          8493,
+          13241,
+          13397,
+          16725,
+          21762,
+          22928,
+          27082,
+          27373,
+          28175,
+          28304,
+          31903,
+          35265,
+          37258,
+          38323,
+          48670,
+          51299,
+          51561,
+          51921,
+          53719,
+          54811,
+          57703,
+          62498,
+          64471
+        ],
+        "attributePicks": {
+          "str": 19,
+          "dex": 6,
+          "int": 0
+        },
+        "attributes": {
+          "str": 60,
+          "dex": 30,
+          "int": 15
+        },
+        "gems": [
+          {
+            "skill": "Cyclone",
+            "supports": [
+              "Armour Explosion",
+              "Rageforged II",
+              "Burgeon II",
+              "Momentum"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gladiator's Prowess",
+            "supports": [
+              "Ancestral Advantage",
+              "Defensive Stance",
+              "Vampirism",
+              "Open Wound"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blade Conduit",
+            "supports": [
+              "Elemental Armament II",
+              "Lightning Attunement",
+              "Expanse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Engage",
+            "supports": [
+              "Charge Profusion II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Expanse",
+              "Subjugation",
+              "Delayed Gratification"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Searing Flame III",
+              "Elemental Armament II",
+              "Armour Implosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flamewalker",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Greentusk",
+            "unique": true,
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Adds 10 to 20 Physical Damage",
+              "13% increased Attack Speed",
+              "+20 to Dexterity",
+              "Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Greentusk",
+            "unique": true,
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Adds 12 to 19 Physical Damage",
+              "10% increased Attack Speed",
+              "+17 to Dexterity",
+              "Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Montante",
+            "itemClass": "Two Hand Swords",
+            "mods": [
+              "154% increased Physical Damage",
+              "Adds 23 to 32 Physical Damage",
+              "+32 to Accuracy Rating",
+              "+17 to Strength",
+              "Gain 43 Life per enemy killed",
+              "Leeches 6.11% of Physical Damage as Mana"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Juggernaut Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "38% increased Armour",
+              "+46 to Spirit",
+              "+25% to Fire Resistance",
+              "+22% to Cold Resistance",
+              "49% reduced Poison Duration on you",
+              "42 to 91 Physical Thorns damage"
+            ],
+            "runes": [
+              "Greater Glacial Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Guardian Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "28% increased Armour",
+              "+140 to maximum Life",
+              "+23 to maximum Mana",
+              "+17% to Cold Resistance",
+              "+29% to Lightning Resistance",
+              "18 Life Regeneration per second"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Destroyer Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+40 to Armour",
+              "Adds 9 to 17 Physical Damage to Attacks",
+              "+157 to maximum Life",
+              "14% increased Rarity of Items found",
+              "Leech 7.01% of Physical Attack Damage as Mana",
+              "Gain 30 Mana per enemy killed"
+            ],
+            "runes": [
+              "Lesser Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Birth of Fury",
+            "unique": true,
+            "itemClass": "Boots",
+            "mods": [
+              "20% increased Movement Speed",
+              "+45 to Armour",
+              "+51 to maximum Life",
+              "+27% to Fire Resistance",
+              "+25% of Armour also applies to Fire Damage",
+              "Flammability cannot be inflicted on you"
+            ],
+            "runes": [
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 11 Physical Damage to Attacks",
+              "Adds 11 to 17 Fire damage to Attacks",
+              "+39 to maximum Life",
+              "+21 to Intelligence",
+              "+30% to Lightning Resistance",
+              "25% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 3 to 6 Cold damage to Attacks",
+              "15% increased Lightning Damage",
+              "+8 to all Attributes",
+              "+9% to all Elemental Resistances",
+              "5.2 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+131 to Accuracy Rating",
+              "33% increased Armour",
+              "+13 to all Attributes",
+              "+4% to all Elemental Resistances",
+              "+14% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+130 to Armour",
+              "+159 to maximum Life",
+              "+61 to maximum Mana",
+              "+22 to Strength",
+              "+34% to Lightning Resistance",
+              "2.8 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "80% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used",
+              "15% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "76% more Recovery if used while on Low Mana",
+              "30% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 36 Mana when Used",
+              "39% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Ruby Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Arakaali's Gift",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Recover Life equal to 45% of Mana Flask's Recovery Amount when used",
+              "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Physical Damage",
+              "14% increased Critical Damage Bonus",
+              "Minion Physical Damage Reduction"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Sword Damage",
+              "Melee Damage"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Sword Damage",
+              "Melee Damage"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame-t15",
+        "label": "ENDGAME T15",
+        "phase": "late",
+        "nodes": [
+          1207,
+          2491,
+          3446,
+          3936,
+          4128,
+          4331,
+          5410,
+          5710,
+          6529,
+          6923,
+          7094,
+          7716,
+          7720,
+          7721,
+          8493,
+          8881,
+          11786,
+          13241,
+          13397,
+          14176,
+          14205,
+          14511,
+          16234,
+          16347,
+          16725,
+          17029,
+          17112,
+          18004,
+          18157,
+          19598,
+          20350,
+          20785,
+          21286,
+          21507,
+          21762,
+          22928,
+          23537,
+          25482,
+          25753,
+          25990,
+          26092,
+          26324,
+          27082,
+          27290,
+          27373,
+          27726,
+          27950,
+          28175,
+          28304,
+          28542,
+          29372,
+          29447,
+          30123,
+          31903,
+          32416,
+          32932,
+          34210,
+          35265,
+          36389,
+          37258,
+          37276,
+          37739,
+          37963,
+          38323,
+          38564,
+          38971,
+          39621,
+          40121,
+          40318,
+          40321,
+          43174,
+          43370,
+          43461,
+          44424,
+          45363,
+          45824,
+          45992,
+          47006,
+          48670,
+          48811,
+          51299,
+          51422,
+          51561,
+          51921,
+          52373,
+          52392,
+          52556,
+          53719,
+          53739,
+          53989,
+          54138,
+          54283,
+          54485,
+          54811,
+          54999,
+          55190,
+          55483,
+          57703,
+          58528,
+          59263,
+          60598,
+          61441,
+          61472,
+          62498,
+          64471,
+          64900,
+          64939,
+          1994,
+          6127,
+          18585,
+          36659,
+          38769,
+          47097,
+          49380,
+          58704
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1207,
+          3446,
+          8493,
+          13241,
+          13397,
+          16725,
+          21762,
+          22928,
+          27082,
+          27373,
+          28175,
+          28304,
+          31903,
+          35265,
+          37258,
+          38323,
+          48670,
+          51299,
+          51561,
+          51921,
+          53719,
+          54811,
+          57703,
+          62498,
+          64471
+        ],
+        "attributePicks": {
+          "str": 16,
+          "dex": 9,
+          "int": 0
+        },
+        "attributes": {
+          "str": 75,
+          "dex": 45,
+          "int": 20
+        },
+        "gems": [
+          {
+            "skill": "Parry",
+            "supports": [
+              "Shattering Parry",
+              "Armour Demolisher I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sword Slash",
+            "supports": [
+              "Rapid Attacks I",
+              "Pin"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Encase in Jade",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Casting II",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Engage",
+            "supports": [
+              "Charge Profusion II",
+              "Sharpened Blades"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gladiator's Prowess",
+            "supports": [
+              "Ancestral Advantage",
+              "Defensive Stance",
+              "Vampirism",
+              "Open Wound"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Expanse",
+              "Subjugation",
+              "Delayed Gratification"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cyclone",
+            "supports": [
+              "Armour Explosion",
+              "Rageforged II",
+              "Burgeon II",
+              "Momentum"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Searing Flame III",
+              "Elemental Armament II",
+              "Armour Implosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blade Conduit",
+            "supports": [
+              "Elemental Armament II",
+              "Lightning Attunement",
+              "Persistent Ground II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flamewalker",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Greentusk",
+            "unique": true,
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Adds 10 to 20 Physical Damage",
+              "13% increased Attack Speed",
+              "+20 to Dexterity",
+              "Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Greentusk",
+            "unique": true,
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Adds 12 to 19 Physical Damage",
+              "10% increased Attack Speed",
+              "+17 to Dexterity",
+              "Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Montante",
+            "itemClass": "Two Hand Swords",
+            "mods": [
+              "154% increased Physical Damage",
+              "Adds 23 to 32 Physical Damage",
+              "+32 to Accuracy Rating",
+              "+17 to Strength",
+              "Gain 43 Life per enemy killed",
+              "Leeches 6.11% of Physical Damage as Mana"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Soldier Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+213 to Armour",
+              "107% increased Armour",
+              "+45 to Spirit",
+              "+20% to Fire Resistance",
+              "9.4 Life Regeneration per second",
+              "+17% to Cold and Chaos Resistances"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Guardian Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "28% increased Armour",
+              "+140 to maximum Life",
+              "+23 to maximum Mana",
+              "+17% to Cold Resistance",
+              "+29% to Lightning Resistance",
+              "18 Life Regeneration per second"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Destroyer Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+40 to Armour",
+              "Adds 9 to 17 Physical Damage to Attacks",
+              "+157 to maximum Life",
+              "14% increased Rarity of Items found",
+              "Leech 7.01% of Physical Attack Damage as Mana",
+              "Gain 30 Mana per enemy killed"
+            ],
+            "runes": [
+              "Lesser Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Birth of Fury",
+            "unique": true,
+            "itemClass": "Boots",
+            "mods": [
+              "20% increased Movement Speed",
+              "+45 to Armour",
+              "+51 to maximum Life",
+              "+27% to Fire Resistance",
+              "+25% of Armour also applies to Fire Damage",
+              "Flammability cannot be inflicted on you"
+            ],
+            "runes": [
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 11 Physical Damage to Attacks",
+              "Adds 11 to 17 Fire damage to Attacks",
+              "+39 to maximum Life",
+              "+21 to Intelligence",
+              "+30% to Lightning Resistance",
+              "25% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Lazuli Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+73 to maximum Mana",
+              "13% increased Rarity of Items found",
+              "+12% to all Elemental Resistances",
+              "+21% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "Adds 4 to 9 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+131 to Accuracy Rating",
+              "33% increased Armour",
+              "+61 to maximum Life",
+              "+13 to all Attributes",
+              "+4% to all Elemental Resistances",
+              "+14% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+130 to Armour",
+              "+159 to maximum Life",
+              "+61 to maximum Mana",
+              "+22 to Strength",
+              "+34% to Lightning Resistance",
+              "2.8 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "80% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used",
+              "15% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "76% more Recovery if used while on Low Mana",
+              "30% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 36 Mana when Used",
+              "39% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Ruby Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "28% increased Charges gained"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Physical Damage",
+              "14% increased Critical Damage Bonus",
+              "Minion Physical Damage Reduction"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Melee Damage",
+              "Sword Damage",
+              "Banner Valour Gained",
+              "Life Leech"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "mods": [
+              "Sword Damage",
+              "Totem Life",
+              "Warcry Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Fragment Damage",
+              "Life Flask Recovery",
+              "Shade Duration"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

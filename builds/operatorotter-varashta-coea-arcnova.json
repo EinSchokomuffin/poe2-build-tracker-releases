@@ -2429,5 +2429,1690 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "level-75",
+        "label": "Level 75",
+        "phase": "early",
+        "nodes": [
+          517,
+          1151,
+          2254,
+          2732,
+          3025,
+          3215,
+          3472,
+          4113,
+          4627,
+          5257,
+          5314,
+          5936,
+          6950,
+          8483,
+          8569,
+          8616,
+          9642,
+          10398,
+          11672,
+          11679,
+          11788,
+          12412,
+          13537,
+          14355,
+          14543,
+          14666,
+          15408,
+          15885,
+          16367,
+          16790,
+          17107,
+          17796,
+          19955,
+          22185,
+          22439,
+          24035,
+          25101,
+          25829,
+          28544,
+          29009,
+          30346,
+          33922,
+          34006,
+          36782,
+          37974,
+          38338,
+          38732,
+          39037,
+          39567,
+          40783,
+          41669,
+          43139,
+          44299,
+          44372,
+          44455,
+          44871,
+          45885,
+          46554,
+          46819,
+          47177,
+          47270,
+          48030,
+          49455,
+          49512,
+          49804,
+          50816,
+          52199,
+          52799,
+          54521,
+          55507,
+          56409,
+          56640,
+          57710,
+          58115,
+          59362,
+          62230,
+          62436,
+          62677,
+          65393,
+          20701,
+          30265,
+          35880,
+          36891,
+          46091,
+          56783,
+          56857,
+          64223
+        ],
+        "weaponSet1": [
+          94,
+          3091,
+          5703,
+          8782,
+          9426,
+          11679,
+          16367,
+          19125,
+          24060,
+          25829,
+          28195,
+          33254,
+          49512,
+          51194,
+          52229,
+          52241,
+          53975,
+          55104,
+          57397,
+          57710,
+          57791,
+          58115,
+          60692
+        ],
+        "weaponSet2": [
+          4328,
+          5594,
+          16499,
+          17672,
+          21208,
+          21748,
+          24165,
+          25557,
+          30061,
+          31908,
+          32009,
+          35896,
+          36639,
+          36814,
+          37991,
+          38732,
+          40345,
+          42290,
+          52254,
+          54725,
+          55420,
+          55668,
+          56336,
+          62677
+        ],
+        "attributeNodes": [
+          3025,
+          5314,
+          8569,
+          8616,
+          11672,
+          11679,
+          14543,
+          15885,
+          29009,
+          38732,
+          39037,
+          40783,
+          45885,
+          46554,
+          46819,
+          47177,
+          49512,
+          54521,
+          57710,
+          59362,
+          62677,
+          4328,
+          17672,
+          24165,
+          25557,
+          35896,
+          55668
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 6,
+          "int": 19
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 45,
+          "int": 120
+        },
+        "gems": [
+          {
+            "skill": "Solar Orb",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frostflame",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Storm Caster",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Wall",
+            "supports": [
+              "Rising Tempest",
+              "Spell Cascade",
+              "Considered Casting",
+              "Cooldown Recovery II",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphon Elements",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ice Nova",
+            "supports": [
+              "Efficiency II",
+              "Freeze",
+              "Rising Tempest",
+              "Cold Exposure",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Focused Curse",
+              "Heightened Curse",
+              "Efficiency II",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Overabundance I",
+              "Spell Cascade",
+              "Short Fuse II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Arc",
+              "Sione's Temper",
+              "Rising Tempest",
+              "Deliberation",
+              "Heavy Projectiles II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Orb of Storms",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Compressed Duration II",
+              "Shifting Rapid Casting",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Tempest",
+            "supports": [
+              "Efficiency I",
+              "Arcane Surge",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Abundant Remnants II",
+              "Remnant Potency",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Pyrophyte Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "35% reduced Attribute Requirements",
+              "82% increased Critical Hit Chance for Spells",
+              "+4 to Level of all Spell Skills",
+              "82% more Spell Damage",
+              "Gain 12% of Elemental Damage as Extra Cold Damage",
+              "+187 to maximum Mana",
+              "+1 to Level of all Spell Skills",
+              "47% increased Cast Speed"
+            ],
+            "runes": [
+              "Astrid's Creativity",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tasalian Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+67 to maximum Energy Shield",
+              "+1 to Level of all Spell Skills",
+              "20% increased Cast Speed",
+              "+27% to Fire Resistance",
+              "+34% to Cold Resistance",
+              "23% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "87% more Spell Damage",
+              "45% increased Critical Hit Chance for Spells",
+              "+21 to Intelligence",
+              "29% increased Withered Magnitude",
+              "Gain 32% of Damage as Extra Fire Damage",
+              "+3 to Level of all Spell Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Mind Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+86 to maximum Energy Shield",
+              "+40 to Spirit",
+              "+32 to Intelligence",
+              "1.4 Life Regeneration per second",
+              "54% reduced Duration of Bleeding on You",
+              "69% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "101% increased Energy Shield",
+              "+24 to maximum Life",
+              "+144 to maximum Mana",
+              "+28% to Cold Resistance",
+              "+27% to Lightning Resistance",
+              "+36% to Fire Resistance"
+            ],
+            "runes": [
+              "Saqawal's Rune of Erosion"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Blueflame Bracers",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "159% increased Armour and Energy Shield",
+              "100% of Fire Damage Converted to Cold Damage",
+              "+26% to Fire Resistance",
+              "+27% to Cold Resistance",
+              "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "17% increased Rarity of Items found",
+              "+33% to Fire Resistance",
+              "+45% to Cold Resistance",
+              "+54 to maximum Energy Shield",
+              "75% increased Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Mnemonic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 20 Cold damage to Attacks",
+              "18% increased Critical Hit Chance for Spells",
+              "+30 to Strength",
+              "21% increased Mana Cost Efficiency of Spells",
+              "+30 to Dexterity",
+              "4% increased maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "+35 to maximum Life",
+              "+20 to Spirit",
+              "25% increased Rarity of Items found",
+              "+27% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20% to Maximum Quality",
+              "+212 to Accuracy Rating",
+              "+4 to Level of all Spell Skills",
+              "32% increased Cast Speed",
+              "25.3 Life Regeneration per second",
+              "+127 to maximum Life"
+            ],
+            "anoint": [
+              "Harness the Elements"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Byrnabas",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "+60 to maximum Mana",
+              "+30% to Cold Resistance",
+              "10.4 Life Regeneration per second",
+              "Cannot be Chilled",
+              "Storm Skills have +1 to Limit"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "57% increased Recovery rate",
+              "43% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "89% increased Mana Recovered",
+              "Removes 15% of Mana Recovered from Life when used",
+              "30% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 122 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "24% Chance to gain a charge when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Abyss Mod Radius Jewel Prefix Damage Taken Recoup Life",
+              "Radius Spell Damage",
+              "Radius Freeze Amount",
+              "Radius Mana on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "14% increased Spell Damage",
+              "Life Recoup",
+              "Mana on Kill"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-83",
+        "label": "Level 83",
+        "phase": "mid",
+        "nodes": [
+          517,
+          1151,
+          2254,
+          2732,
+          3025,
+          3215,
+          3472,
+          4113,
+          4627,
+          5257,
+          5314,
+          5501,
+          5936,
+          6950,
+          8483,
+          8569,
+          8616,
+          9642,
+          10398,
+          11672,
+          11679,
+          11788,
+          12412,
+          13537,
+          13748,
+          14355,
+          14543,
+          14666,
+          15408,
+          15618,
+          15885,
+          16367,
+          16790,
+          17107,
+          17796,
+          19955,
+          22185,
+          22290,
+          22439,
+          24035,
+          25101,
+          25829,
+          28544,
+          29009,
+          30346,
+          32404,
+          33922,
+          34006,
+          36782,
+          37974,
+          38338,
+          38732,
+          39037,
+          39567,
+          40783,
+          41669,
+          43139,
+          44299,
+          44372,
+          44455,
+          44871,
+          45885,
+          46554,
+          46819,
+          47177,
+          47270,
+          48030,
+          49455,
+          49512,
+          49804,
+          50816,
+          52199,
+          52799,
+          54521,
+          55507,
+          56409,
+          56640,
+          57710,
+          58115,
+          59362,
+          62230,
+          62436,
+          62677,
+          65393,
+          20701,
+          30265,
+          35880,
+          36891,
+          46091,
+          56783,
+          56857,
+          64223
+        ],
+        "weaponSet1": [
+          94,
+          3091,
+          3688,
+          5703,
+          8782,
+          9426,
+          11679,
+          13748,
+          16367,
+          19125,
+          22219,
+          24060,
+          25829,
+          28195,
+          33254,
+          41029,
+          47614,
+          49512,
+          51194,
+          52229,
+          52241,
+          53975,
+          55104,
+          57397,
+          57710,
+          57791,
+          58115,
+          60692
+        ],
+        "weaponSet2": [
+          4328,
+          5594,
+          16499,
+          17672,
+          21208,
+          21748,
+          24165,
+          25557,
+          30061,
+          31908,
+          32009,
+          35896,
+          36639,
+          36814,
+          37991,
+          38732,
+          40345,
+          42290,
+          52254,
+          54725,
+          55420,
+          55668,
+          56336,
+          62677
+        ],
+        "attributeNodes": [
+          3025,
+          5314,
+          8569,
+          8616,
+          11672,
+          11679,
+          14543,
+          15885,
+          29009,
+          38732,
+          39037,
+          40783,
+          45885,
+          46554,
+          46819,
+          47177,
+          49512,
+          54521,
+          57710,
+          59362,
+          62677,
+          41029,
+          4328,
+          17672,
+          24165,
+          25557,
+          35896,
+          55668
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 6,
+          "int": 20
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 45,
+          "int": 120
+        },
+        "gems": [
+          {
+            "skill": "Solar Orb",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frostflame",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Storm Caster",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Wall",
+            "supports": [
+              "Rising Tempest",
+              "Spell Cascade",
+              "Considered Casting",
+              "Cooldown Recovery II",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphon Elements",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ice Nova",
+            "supports": [
+              "Efficiency II",
+              "Freeze",
+              "Rising Tempest",
+              "Cold Exposure",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Focused Curse",
+              "Heightened Curse",
+              "Efficiency II",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Overabundance I",
+              "Spell Cascade",
+              "Short Fuse II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Arc",
+              "Sione's Temper",
+              "Rising Tempest",
+              "Deliberation",
+              "Heavy Projectiles II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Orb of Storms",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Compressed Duration II",
+              "Shifting Rapid Casting",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Tempest",
+            "supports": [
+              "Efficiency I",
+              "Arcane Surge",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Abundant Remnants II",
+              "Remnant Potency",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Pyrophyte Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "35% reduced Attribute Requirements",
+              "82% increased Critical Hit Chance for Spells",
+              "+4 to Level of all Spell Skills",
+              "82% more Spell Damage",
+              "Gain 12% of Elemental Damage as Extra Cold Damage",
+              "+187 to maximum Mana",
+              "+1 to Level of all Spell Skills",
+              "47% increased Cast Speed"
+            ],
+            "runes": [
+              "Astrid's Creativity",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tasalian Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+67 to maximum Energy Shield",
+              "+1 to Level of all Spell Skills",
+              "20% increased Cast Speed",
+              "+27% to Fire Resistance",
+              "+34% to Cold Resistance",
+              "23% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "87% more Spell Damage",
+              "45% increased Critical Hit Chance for Spells",
+              "+21 to Intelligence",
+              "29% increased Withered Magnitude",
+              "Gain 32% of Damage as Extra Fire Damage",
+              "+3 to Level of all Spell Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Mind Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+86 to maximum Energy Shield",
+              "+40 to Spirit",
+              "+32 to Intelligence",
+              "1.4 Life Regeneration per second",
+              "54% reduced Duration of Bleeding on You",
+              "69% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "101% increased Energy Shield",
+              "+24 to maximum Life",
+              "+144 to maximum Mana",
+              "+28% to Cold Resistance",
+              "+27% to Lightning Resistance",
+              "+36% to Fire Resistance"
+            ],
+            "runes": [
+              "Saqawal's Rune of Erosion"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Blueflame Bracers",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "159% increased Armour and Energy Shield",
+              "100% of Fire Damage Converted to Cold Damage",
+              "+26% to Fire Resistance",
+              "+27% to Cold Resistance",
+              "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "17% increased Rarity of Items found",
+              "+33% to Fire Resistance",
+              "+45% to Cold Resistance",
+              "+54 to maximum Energy Shield",
+              "75% increased Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Mnemonic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 20 Cold damage to Attacks",
+              "18% increased Critical Hit Chance for Spells",
+              "+30 to Strength",
+              "21% increased Mana Cost Efficiency of Spells",
+              "+30 to Dexterity",
+              "4% increased maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "+35 to maximum Life",
+              "+20 to Spirit",
+              "25% increased Rarity of Items found",
+              "+27% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20% to Maximum Quality",
+              "+212 to Accuracy Rating",
+              "+4 to Level of all Spell Skills",
+              "32% increased Cast Speed",
+              "25.3 Life Regeneration per second",
+              "+127 to maximum Life"
+            ],
+            "anoint": [
+              "Harness the Elements"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Byrnabas",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "+60 to maximum Mana",
+              "+30% to Cold Resistance",
+              "10.4 Life Regeneration per second",
+              "Cannot be Chilled",
+              "Storm Skills have +1 to Limit"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "57% increased Recovery rate",
+              "43% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "89% increased Mana Recovered",
+              "Removes 15% of Mana Recovered from Life when used",
+              "30% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 122 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "24% Chance to gain a charge when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Abyss Mod Radius Jewel Prefix Damage Taken Recoup Life",
+              "Radius Spell Damage",
+              "Radius Freeze Amount",
+              "Radius Mana on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "14% increased Spell Damage",
+              "Life Recoup",
+              "Mana on Kill"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-92",
+        "label": "Level 92",
+        "phase": "late",
+        "nodes": [
+          517,
+          1151,
+          2254,
+          2732,
+          3025,
+          3215,
+          3472,
+          4113,
+          4627,
+          5257,
+          5314,
+          5501,
+          5936,
+          6950,
+          8483,
+          8569,
+          8616,
+          9642,
+          10398,
+          11672,
+          11679,
+          11788,
+          12412,
+          13537,
+          13748,
+          14355,
+          14543,
+          14666,
+          15408,
+          15618,
+          15885,
+          16367,
+          16790,
+          17107,
+          17796,
+          19955,
+          21560,
+          22185,
+          22290,
+          22439,
+          23427,
+          23907,
+          24035,
+          25101,
+          25829,
+          28544,
+          29009,
+          30346,
+          32404,
+          32763,
+          33922,
+          34006,
+          35387,
+          36782,
+          37974,
+          38338,
+          38732,
+          39037,
+          39567,
+          40783,
+          41669,
+          41972,
+          43139,
+          44299,
+          44372,
+          44455,
+          44871,
+          45885,
+          46554,
+          46819,
+          47177,
+          47270,
+          48030,
+          49455,
+          49512,
+          49804,
+          50816,
+          52199,
+          52799,
+          54521,
+          55250,
+          55507,
+          56409,
+          56640,
+          56649,
+          57710,
+          58115,
+          59362,
+          62230,
+          62436,
+          62677,
+          62914,
+          65393,
+          20701,
+          30265,
+          35880,
+          36891,
+          46091,
+          56783,
+          56857,
+          64223
+        ],
+        "weaponSet1": [
+          94,
+          3091,
+          3688,
+          5703,
+          8782,
+          9426,
+          11679,
+          13748,
+          16367,
+          19125,
+          22219,
+          24060,
+          25829,
+          28195,
+          33254,
+          41029,
+          47614,
+          49512,
+          51194,
+          52229,
+          52241,
+          53975,
+          55104,
+          57397,
+          57710,
+          57791,
+          58115,
+          60692
+        ],
+        "weaponSet2": [
+          4328,
+          5594,
+          16499,
+          17672,
+          21208,
+          21748,
+          24165,
+          25557,
+          30061,
+          31908,
+          32009,
+          35896,
+          36639,
+          36814,
+          37991,
+          38732,
+          40345,
+          42290,
+          52254,
+          54725,
+          55420,
+          55668,
+          56336,
+          62677
+        ],
+        "attributeNodes": [
+          3025,
+          5314,
+          8569,
+          8616,
+          11672,
+          11679,
+          14543,
+          15885,
+          29009,
+          38732,
+          39037,
+          40783,
+          45885,
+          46554,
+          46819,
+          47177,
+          49512,
+          54521,
+          57710,
+          59362,
+          62677,
+          41029,
+          4328,
+          17672,
+          24165,
+          25557,
+          35896,
+          55668
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 6,
+          "int": 20
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 45,
+          "int": 120
+        },
+        "gems": [
+          {
+            "skill": "Solar Orb",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frostflame",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Storm Caster",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Wall",
+            "supports": [
+              "Rising Tempest",
+              "Spell Cascade",
+              "Considered Casting",
+              "Cooldown Recovery II",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphon Elements",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ice Nova",
+            "supports": [
+              "Efficiency II",
+              "Freeze",
+              "Rising Tempest",
+              "Cold Exposure",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Focused Curse",
+              "Heightened Curse",
+              "Efficiency II",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Overabundance I",
+              "Spell Cascade",
+              "Short Fuse II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Arc",
+              "Sione's Temper",
+              "Rising Tempest",
+              "Deliberation",
+              "Heavy Projectiles II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Orb of Storms",
+            "supports": [
+              "Overabundance I",
+              "Unleash",
+              "Compressed Duration II",
+              "Shifting Rapid Casting",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Tempest",
+            "supports": [
+              "Efficiency I",
+              "Arcane Surge",
+              "Shifting Rapid Casting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Abundant Remnants II",
+              "Remnant Potency",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Pyrophyte Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "35% reduced Attribute Requirements",
+              "82% increased Critical Hit Chance for Spells",
+              "+4 to Level of all Spell Skills",
+              "82% more Spell Damage",
+              "Gain 12% of Elemental Damage as Extra Cold Damage",
+              "+187 to maximum Mana",
+              "+1 to Level of all Spell Skills",
+              "47% increased Cast Speed"
+            ],
+            "runes": [
+              "Astrid's Creativity",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tasalian Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+67 to maximum Energy Shield",
+              "+1 to Level of all Spell Skills",
+              "20% increased Cast Speed",
+              "+27% to Fire Resistance",
+              "+34% to Cold Resistance",
+              "23% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "87% more Spell Damage",
+              "45% increased Critical Hit Chance for Spells",
+              "+21 to Intelligence",
+              "29% increased Withered Magnitude",
+              "Gain 32% of Damage as Extra Fire Damage",
+              "+3 to Level of all Spell Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Mind Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+86 to maximum Energy Shield",
+              "+40 to Spirit",
+              "+32 to Intelligence",
+              "1.4 Life Regeneration per second",
+              "54% reduced Duration of Bleeding on You",
+              "69% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "101% increased Energy Shield",
+              "+24 to maximum Life",
+              "+144 to maximum Mana",
+              "+28% to Cold Resistance",
+              "+27% to Lightning Resistance",
+              "+36% to Fire Resistance"
+            ],
+            "runes": [
+              "Saqawal's Rune of Erosion"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Blueflame Bracers",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "159% increased Armour and Energy Shield",
+              "100% of Fire Damage Converted to Cold Damage",
+              "+26% to Fire Resistance",
+              "+27% to Cold Resistance",
+              "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "17% increased Rarity of Items found",
+              "+33% to Fire Resistance",
+              "+45% to Cold Resistance",
+              "+54 to maximum Energy Shield",
+              "75% increased Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Mnemonic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 20 Cold damage to Attacks",
+              "18% increased Critical Hit Chance for Spells",
+              "+30 to Strength",
+              "21% increased Mana Cost Efficiency of Spells",
+              "+30 to Dexterity",
+              "4% increased maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "+35 to maximum Life",
+              "+20 to Spirit",
+              "25% increased Rarity of Items found",
+              "+27% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20% to Maximum Quality",
+              "+212 to Accuracy Rating",
+              "+4 to Level of all Spell Skills",
+              "32% increased Cast Speed",
+              "25.3 Life Regeneration per second",
+              "+127 to maximum Life"
+            ],
+            "anoint": [
+              "Harness the Elements"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Byrnabas",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "+60 to maximum Mana",
+              "+30% to Cold Resistance",
+              "10.4 Life Regeneration per second",
+              "Cannot be Chilled",
+              "Storm Skills have +1 to Limit"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "57% increased Recovery rate",
+              "43% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "89% increased Mana Recovered",
+              "Removes 15% of Mana Recovered from Life when used",
+              "30% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 122 Guard"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "24% Chance to gain a charge when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Abyss Mod Radius Jewel Prefix Damage Taken Recoup Life",
+              "Radius Spell Damage",
+              "Radius Freeze Amount",
+              "Radius Mana on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "14% increased Spell Damage",
+              "Life Recoup",
+              "Mana on Kill"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

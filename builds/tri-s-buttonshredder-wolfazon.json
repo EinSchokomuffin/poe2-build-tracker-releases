@@ -2878,5 +2878,932 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "start-of-endgame",
+        "label": "Start of Endgame",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          2334,
+          2408,
+          2582,
+          3431,
+          3543,
+          3640,
+          4959,
+          5305,
+          5988,
+          6772,
+          7604,
+          8456,
+          8560,
+          10267,
+          11604,
+          11825,
+          14267,
+          14446,
+          14539,
+          14725,
+          16142,
+          16460,
+          17088,
+          17101,
+          17372,
+          17724,
+          17854,
+          18548,
+          19722,
+          20916,
+          21746,
+          21984,
+          22713,
+          24070,
+          24287,
+          24647,
+          25055,
+          25362,
+          26068,
+          27705,
+          27910,
+          28050,
+          28061,
+          28992,
+          29517,
+          31273,
+          31433,
+          31765,
+          31825,
+          32545,
+          32701,
+          32763,
+          34015,
+          34233,
+          35234,
+          35660,
+          35696,
+          35878,
+          35901,
+          35985,
+          36576,
+          36931,
+          37389,
+          38329,
+          38459,
+          38676,
+          38728,
+          41580,
+          42794,
+          43082,
+          43691,
+          43877,
+          44776,
+          46782,
+          47976,
+          48116,
+          48773,
+          49220,
+          50884,
+          51522,
+          51707,
+          51741,
+          53698,
+          53938,
+          54984,
+          56045,
+          56493,
+          56651,
+          56761,
+          57821,
+          58397,
+          59538,
+          60505,
+          60735,
+          61196,
+          61373,
+          61403,
+          61834,
+          62464,
+          63888,
+          65009,
+          65091,
+          528,
+          6109,
+          9294,
+          35033,
+          41008,
+          41736,
+          46071,
+          55796,
+          63254
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2408,
+          2582,
+          6772,
+          11604,
+          11825,
+          14267,
+          14446,
+          16460,
+          17088,
+          21746,
+          24287,
+          24647,
+          27705,
+          28050,
+          29517,
+          31765,
+          32701,
+          34015,
+          35696,
+          35901,
+          43691,
+          47976,
+          48116,
+          48773,
+          51741,
+          54984,
+          56045,
+          57821,
+          59538,
+          60505,
+          61196,
+          61403,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 18,
+          "int": 4
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 45,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Elemental Armament II",
+              "Long Fuse II",
+              "Close Combat II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Deep Freeze",
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Ancestral Call II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Freezing Mark",
+              "Cooldown Recovery II",
+              "Charged Mark"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Mark of Siphoning (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Elemental Armament II",
+              "Cold Attunement",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Execute II",
+              "Culmination II",
+              "Close Combat II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Icestorm",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Heart of Ice",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Fragments Of The Past",
+            "supports": [
+              "Hourglass",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Jade Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "157% increased Physical Damage",
+              "Adds 3 to 85 Lightning Damage",
+              "+407 to Accuracy Rating",
+              "+3 to Level of all Melee Skills",
+              "22% increased Stun Duration",
+              "12% increased Attack Speed",
+              "Companions have 17% increased Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+76 to maximum Energy Shield",
+              "32% increased Energy Shield",
+              "+27 to maximum Life",
+              "35% reduced Attribute Requirements",
+              "+33% to Cold Resistance",
+              "42% reduced Ignite Duration on you",
+              "75% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Woven Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+190 to Evasion Rating",
+              "31% increased Evasion Rating",
+              "+25 to maximum Mana",
+              "8% increased Rarity of Items found",
+              "15% reduced Attribute Requirements",
+              "+23 to Intelligence",
+              "+302 to Accuracy Rating"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Grand Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+175 to Evasion Rating",
+              "80% increased Evasion Rating",
+              "Adds 15 to 24 Cold damage to Attacks",
+              "+28% to Cold Resistance",
+              "Gain 28 Mana per enemy killed",
+              "+29% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Cinched Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+170 to Evasion Rating",
+              "+29 to maximum Mana",
+              "18% increased Rarity of Items found",
+              "+26% to Lightning Resistance",
+              "+53 to Stun Threshold"
+            ],
+            "runes": [
+              "Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 11 Physical Damage to Attacks",
+              "Adds 13 to 18 Fire damage to Attacks",
+              "13% increased Chaos Damage",
+              "+34% to Fire Resistance",
+              "10.4 Life Regeneration per second",
+              "Gain 49 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 11 Physical Damage to Attacks",
+              "+142 to Evasion Rating",
+              "+86 to maximum Life",
+              "+2 to all Attributes",
+              "+13 to Dexterity",
+              "+13% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "24% increased maximum Energy Shield",
+              "+51 to maximum Life",
+              "+27 to maximum Mana",
+              "+6 to Dexterity",
+              "+10% to all Elemental Resistances",
+              "+18% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+102 to maximum Life",
+              "+25 to Strength",
+              "+27% to Fire Resistance",
+              "+19% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "59% increased Recovery rate",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "65% increased Recovery rate",
+              "37% increased Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "24% increased Duration",
+              "34% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "Creates Consecrated Ground on use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 62 Guard",
+              "27% increased Charges"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "day-3-t15s",
+        "label": "Day 3 (T15s)",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          630,
+          2334,
+          2582,
+          3431,
+          3994,
+          4313,
+          4378,
+          4959,
+          5305,
+          5390,
+          6772,
+          6789,
+          8456,
+          10267,
+          11604,
+          11825,
+          13419,
+          14446,
+          14539,
+          14725,
+          16142,
+          16460,
+          17088,
+          17548,
+          17854,
+          19722,
+          20787,
+          20916,
+          21336,
+          21746,
+          21984,
+          22208,
+          22713,
+          24070,
+          24287,
+          24647,
+          24786,
+          25055,
+          26068,
+          27705,
+          27910,
+          28050,
+          28061,
+          28992,
+          29517,
+          31433,
+          31765,
+          32545,
+          32701,
+          32763,
+          34015,
+          34233,
+          34908,
+          35234,
+          35696,
+          35878,
+          35901,
+          36576,
+          36931,
+          37389,
+          37951,
+          38329,
+          38676,
+          38728,
+          41020,
+          41580,
+          42794,
+          43082,
+          43691,
+          43877,
+          44776,
+          46782,
+          47976,
+          48116,
+          48773,
+          49220,
+          50884,
+          51522,
+          51707,
+          51741,
+          53698,
+          53938,
+          54984,
+          56045,
+          56493,
+          56651,
+          57821,
+          58397,
+          59503,
+          59538,
+          60034,
+          60505,
+          60735,
+          61196,
+          61403,
+          61834,
+          62464,
+          62984,
+          63888,
+          65009,
+          65091,
+          528,
+          6109,
+          9294,
+          35033,
+          41008,
+          41736,
+          46071,
+          55796,
+          63254
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          6772,
+          11604,
+          11825,
+          14446,
+          16460,
+          17088,
+          21746,
+          24287,
+          24647,
+          24786,
+          27705,
+          28050,
+          29517,
+          31765,
+          32701,
+          34015,
+          35696,
+          35901,
+          43691,
+          47976,
+          48116,
+          48773,
+          51741,
+          54984,
+          56045,
+          57821,
+          59538,
+          60505,
+          61196,
+          61403,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 17,
+          "dex": 0,
+          "int": 16
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 35,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Blindside",
+              "Long Fuse II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Execute II",
+              "Concentrated Area",
+              "Biting Frost II",
+              "Culmination II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Charged Mark",
+              "Freezing Mark"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Mark of Siphoning (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Prolonged Duration II",
+              "Elemental Armament II",
+              "Cold Attunement"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Uruk's Smelting",
+              "Armour Break III",
+              "Armour Explosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Ice Bite II",
+              "Ancestral Call II",
+              "Freeze",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Jade Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "157% increased Physical Damage",
+              "Adds 3 to 85 Lightning Damage",
+              "+407 to Accuracy Rating",
+              "+3 to Level of all Melee Skills",
+              "22% increased Stun Duration",
+              "12% increased Attack Speed",
+              "Companions have 17% increased Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+76 to maximum Energy Shield",
+              "32% increased Energy Shield",
+              "+27 to maximum Life",
+              "35% reduced Attribute Requirements",
+              "+33% to Cold Resistance",
+              "42% reduced Ignite Duration on you",
+              "75% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Storm Rune",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Woven Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+190 to Evasion Rating",
+              "31% increased Evasion Rating",
+              "+25 to maximum Mana",
+              "8% increased Rarity of Items found",
+              "15% reduced Attribute Requirements",
+              "+23 to Intelligence",
+              "+302 to Accuracy Rating"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Grand Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+175 to Evasion Rating",
+              "80% increased Evasion Rating",
+              "Adds 15 to 24 Cold damage to Attacks",
+              "+28% to Cold Resistance",
+              "Gain 28 Mana per enemy killed",
+              "+29% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Cinched Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+170 to Evasion Rating",
+              "+29 to maximum Mana",
+              "18% increased Rarity of Items found",
+              "+26% to Lightning Resistance",
+              "+53 to Stun Threshold"
+            ],
+            "runes": [
+              "Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 11 Physical Damage to Attacks",
+              "Adds 13 to 18 Fire damage to Attacks",
+              "13% increased Chaos Damage",
+              "+34% to Fire Resistance",
+              "10.4 Life Regeneration per second",
+              "Gain 49 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 11 Physical Damage to Attacks",
+              "+142 to Evasion Rating",
+              "+86 to maximum Life",
+              "+2 to all Attributes",
+              "+13 to Dexterity",
+              "+13% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "24% increased maximum Energy Shield",
+              "+51 to maximum Life",
+              "+27 to maximum Mana",
+              "+6 to Dexterity",
+              "+10% to all Elemental Resistances",
+              "+18% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+102 to maximum Life",
+              "+25 to Strength",
+              "+27% to Fire Resistance",
+              "+19% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "59% increased Recovery rate",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "65% increased Recovery rate",
+              "37% increased Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "24% increased Duration",
+              "34% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "Creates Consecrated Ground on use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 62 Guard",
+              "27% increased Charges"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Attack Damage",
+              "Shapeshift Damage",
+              "Rage on Hit",
+              "Warcry Cooldown"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Attack Damage",
+              "Shapeshift Damage",
+              "Rage on Hit",
+              "Warcry Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Accuracy",
+              "Pin Buildup",
+              "Poison Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Corpses",
+              "Withered Effect",
+              "Mana on Kill",
+              "Shapeshift Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

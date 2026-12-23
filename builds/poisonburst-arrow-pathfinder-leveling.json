@@ -2368,5 +2368,1059 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-endgame",
+        "label": "Early Endgame",
+        "phase": "early",
+        "nodes": [
+          1599,
+          1723,
+          2134,
+          4083,
+          4157,
+          4313,
+          6030,
+          6789,
+          6951,
+          9703,
+          10944,
+          11604,
+          12078,
+          12249,
+          12253,
+          12761,
+          14262,
+          14267,
+          14539,
+          14658,
+          15671,
+          15975,
+          15986,
+          16387,
+          17088,
+          17367,
+          17854,
+          19156,
+          20916,
+          21336,
+          21746,
+          22049,
+          22517,
+          22795,
+          23608,
+          24401,
+          24647,
+          24958,
+          26034,
+          26107,
+          26598,
+          28050,
+          28976,
+          28992,
+          29458,
+          29517,
+          31286,
+          32701,
+          33366,
+          33463,
+          33989,
+          34168,
+          34324,
+          35173,
+          35234,
+          35644,
+          35901,
+          37691,
+          38628,
+          38728,
+          39881,
+          41017,
+          41877,
+          42750,
+          42781,
+          42805,
+          42959,
+          43677,
+          43691,
+          44776,
+          45012,
+          45193,
+          45304,
+          46782,
+          48198,
+          48773,
+          49220,
+          51707,
+          51741,
+          52361,
+          52695,
+          53150,
+          53595,
+          53698,
+          53771,
+          53941,
+          55088,
+          55193,
+          55429,
+          56045,
+          56453,
+          56651,
+          56838,
+          57230,
+          57821,
+          59644,
+          60138,
+          60505,
+          61119,
+          61196,
+          61741,
+          62464,
+          62841,
+          62984,
+          63431,
+          63759,
+          63888,
+          64325,
+          64462,
+          65009,
+          9798,
+          14508,
+          24868,
+          29074,
+          33736,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          11604,
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          16387,
+          17088,
+          21746,
+          24647,
+          24958,
+          26598,
+          28050,
+          29517,
+          32701,
+          33463,
+          35901,
+          41017,
+          41877,
+          43691,
+          48773,
+          51741,
+          56045,
+          57821,
+          60505,
+          61196,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 14,
+          "dex": 11,
+          "int": 3
+        },
+        "attributes": {
+          "str": 25,
+          "dex": 55,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Poisonburst Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Fork",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Toxic Growth",
+            "supports": [
+              "Long Fuse II",
+              "Concentrated Area",
+              "Deadly Poison II",
+              "Escalating Poison"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vine Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Prolonged Duration II",
+              "Multishot II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Plague Bearer",
+            "supports": [
+              "Magnified Area II",
+              "Bursting Plague",
+              "Astral Projection"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Clarity I",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Warmonger Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "+4.76% to Critical Hit Chance",
+              "162% increased Physical Damage",
+              "Adds 20 to 32 Physical Damage",
+              "+4 to Level of all Attack Skills",
+              "Leeches 7.07% of Physical Damage as Mana",
+              "Gain 19% of Damage as Extra Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 15 to 24 Physical Damage to Attacks",
+              "46% increased Damage with Bow Skills",
+              "+1 to Level of all Projectile Skills",
+              "28% increased Critical Hit Chance for Attacks",
+              "25% increased Critical Damage Bonus for Attack Damage",
+              "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Slivertongue",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 6 to 11 Physical Damage to Attacks",
+              "36% increased Damage with Bow Skills",
+              "+1 to Level of all Projectile Skills",
+              "24% increased Critical Hit Chance for Attacks",
+              "24% increased Critical Damage Bonus for Attack Damage"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "101% increased Evasion and Energy Shield",
+              "+107 to Evasion Rating",
+              "+40 to maximum Energy Shield",
+              "+60 to Spirit",
+              "+39% to Fire Resistance",
+              "+38% to Cold Resistance",
+              "+15 to Strength and Dexterity"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+71 to maximum Energy Shield",
+              "135% increased Energy Shield",
+              "+49 to maximum Life",
+              "19% increased Rarity of Items found",
+              "30% increased Critical Hit Chance",
+              "+17% to Fire and Chaos Resistances"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Grand Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 6 to 11 Physical Damage to Attacks",
+              "+65 to maximum Life",
+              "22% increased Critical Damage Bonus",
+              "+25% to Cold Resistance",
+              "Gain Deflection Rating equal to 16% of Evasion Rating"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bladed Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "+48 to Evasion Rating",
+              "+22 to maximum Energy Shield",
+              "87% increased Evasion and Energy Shield",
+              "+39% to Cold Resistance",
+              "+24% to Chaos Resistance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 21 Physical Damage to Attacks",
+              "+112 to maximum Life",
+              "20% increased Rarity of Items found",
+              "+36% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+21% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 20 Physical Damage to Attacks",
+              "+391 to Accuracy Rating",
+              "24% increased Rarity of Items found",
+              "+18% to all Elemental Resistances",
+              "+54% to Lightning Resistance",
+              "+15% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+34% to Lightning Resistance",
+              "32% increased maximum Energy Shield",
+              "+131 to maximum Life",
+              "+3 to Level of all Projectile Skills",
+              "33% increased Global Defences",
+              "+22 to all Attributes"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ryslatha's Coil",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "78% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "44% increased Amount Recovered",
+              "21% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 178 Mana when Used",
+              "18% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          55,
+          1599,
+          1773,
+          4157,
+          4313,
+          6789,
+          6951,
+          8510,
+          10944,
+          11604,
+          11882,
+          12078,
+          12249,
+          12253,
+          12761,
+          13030,
+          13783,
+          14262,
+          14267,
+          14539,
+          14658,
+          15438,
+          15671,
+          15975,
+          16387,
+          17088,
+          17367,
+          17854,
+          19156,
+          21336,
+          21746,
+          22049,
+          22795,
+          23608,
+          24401,
+          24647,
+          24958,
+          26034,
+          26107,
+          26598,
+          28050,
+          28992,
+          29517,
+          30695,
+          31286,
+          32701,
+          33366,
+          33463,
+          33838,
+          33989,
+          34168,
+          34324,
+          35173,
+          35234,
+          35901,
+          36298,
+          37691,
+          38728,
+          39881,
+          40918,
+          41017,
+          41877,
+          42460,
+          42750,
+          42781,
+          42805,
+          43691,
+          44776,
+          45012,
+          46182,
+          48198,
+          48773,
+          49220,
+          51213,
+          51707,
+          51741,
+          52361,
+          53150,
+          53771,
+          53941,
+          55088,
+          55193,
+          55429,
+          56045,
+          56453,
+          56651,
+          56838,
+          57821,
+          60505,
+          60735,
+          61196,
+          61741,
+          62464,
+          62984,
+          63759,
+          63888,
+          64462,
+          64747,
+          65009,
+          9798,
+          12183,
+          14508,
+          16433,
+          24868,
+          29074,
+          33736,
+          61991
+        ],
+        "weaponSet1": [
+          1953,
+          11825,
+          12925,
+          14724,
+          23905,
+          26598,
+          27500,
+          27875,
+          32301,
+          33463,
+          35901,
+          36479,
+          36778,
+          37304,
+          37813,
+          38215,
+          40480,
+          44932,
+          49220,
+          49388,
+          49996,
+          50277,
+          50701,
+          54176,
+          54984,
+          55463,
+          61196,
+          62185,
+          64543
+        ],
+        "weaponSet2": [
+          1723,
+          2134,
+          4083,
+          6030,
+          9703,
+          14267,
+          14658,
+          15986,
+          22517,
+          28976,
+          29458,
+          33463,
+          35173,
+          35644,
+          38628,
+          41811,
+          42959,
+          43677,
+          45193,
+          45304,
+          51741,
+          52695,
+          53595,
+          57230,
+          59644,
+          60138,
+          61119,
+          63431,
+          64325,
+          65009
+        ],
+        "attributeNodes": [
+          11604,
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          16387,
+          17088,
+          21746,
+          24647,
+          24958,
+          26598,
+          28050,
+          29517,
+          32701,
+          33463,
+          35901,
+          41017,
+          41877,
+          43691,
+          48773,
+          51741,
+          56045,
+          57821,
+          60505,
+          61196,
+          63888,
+          65009,
+          11825,
+          27500,
+          49996,
+          54984
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 14,
+          "int": 14
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 95,
+          "int": 45
+        },
+        "gems": [
+          {
+            "skill": "Poisonburst Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Rigwald's Ferocity",
+              "Fork",
+              "Multishot II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Toxic Growth",
+            "supports": [
+              "Long Fuse II",
+              "Concentrated Area",
+              "Deadly Poison II",
+              "Escalating Poison",
+              "Arakaali's Lust"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Brutality II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vine Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Prolonged Duration II",
+              "Multishot II",
+              "Magnified Area II",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Stormcaller Arrow",
+            "supports": [
+              "Shock",
+              "Amplification",
+              "Elemental Armament II",
+              "Lightning Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Plague Bearer",
+            "supports": [
+              "Magnified Area II",
+              "Bursting Plague",
+              "Astral Projection",
+              "Deadly Poison II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Brutality II",
+              "Life Leech III",
+              "Surprise Attack"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Clarity I",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Warmonger Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "+4.76% to Critical Hit Chance",
+              "162% increased Physical Damage",
+              "Adds 20 to 32 Physical Damage",
+              "+4 to Level of all Attack Skills",
+              "Leeches 7.07% of Physical Damage as Mana",
+              "Gain 19% of Damage as Extra Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 15 to 24 Physical Damage to Attacks",
+              "46% increased Damage with Bow Skills",
+              "+1 to Level of all Projectile Skills",
+              "28% increased Critical Hit Chance for Attacks",
+              "25% increased Critical Damage Bonus for Attack Damage",
+              "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Obliterator Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "175% increased Physical Damage",
+              "Adds 33 to 56 Physical Damage",
+              "+4 to Level of all Projectile Skills",
+              "63% increased Critical Hit Chance",
+              "42% increased Magnitude of Damaging Ailments you inflict",
+              "Gain 20% of Damage as Extra Physical Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Toxic Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 15 to 26 Physical Damage to Attacks",
+              "44% increased Damage with Bow Skills",
+              "+1 to Level of all Projectile Skills",
+              "38% increased Critical Hit Chance for Attacks",
+              "39% increased Critical Damage Bonus for Attack Damage",
+              "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "101% increased Evasion and Energy Shield",
+              "+107 to Evasion Rating",
+              "+40 to maximum Energy Shield",
+              "+60 to Spirit",
+              "+39% to Fire Resistance",
+              "+38% to Cold Resistance",
+              "+15 to Strength and Dexterity"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+71 to maximum Energy Shield",
+              "135% increased Energy Shield",
+              "+49 to maximum Life",
+              "19% increased Rarity of Items found",
+              "30% increased Critical Hit Chance",
+              "+17% to Fire and Chaos Resistances"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Barbed Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 9 to 15 Physical Damage to Attacks",
+              "Adds 2 to 33 Lightning damage to Attacks",
+              "24% increased Rarity of Items found",
+              "27% increased Critical Damage Bonus",
+              "100% increased effect of Socketed Items",
+              "93% increased Evasion Rating"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "+56 to Evasion Rating",
+              "+25 to maximum Energy Shield",
+              "+28% to Cold Resistance",
+              "+21% to Chaos Resistance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "91% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 21 Physical Damage to Attacks",
+              "+112 to maximum Life",
+              "20% increased Rarity of Items found",
+              "+36% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+21% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 20 Physical Damage to Attacks",
+              "+391 to Accuracy Rating",
+              "24% increased Rarity of Items found",
+              "+18% to all Elemental Resistances",
+              "+54% to Lightning Resistance",
+              "+15% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+34% to Lightning Resistance",
+              "32% increased maximum Energy Shield",
+              "+131 to maximum Life",
+              "+3 to Level of all Projectile Skills",
+              "33% increased Global Defences",
+              "+22 to all Attributes"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ryslatha's Coil",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "78% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "44% increased Amount Recovered",
+              "21% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 178 Mana when Used",
+              "18% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "Abyss Mod Gloves Ulaman Suffix Ailment Magnitude",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "Against the Darkness",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "Abyss Mod Gloves Ulaman Suffix Ailment Magnitude",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "Abyss Mod Gloves Ulaman Suffix Ailment Magnitude",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "14% increased maximum Energy Shield",
+              "Ailment Effect",
+              "14% increased Critical Damage Bonus"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

@@ -3271,5 +3271,1315 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "reverie-respec-early-endgame",
+        "label": "Reverie respec (Early Endgame)",
+        "phase": "early",
+        "nodes": [
+          1433,
+          1755,
+          3242,
+          4739,
+          6008,
+          6222,
+          7060,
+          7526,
+          7628,
+          7922,
+          9037,
+          11329,
+          11916,
+          12208,
+          13241,
+          14294,
+          14340,
+          14654,
+          15374,
+          15617,
+          15782,
+          16484,
+          16725,
+          17260,
+          17468,
+          18845,
+          18923,
+          19125,
+          22314,
+          22558,
+          22616,
+          24339,
+          25100,
+          26786,
+          27373,
+          28370,
+          29652,
+          30871,
+          30979,
+          32194,
+          32353,
+          32813,
+          33254,
+          34058,
+          34096,
+          36629,
+          38856,
+          39130,
+          41646,
+          41965,
+          42250,
+          43044,
+          44733,
+          45962,
+          46358,
+          46628,
+          48035,
+          48530,
+          48589,
+          48670,
+          49357,
+          49363,
+          49466,
+          49657,
+          50423,
+          50609,
+          51052,
+          51184,
+          51299,
+          51335,
+          51921,
+          51968,
+          53405,
+          53975,
+          55104,
+          55933,
+          56935,
+          57608,
+          57710,
+          58096,
+          58109,
+          58295,
+          58362,
+          59376,
+          59636,
+          60230,
+          61444,
+          61703,
+          61976,
+          63526,
+          63566,
+          7793,
+          18348,
+          24135,
+          25239,
+          34419,
+          61267,
+          63894,
+          64379
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          7526,
+          7628,
+          13241,
+          14340,
+          14654,
+          15782,
+          16484,
+          16725,
+          17468,
+          18923,
+          22558,
+          22616,
+          26786,
+          27373,
+          28370,
+          30979,
+          32194,
+          34058,
+          36629,
+          38856,
+          41646,
+          42250,
+          43044,
+          44733,
+          46358,
+          46628,
+          48670,
+          49357,
+          49657,
+          50423,
+          51052,
+          51299,
+          51921,
+          53405,
+          55933,
+          56935,
+          57710,
+          58109,
+          58295,
+          59376,
+          61976,
+          63526,
+          63566
+        ],
+        "attributePicks": {
+          "str": 27,
+          "dex": 0,
+          "int": 17
+        },
+        "attributes": {
+          "str": 20,
+          "dex": 10,
+          "int": 75
+        },
+        "gems": [
+          {
+            "skill": "Demon Form",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Bonestorm",
+            "supports": [
+              "Considered Casting",
+              "Zenith II",
+              "Burgeon II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Efficiency II",
+              "Considered Casting",
+              "Zenith II",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Zenith II",
+              "Considered Casting",
+              "Concentrated Area",
+              "Chaos Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Demolisher II",
+              "Excision"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rite of Restoration",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Enfeeble",
+              "Magnified Area II",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pyromantic Pact",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Reaping Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "13% increased Cast Speed",
+              "Gain 13% of Damage as Extra Lightning Damage",
+              "27% increased Critical Hit Chance for Spells",
+              "42% more Spell Damage",
+              "+4 to Level of all Physical Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Reverie",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Noble Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+10 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+14% of Armour also applies to Elemental Damage",
+              "+16 to Armour",
+              "15% increased Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+21% to Fire Resistance",
+              "+6% to Cold Resistance",
+              "+14% of Armour also applies to Elemental Damage",
+              "+16 to Armour",
+              "15% increased Armour"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Carved Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+21% to Fire Resistance",
+              "+6% to Lightning Resistance",
+              "+14% of Armour also applies to Elemental Damage",
+              "25% increased Movement Speed",
+              "+16 to Armour",
+              "15% increased Armour"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "+21% to Cold Resistance",
+              "+13% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "+21% to Lightning Resistance",
+              "+13% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+140 to maximum Life",
+              "+30 to Spirit",
+              "+1 to Level of all Spell Skills"
+            ],
+            "anoint": [
+              "Heavy Armour"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+120 to maximum Life",
+              "+141 to Armour",
+              "35% increased Flask Life Recovery rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "93% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "mid-endgame",
+        "label": "Mid Endgame",
+        "phase": "mid",
+        "nodes": [
+          94,
+          344,
+          989,
+          1433,
+          1755,
+          3242,
+          3446,
+          4739,
+          5501,
+          6008,
+          6222,
+          6544,
+          7060,
+          7526,
+          7628,
+          7716,
+          7922,
+          9037,
+          10362,
+          10830,
+          11329,
+          11672,
+          11753,
+          11786,
+          11916,
+          12255,
+          13241,
+          14091,
+          14294,
+          14340,
+          14540,
+          14654,
+          15374,
+          15617,
+          15618,
+          15782,
+          16484,
+          16725,
+          16845,
+          17260,
+          17468,
+          18157,
+          18845,
+          18923,
+          19125,
+          21387,
+          22290,
+          22558,
+          22616,
+          23993,
+          24339,
+          25100,
+          26416,
+          26786,
+          27082,
+          27373,
+          28370,
+          29447,
+          29502,
+          29652,
+          30979,
+          32194,
+          32353,
+          32404,
+          32964,
+          33254,
+          34058,
+          34096,
+          34617,
+          36302,
+          36629,
+          38856,
+          39130,
+          40377,
+          40783,
+          41646,
+          41965,
+          42250,
+          42981,
+          44733,
+          45962,
+          46318,
+          46358,
+          46628,
+          48035,
+          48530,
+          48589,
+          48670,
+          49357,
+          49363,
+          49657,
+          50423,
+          50609,
+          51052,
+          51184,
+          51299,
+          51369,
+          51921,
+          52241,
+          53405,
+          53719,
+          53975,
+          54811,
+          55104,
+          55933,
+          56061,
+          56935,
+          57608,
+          57703,
+          57710,
+          58096,
+          58109,
+          58115,
+          58295,
+          59376,
+          59589,
+          59636,
+          59777,
+          61444,
+          61703,
+          61976,
+          62498,
+          63114,
+          63526,
+          64770,
+          7793,
+          18348,
+          24135,
+          25239,
+          34419,
+          61267,
+          63894,
+          64379
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3446,
+          7526,
+          7628,
+          11672,
+          13241,
+          14340,
+          14654,
+          15782,
+          16484,
+          16725,
+          16845,
+          17468,
+          18923,
+          21387,
+          22558,
+          22616,
+          26786,
+          27082,
+          27373,
+          28370,
+          30979,
+          32194,
+          34058,
+          36629,
+          38856,
+          40783,
+          41646,
+          42250,
+          44733,
+          46358,
+          46628,
+          48670,
+          49357,
+          49657,
+          50423,
+          51052,
+          51299,
+          51921,
+          53405,
+          53719,
+          54811,
+          55933,
+          56935,
+          57703,
+          57710,
+          58109,
+          58295,
+          59376,
+          59777,
+          61976,
+          62498,
+          63114,
+          63526
+        ],
+        "attributePicks": {
+          "str": 28,
+          "dex": 0,
+          "int": 17
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 15,
+          "int": 85
+        },
+        "gems": [
+          {
+            "skill": "Demon Form",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Bonestorm",
+            "supports": [
+              "Considered Casting",
+              "Zenith II",
+              "Burgeon II",
+              "Physical Mastery",
+              "Chaos Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Efficiency II",
+              "Considered Casting",
+              "Zenith II",
+              "Chaos Attunement",
+              "Accelerated Growth"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Zenith II",
+              "Considered Casting",
+              "Concentrated Area",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Rapid Attacks II",
+              "Armour Demolisher II",
+              "Excision",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Enfeeble",
+              "Magnified Area II",
+              "Ritualistic Curse",
+              "Herbalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Innervate"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rite of Restoration",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pyromantic Pact",
+            "supports": [
+              "Herbalism II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Reaping Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "13% increased Cast Speed",
+              "Gain 16% of Damage as Extra Lightning Damage",
+              "27% increased Critical Hit Chance for Spells",
+              "52% more Spell Damage",
+              "+5 to Level of all Physical Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Reverie",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Panther Idol"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+26 to maximum Life",
+              "+21% to Fire Resistance",
+              "+32% of Armour also applies to Elemental Damage",
+              "+23% of Armour also applies to Chaos Damage",
+              "+222 to Armour",
+              "107% increased Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+21% to Fire Resistance",
+              "+6% to Cold Resistance",
+              "+32% of Armour also applies to Elemental Damage",
+              "+222 to Armour",
+              "80% increased Armour"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+21% to Fire Resistance",
+              "+6% to Lightning Resistance",
+              "+32% of Armour also applies to Elemental Damage",
+              "25% increased Movement Speed",
+              "+222 to Armour",
+              "80% increased Armour"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "+21% to Cold Resistance",
+              "+13% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+140 to maximum Life",
+              "+21% to Lightning Resistance",
+              "+13% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+140 to maximum Life",
+              "+30 to Spirit",
+              "+2 to Level of all Spell Skills",
+              "39% increased Armour"
+            ],
+            "anoint": [
+              "Spring Well"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+120 to maximum Life",
+              "+141 to Armour",
+              "35% increased Flask Life Recovery rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "93% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Uhtred's Chalice",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "mid-top-endgame-my-import",
+        "label": "Mid/Top Endgame - My Import",
+        "phase": "late",
+        "nodes": [
+          344,
+          989,
+          1433,
+          1543,
+          1755,
+          3446,
+          4739,
+          5501,
+          6008,
+          6222,
+          7060,
+          7628,
+          7716,
+          7922,
+          9037,
+          9163,
+          9226,
+          10362,
+          10830,
+          11329,
+          11753,
+          11786,
+          11916,
+          12255,
+          13241,
+          13500,
+          14091,
+          14096,
+          14294,
+          14540,
+          14654,
+          15374,
+          15617,
+          15618,
+          15782,
+          16725,
+          16845,
+          17029,
+          17260,
+          17468,
+          18157,
+          18845,
+          19125,
+          21387,
+          22290,
+          22558,
+          22616,
+          23993,
+          24339,
+          26416,
+          26532,
+          27082,
+          27373,
+          28370,
+          29447,
+          29502,
+          29652,
+          30979,
+          32194,
+          32353,
+          32404,
+          32964,
+          33254,
+          34058,
+          34096,
+          34617,
+          36302,
+          36629,
+          38856,
+          39130,
+          39759,
+          40377,
+          41044,
+          41646,
+          41657,
+          41965,
+          42981,
+          44293,
+          44733,
+          44952,
+          45962,
+          45992,
+          46318,
+          46358,
+          46628,
+          47591,
+          48530,
+          48589,
+          48670,
+          49357,
+          49363,
+          50423,
+          50609,
+          51052,
+          51184,
+          51299,
+          51921,
+          53405,
+          53719,
+          53975,
+          54811,
+          55104,
+          55933,
+          56935,
+          57703,
+          57710,
+          58096,
+          58295,
+          59376,
+          59589,
+          59777,
+          61444,
+          62498,
+          63114,
+          64770,
+          65189,
+          7793,
+          18348,
+          24135,
+          25239,
+          34419,
+          61267,
+          63894,
+          64379
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3446,
+          7628,
+          13241,
+          14654,
+          15782,
+          16725,
+          16845,
+          17468,
+          21387,
+          22558,
+          22616,
+          27082,
+          27373,
+          28370,
+          30979,
+          32194,
+          34058,
+          36629,
+          38856,
+          41646,
+          44733,
+          46358,
+          46628,
+          48670,
+          49357,
+          50423,
+          51052,
+          51299,
+          51921,
+          53405,
+          53719,
+          54811,
+          55933,
+          56935,
+          57703,
+          57710,
+          58295,
+          59376,
+          59777,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 30,
+          "dex": 1,
+          "int": 11
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 25,
+          "int": 145
+        },
+        "gems": [
+          {
+            "skill": "Demon Form",
+            "supports": [
+              "Second Wind II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pyromantic Pact",
+            "supports": [
+              "Herbalism I",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Consecrate",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rite of Restoration",
+            "supports": [
+              "Magnified Area II",
+              "Rapid Casting I",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Ice",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Rapid Attacks II",
+              "Uruk's Smelting",
+              "Excision",
+              "Rage III",
+              "Corrosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Bonestorm",
+            "supports": [
+              "Zenith II",
+              "Considered Casting",
+              "Burgeon II",
+              "Chaos Attunement",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Enfeeble",
+              "Ritualistic Curse",
+              "Magnified Area II",
+              "Herbalism II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Efficiency II",
+              "Considered Casting",
+              "Zenith II",
+              "Physical Mastery",
+              "Chaos Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Considered Casting",
+              "Concentrated Area",
+              "Zenith II",
+              "Chaos Attunement",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Rapid Casting II",
+              "Overabundance II",
+              "Magnified Area II",
+              "Spell Cascade",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Rapid Casting II",
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sanctified Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "Trigger Accelerated Growth when you Drench an enemy",
+              "Gain 56% of Damage as Extra Lightning Damage",
+              "99% increased Critical Hit Chance for Spells",
+              "+5 to Level of all Physical Spell Skills",
+              "63% more Spell Damage",
+              "49% chance to gain Nature's Archon when your Plants Overgrow"
+            ],
+            "runes": [
+              "Jiquani's Soul Core of Abundance",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Reverie",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [
+              "121% increased Armour and Energy Shield",
+              "-10% to Fire Resistance",
+              "+19% to Chaos Resistance",
+              "Cannot use Life Flasks\nNon-Unique Life Flasks apply their Effects constantly\nRecovery from Life Flasks cannot be Instant\nRecovery from your Life Flasks cannot be applied to anything other than you",
+              "50% less Life Flask Recovery"
+            ],
+            "runes": [
+              "The Greatwolf's Rune of Willpower",
+              "Perfect Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "39% increased Armour",
+              "+38 to maximum Mana",
+              "+39% to Fire Resistance",
+              "+38% to Cold Resistance",
+              "+19% to Chaos Resistance",
+              "+212 to Armour",
+              "71% increased Armour"
+            ],
+            "runes": [
+              "Jiquani's Thesis",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+23% to Cold Resistance",
+              "+190 to Armour",
+              "+32% to Fire Resistance",
+              "+39% to Lightning Resistance",
+              "+114 to maximum Mana",
+              "70% increased Armour"
+            ],
+            "runes": [
+              "Cadigan's Epiphany"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "Immune to Chill",
+              "+184 to Armour",
+              "89% increased Armour",
+              "+39% to Lightning Resistance",
+              "+43% of Armour also applies to Elemental Damage",
+              "30% increased Movement Speed"
+            ],
+            "runes": [
+              "Perfect Body Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Mnemonic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "35% increased Chaos Damage",
+              "+130 to maximum Mana",
+              "+21 to Intelligence",
+              "+30% to Lightning Resistance",
+              "18% increased Mana Regeneration Rate",
+              "7% increased maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "47% increased Chaos Damage",
+              "+107 to Evasion Rating",
+              "+173 to maximum Mana",
+              "+24 to Intelligence",
+              "+34% to Fire Resistance",
+              "+25% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "49% increased Armour",
+              "+201 to maximum Mana",
+              "+41 to Spirit",
+              "22% increased Cast Speed",
+              "+32 to Intelligence",
+              "14% of Damage is taken from Mana before Life"
+            ],
+            "anoint": [
+              "Spring Well"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "Grants Skill: Purity of Ice",
+              "+336 to Armour",
+              "44% increased Flask Life Recovery rate",
+              "+35% to Lightning Resistance",
+              "+29% to Fire Resistance",
+              "+150 to maximum Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "100% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used",
+              "40% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Uhtred's Chalice",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "278% increased Amount Recovered",
+              "70% reduced Recovery rate",
+              "58% reduced maximum Charges",
+              "Lose 5% Life per second while you have no Runic Ward during Effect",
+              "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 224 Guard",
+              "22% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "23% increased Duration",
+              "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "33% increased Duration",
+              "21% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Pale Sovereigns Demand",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2713,5 +2713,1158 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "early",
+        "nodes": [
+          1169,
+          2119,
+          2455,
+          2864,
+          3446,
+          7628,
+          8092,
+          8600,
+          9164,
+          10772,
+          11410,
+          11753,
+          11916,
+          13081,
+          13279,
+          13708,
+          14091,
+          14997,
+          15182,
+          16347,
+          16845,
+          17999,
+          18073,
+          18505,
+          20691,
+          21468,
+          21755,
+          21762,
+          22975,
+          23993,
+          24912,
+          25513,
+          26520,
+          27439,
+          28304,
+          28370,
+          31903,
+          32349,
+          32561,
+          32885,
+          35855,
+          36027,
+          36596,
+          37190,
+          37258,
+          37276,
+          37612,
+          38876,
+          39047,
+          41210,
+          41646,
+          41739,
+          42026,
+          42961,
+          42981,
+          43578,
+          44605,
+          44707,
+          45013,
+          45090,
+          45599,
+          47363,
+          47856,
+          48588,
+          48635,
+          49657,
+          50609,
+          51561,
+          51825,
+          52298,
+          52373,
+          52556,
+          53505,
+          54785,
+          54818,
+          56608,
+          59028,
+          59915,
+          60404,
+          61487,
+          61490,
+          62498,
+          63114,
+          63526,
+          63813,
+          1276,
+          8478,
+          27144,
+          30726,
+          32805,
+          34463,
+          34566,
+          45394,
+          46444,
+          50042,
+          57008
+        ],
+        "weaponSet1": [
+          2864,
+          3608,
+          4015,
+          9512,
+          9737,
+          14777,
+          15182,
+          17340,
+          20397,
+          20749,
+          21755,
+          22533,
+          23715,
+          24813,
+          26663,
+          31805,
+          32564,
+          33613,
+          37519,
+          40121,
+          40321,
+          40341,
+          40904,
+          44424,
+          44461,
+          44765,
+          51561,
+          54818,
+          54998,
+          55131,
+          56978,
+          59466,
+          59480,
+          60598,
+          62051
+        ],
+        "weaponSet2": [
+          151,
+          2511,
+          3436,
+          10048,
+          10774,
+          19802,
+          24753,
+          24880,
+          26176,
+          26568,
+          27108,
+          28722,
+          29788,
+          31903,
+          32562,
+          34747,
+          35265,
+          35863,
+          38501,
+          40097,
+          43650,
+          44419,
+          46060,
+          47796,
+          51299,
+          51732,
+          53386,
+          54254,
+          57388,
+          62640,
+          63114,
+          64321
+        ],
+        "attributeNodes": [
+          2864,
+          3446,
+          7628,
+          8600,
+          13279,
+          15182,
+          16845,
+          21755,
+          21762,
+          22975,
+          27439,
+          28304,
+          28370,
+          31903,
+          37258,
+          37612,
+          38876,
+          41646,
+          48635,
+          49657,
+          51561,
+          52298,
+          54818,
+          56608,
+          61490,
+          62498,
+          63114,
+          63526,
+          56978,
+          35265,
+          51299
+        ],
+        "attributePicks": {
+          "str": 22,
+          "dex": 7,
+          "int": 1
+        },
+        "attributes": {
+          "str": 115,
+          "dex": 55,
+          "int": 5
+        },
+        "gems": [
+          {
+            "skill": "Sand of the Dunes",
+            "supports": [
+              "Prolonged Duration II",
+              "Heft",
+              "Impale",
+              "Pure Brutality",
+              "Armour Implosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sandblast",
+            "supports": [
+              "Stun II",
+              "Eroding Sands",
+              "Zerphi's Infamy",
+              "Heavy Swing"
+            ],
+            "weaponSet": 1,
+            "note": "Der Guide nennt auch Break Posture (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Sand Scour",
+            "supports": [
+              "Overpowering Fury",
+              "Prolonged Duration II",
+              "Stun II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Engage",
+            "supports": [
+              "Ancestral Advantage",
+              "Rage III",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eviscerate",
+            "supports": [
+              "Pure Brutality",
+              "Momentum",
+              "Close Combat II",
+              "Vampirism",
+              "Heft"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Slicing Winds",
+            "supports": [
+              "Prolonged Duration II",
+              "Dismember II",
+              "Life Leech III",
+              "Brutality II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Rending Dash",
+            "supports": [
+              "Stun II",
+              "Overpowering Fury",
+              "Cooldown Recovery II",
+              "Sharpened Blades"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Intimidate",
+            "supports": [
+              "Paquate's Pact",
+              "Enraged Warcry II",
+              "Magnified Area II",
+              "Second Wind III"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Greatsword",
+            "itemClass": "Two Hand Swords",
+            "mods": [
+              "107% increased Physical Damage",
+              "Adds 6 to 11 Physical Damage",
+              "+134 to Accuracy Rating",
+              "20% reduced Attribute Requirements",
+              "Gain 51 Life per enemy killed",
+              "47% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Blacksteel Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+160 to maximum Life",
+              "7% additional Physical Damage Reduction",
+              "+32% to Cold Resistance",
+              "117 to 196 Physical Thorns damage"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Colosseum Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "91% increased Armour",
+              "+113 to maximum Life",
+              "+48 to Spirit",
+              "+23 to Strength",
+              "+26% to Fire Resistance",
+              "49% reduced Poison Duration on you"
+            ],
+            "runes": [
+              "Greater Body Rune",
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Blood Price",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": []
+          },
+          {
+            "place": "gloves",
+            "name": "Steelmail Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "Adds 19 to 29 Cold damage to Attacks",
+              "+142 to maximum Life",
+              "+27% to Fire Resistance",
+              "+22% to Cold Resistance",
+              "62% increased Armour and Evasion",
+              "+25% to Lightning Resistance"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Reefsteel Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "62% increased Armour",
+              "+96 to maximum Life",
+              "+29% to Fire Resistance",
+              "+31% to Lightning Resistance",
+              "14.8 Life Regeneration per second",
+              "20% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 3 Physical Damage to Attacks",
+              "+119 to maximum Life",
+              "+22 to Intelligence",
+              "+39% to Lightning Resistance",
+              "+17% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 7 to 14 Physical Damage to Attacks",
+              "+96 to maximum Life",
+              "+73 to maximum Mana",
+              "18% increased Cast Speed",
+              "+40% to Lightning Resistance",
+              "+29% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+100 to maximum Life",
+              "+16% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "+21 to Dexterity",
+              "+42 to maximum Energy Shield",
+              "10% increased Armour"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Meginord's Girdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "+47 to Strength",
+              "+42% to Cold Resistance",
+              "50% increased Flask Charges used",
+              "100% increased Flask Charges gained",
+              "Gain 25 Rage when any Life Flask effect ends if you have at least 200 Strength",
+              "Skills which require Glory generate 10 Glory every\nsecond if you have used a Life Flask Recently"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "47% increased Amount Recovered",
+              "29% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Uhtred's Chalice",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 158 Mana when Used",
+              "62% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "19% increased Duration",
+              "23% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Grounding Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Minion Area",
+              "Increased Duration",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Melee Damage",
+              "Thorns",
+              "Increased Duration",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Fire Penetration",
+              "Physical Damage",
+              "Increased Duration",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Stun Buildup",
+              "Increased Duration"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uber-endgame",
+        "label": "Uber Endgame",
+        "phase": "late",
+        "nodes": [
+          2119,
+          2864,
+          3446,
+          4661,
+          6623,
+          7628,
+          8600,
+          9164,
+          9512,
+          9583,
+          10772,
+          11311,
+          11410,
+          11753,
+          11916,
+          13279,
+          13708,
+          14091,
+          14926,
+          14997,
+          15182,
+          16347,
+          16845,
+          18073,
+          18505,
+          20785,
+          20842,
+          21468,
+          21716,
+          21755,
+          21762,
+          22975,
+          23715,
+          23993,
+          24912,
+          25513,
+          26520,
+          27439,
+          28175,
+          28304,
+          28370,
+          29041,
+          31388,
+          31903,
+          32349,
+          32561,
+          32885,
+          33613,
+          34061,
+          35855,
+          36027,
+          36596,
+          37190,
+          37258,
+          37276,
+          37612,
+          38057,
+          38876,
+          40904,
+          41646,
+          42961,
+          42981,
+          44707,
+          45013,
+          45090,
+          45599,
+          47316,
+          47363,
+          47856,
+          48026,
+          48635,
+          50609,
+          51394,
+          51561,
+          51825,
+          52298,
+          52373,
+          52556,
+          53505,
+          54785,
+          54818,
+          56608,
+          56910,
+          58953,
+          59779,
+          61487,
+          61490,
+          61657,
+          62498,
+          63114,
+          63526,
+          65439,
+          1276,
+          13437,
+          27144,
+          30726,
+          32805,
+          34463,
+          34566,
+          45394,
+          46444,
+          50042,
+          57008
+        ],
+        "weaponSet1": [
+          658,
+          1861,
+          7716,
+          9737,
+          9863,
+          11786,
+          15182,
+          17340,
+          17750,
+          18157,
+          20397,
+          21096,
+          21387,
+          21755,
+          22533,
+          24813,
+          26437,
+          26663,
+          29447,
+          32564,
+          37519,
+          42111,
+          44765,
+          51129,
+          54818,
+          55131,
+          56388,
+          56608,
+          56978,
+          59480,
+          62051,
+          62258,
+          63360,
+          65324
+        ],
+        "weaponSet2": [
+          4015,
+          7668,
+          14777,
+          16725,
+          16981,
+          20691,
+          21982,
+          22200,
+          24912,
+          27373,
+          27638,
+          31419,
+          31805,
+          31903,
+          35787,
+          38010,
+          40121,
+          40321,
+          41739,
+          42813,
+          44424,
+          44461,
+          47371,
+          52028,
+          53405,
+          54811,
+          54923,
+          54998,
+          57703,
+          59466,
+          60404,
+          60598
+        ],
+        "attributeNodes": [
+          2864,
+          3446,
+          7628,
+          8600,
+          13279,
+          15182,
+          16845,
+          21755,
+          21762,
+          22975,
+          27439,
+          28175,
+          28304,
+          28370,
+          31903,
+          37258,
+          37612,
+          38876,
+          41646,
+          48635,
+          51561,
+          52298,
+          54818,
+          56608,
+          61490,
+          62498,
+          63114,
+          63526,
+          21387,
+          56978,
+          16725,
+          27373,
+          53405,
+          54811,
+          57703
+        ],
+        "attributePicks": {
+          "str": 19,
+          "dex": 9,
+          "int": 0
+        },
+        "attributes": {
+          "str": 115,
+          "dex": 45,
+          "int": 15
+        },
+        "gems": [
+          {
+            "skill": "Sand of the Dunes",
+            "supports": [
+              "Prolonged Duration II",
+              "Heft",
+              "Impale",
+              "Pure Brutality",
+              "Eroding Sands"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sandblast",
+            "supports": [
+              "Stun II",
+              "Heavy Swing",
+              "Zerphi's Infamy",
+              "Prolonged Duration II",
+              "Pure Brutality"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Blood Pool",
+            "supports": [
+              "Acrimony",
+              "Pure Brutality",
+              "Swift Affliction II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Enduring Legacy",
+            "supports": [
+              "Defiance Banner",
+              "War Banner"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Engage",
+            "supports": [
+              "Greatwolf's Bane",
+              "Charge Profusion II",
+              "Ancestral Advantage",
+              "Rage III",
+              "Ancestral Call II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sand Scour",
+            "supports": [
+              "Overpowering Fury",
+              "Eroding Sands",
+              "Medved's Felling",
+              "Hit and Run"
+            ],
+            "weaponSet": 1,
+            "note": "Der Guide nennt auch Break Posture (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Rending Dash",
+            "supports": [
+              "Meginord's Pride",
+              "Stomping Ground",
+              "Cooldown Recovery II",
+              "Sharpened Blades"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Intimidate",
+            "supports": [
+              "Paquate's Pact",
+              "Cooldown Recovery II",
+              "Exposing Cry",
+              "Second Wind III",
+              "Magnified Area II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Slicing Winds",
+            "supports": [
+              "Physical Mastery",
+              "Prolonged Duration II",
+              "Life Leech III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Magma Barrier",
+            "supports": [],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Greatsword",
+            "itemClass": "Two Hand Swords",
+            "mods": [
+              "+9 to Maximum Rage",
+              "170% increased Physical Damage",
+              "Adds 26 to 44 Physical Damage",
+              "Gain 25% of Damage as Extra Physical Damage",
+              "+3 to Level of all Attack Skills",
+              "Your Sand Disks are Vampiric",
+              "Trigger Blood Pool when your Sand Disks expire"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Astrid's Creativity"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tawhoan Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+12% to Chaos Resistance",
+              "+31 to Strength",
+              "25% increased Block chance",
+              "+278 to Armour",
+              "101% increased Armour",
+              "8% additional Physical Damage Reduction"
+            ],
+            "runes": [
+              "Idol of Greust",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Greatsword",
+            "itemClass": "Two Hand Swords",
+            "mods": [
+              "100% increased Stun Buildup",
+              "+31 to Strength",
+              "170% increased Physical Damage",
+              "Adds 34 to 58 Physical Damage",
+              "Gain 25% of Damage as Extra Physical Damage",
+              "+5 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Jiquani's Soul Core of Severing"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "The Fallen Formation",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Body Rune",
+              "Soul Core of Jiquani"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Blood Price",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Raven Touched Shard",
+              "Legacy of Keeper of the Arc"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Tempered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+16% to Fire Resistance",
+              "+13 to Dexterity",
+              "+12 to Armour",
+              "27% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Noble Sabatons",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "21% increased Armour and Evasion",
+              "25% reduced Attribute Requirements",
+              "+38 to Stun Threshold",
+              "35% increased Movement Speed",
+              "+45% to Fire Resistance",
+              "+25% to Cold Resistance",
+              "+132 to maximum Life"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 9 to 16 Physical Damage to Attacks",
+              "+73 to Evasion Rating",
+              "+122 to maximum Life",
+              "12% increased Rarity of Items found",
+              "+26 to Strength",
+              "+8% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+16% to Chaos Resistance",
+              "+15% to all Elemental Resistances",
+              "+120 to maximum Life",
+              "+31% to Lightning Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+175 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+34 to Spirit",
+              "+20% to Maximum Quality",
+              "+31% to Cold Resistance",
+              "+28 to Strength",
+              "+3 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Preservation"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mail Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+160 to maximum Life",
+              "+21% to Cold Resistance",
+              "+36% to Lightning Resistance",
+              "+34 to Strength",
+              "16% increased Charm Effect Duration",
+              "64 to 98 Physical Thorns damage"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "32% reduced Charges per use",
+              "93% increased Life Recovered",
+              "Removes 15% of Life Recovered from Mana when used"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Uhtred's Chalice",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "293% increased Amount Recovered",
+              "70% reduced Recovery rate",
+              "52% reduced maximum Charges",
+              "Lose 5% Life per second while you have no Runic Ward during Effect",
+              "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 158 Mana when Used",
+              "62% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Grounding Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "Also grants 123 Guard"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Damagevs Armour Broken Enemies",
+              "Minion Area",
+              "Increased Duration",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Attack Damage",
+              "Presence Radius",
+              "Increased Duration",
+              "Rage on Hit"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Maximum Rage",
+              "Minion Life",
+              "Increased Duration",
+              "Rage on Hit"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Pale Sovereigns Demand",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Maximum Rage",
+              "Stun Buildup",
+              "Increased Duration"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

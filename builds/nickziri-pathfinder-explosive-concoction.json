@@ -2511,5 +2511,1269 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-maps",
+        "label": "Early Maps",
+        "phase": "early",
+        "nodes": [
+          3431,
+          3985,
+          4364,
+          4844,
+          5227,
+          5305,
+          5704,
+          5802,
+          8697,
+          9275,
+          9472,
+          10423,
+          10909,
+          11825,
+          11826,
+          11882,
+          13783,
+          14045,
+          14343,
+          15625,
+          16484,
+          16489,
+          17077,
+          17702,
+          17726,
+          17854,
+          18049,
+          18548,
+          18923,
+          19337,
+          19808,
+          20952,
+          21280,
+          22811,
+          23253,
+          23360,
+          23736,
+          24287,
+          24922,
+          25055,
+          26068,
+          26786,
+          27262,
+          27500,
+          28050,
+          28061,
+          28101,
+          28992,
+          30695,
+          30905,
+          31433,
+          31991,
+          33053,
+          33838,
+          34015,
+          34201,
+          35234,
+          35660,
+          35878,
+          35901,
+          35987,
+          36070,
+          36114,
+          36576,
+          37389,
+          38895,
+          40630,
+          41580,
+          42250,
+          42460,
+          42794,
+          43082,
+          43867,
+          44527,
+          46182,
+          46402,
+          47374,
+          48401,
+          48568,
+          49110,
+          50342,
+          50795,
+          50884,
+          51213,
+          51463,
+          53566,
+          54746,
+          54984,
+          55397,
+          56651,
+          58013,
+          60505,
+          60735,
+          62166,
+          62464,
+          63888,
+          64140,
+          64747,
+          65176,
+          16,
+          9798,
+          24868,
+          33736,
+          41619,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          10909,
+          11825,
+          16484,
+          16489,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24922,
+          26786,
+          27500,
+          28050,
+          34015,
+          34201,
+          35901,
+          42250,
+          48401,
+          48568,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 3,
+          "int": 15
+        },
+        "attributes": {
+          "str": 25,
+          "dex": 10,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Explosive Concoction",
+            "supports": [
+              "Fire Attunement",
+              "Elemental Armament II",
+              "Multishot II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Parry",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Geyser",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Alchemist's Boon",
+            "supports": [
+              "Vitality I",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Hex Bloom",
+              "Spell Cascade"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Magnified Area II",
+              "Potent Exposure",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wildwood's Gifts",
+            "supports": [
+              "Harmonic Remnants II",
+              "Abundant Remnants II",
+              "Remnant Potency"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "off1",
+            "name": "Sunsplinter",
+            "unique": true,
+            "itemClass": "Bucklers",
+            "mods": [],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "128% increased Evasion Rating",
+              "+153 to maximum Life",
+              "+34% to Cold Resistance",
+              "9.8 Life Regeneration per second",
+              "+34% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "The Hollow Mask",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Stalking Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 2 to 5 Physical Damage to Attacks",
+              "Adds 23 to 35 Fire damage to Attacks",
+              "+143 to maximum Life",
+              "+32 to Dexterity",
+              "+32% to Fire Resistance",
+              "Gain 15 Mana per enemy killed"
+            ],
+            "runes": [
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Leatherplate Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "28% increased Evasion Rating",
+              "+31% to Fire Resistance",
+              "+171 to Stun Threshold",
+              "+35% to Cold Resistance",
+              "+102 to maximum Life"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 18 to 27 Fire damage to Attacks",
+              "+64 to Accuracy Rating",
+              "+132 to maximum Life",
+              "20% increased Cast Speed",
+              "+13% to all Elemental Resistances",
+              "+28% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Lazuli Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 22 to 34 Fire damage to Attacks",
+              "+120 to maximum Life",
+              "+17 to Dexterity",
+              "+30% to Cold Resistance",
+              "Gain 9 Mana per enemy killed"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Fireflower",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "13% increased Rarity of Items found",
+              "+3 to Level of all Fire Skills",
+              "38% increased Mana Regeneration Rate",
+              "Take 100 Fire Damage when you Ignite an Enemy"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Keelhaul",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "50% reduced Flask Life Recovery rate",
+              "50% reduced Flask Mana Recovery rate",
+              "Life Flasks gain 1.3 charges per Second",
+              "Mana Flasks gain 1.93 charges per Second",
+              "Trigger Geyser Skill when you use a Flask"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "49% increased Recovery rate",
+              "57% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Colossal Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "48% increased Recovery rate",
+              "44% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "39% increased maximum Charges",
+              "Grants up to your maximum Rage on use"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 178 Life when Used",
+              "48% increased Charges gained"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Damage Vs Rare Or Unique",
+              "Hazard Damage",
+              "Attack Speed",
+              "Movement Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "red-maps",
+        "label": "Red Maps",
+        "phase": "mid",
+        "nodes": [
+          2814,
+          3431,
+          3985,
+          4364,
+          4844,
+          5049,
+          5227,
+          5305,
+          5704,
+          8697,
+          9275,
+          9472,
+          10423,
+          10909,
+          11153,
+          11825,
+          11826,
+          11882,
+          12887,
+          13783,
+          14044,
+          14045,
+          14343,
+          15625,
+          16484,
+          16489,
+          17077,
+          17702,
+          17726,
+          17854,
+          18548,
+          18923,
+          19337,
+          19391,
+          19808,
+          20952,
+          21280,
+          22811,
+          23253,
+          23360,
+          23736,
+          23788,
+          24287,
+          24922,
+          25055,
+          26068,
+          26786,
+          27262,
+          27500,
+          28050,
+          28061,
+          28101,
+          28992,
+          30695,
+          30905,
+          31433,
+          31626,
+          31991,
+          33053,
+          33838,
+          34015,
+          34201,
+          35234,
+          35660,
+          35878,
+          35901,
+          35987,
+          36070,
+          36114,
+          36576,
+          37389,
+          38895,
+          40630,
+          40709,
+          41580,
+          42177,
+          42250,
+          42460,
+          42794,
+          43082,
+          43867,
+          44527,
+          45712,
+          46182,
+          46402,
+          48401,
+          48568,
+          49110,
+          49231,
+          50342,
+          50516,
+          50795,
+          50884,
+          51048,
+          51213,
+          51463,
+          53566,
+          54746,
+          54984,
+          55397,
+          56651,
+          58013,
+          58814,
+          60505,
+          60735,
+          62166,
+          62464,
+          63888,
+          64140,
+          64747,
+          65009,
+          65176,
+          40,
+          9798,
+          24868,
+          33736,
+          39292,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          10909,
+          11825,
+          16484,
+          16489,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24922,
+          26786,
+          27500,
+          28050,
+          34015,
+          34201,
+          35901,
+          42250,
+          48401,
+          48568,
+          51048,
+          54984,
+          58814,
+          60505,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 2,
+          "int": 19
+        },
+        "attributes": {
+          "str": 30,
+          "dex": 5,
+          "int": 40
+        },
+        "gems": [
+          {
+            "skill": "Explosive Concoction",
+            "supports": [
+              "Fire Attunement",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Fiery Death"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Parry",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Geyser",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Alchemist's Boon",
+            "supports": [
+              "Vitality I",
+              "Cannibalism II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Magnified Area II",
+              "Potent Exposure",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Spell Cascade"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wildwood's Gifts",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "off1",
+            "name": "Sunsplinter",
+            "unique": true,
+            "itemClass": "Bucklers",
+            "mods": [
+              "165% increased Evasion Rating",
+              "+2 to Level of all Fire Skills",
+              "+1 to Level of all Cold Skills",
+              "+1 to Level of all Lightning Skills",
+              "+1% to Maximum Fire Resistance",
+              "+3% to Maximum Cold Resistance"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "128% increased Evasion Rating",
+              "+153 to maximum Life",
+              "+34% to Cold Resistance",
+              "9.8 Life Regeneration per second",
+              "+34% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "The Hollow Mask",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Leopold's Applause",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "99% increased Energy Shield",
+              "+97 to maximum Mana",
+              "15% increased Rarity of Items found",
+              "Damage Penetrates 10% Elemental Resistances",
+              "Your Hits can Penetrate Elemental Resistances down to a minimum of -50%"
+            ],
+            "runes": [
+              "Greater Resolve Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Leatherplate Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "28% increased Evasion Rating",
+              "+31% to Fire Resistance",
+              "+171 to Stun Threshold",
+              "+35% to Cold Resistance",
+              "+102 to maximum Life"
+            ],
+            "runes": [
+              "Greater Resolve Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 23 to 33 Fire damage to Attacks",
+              "+102 to maximum Life",
+              "+14% to all Elemental Resistances",
+              "+40% to Fire Resistance",
+              "Gain 21 Mana per enemy killed",
+              "Adds 2 to 7 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 29 to 40 Fire damage to Attacks",
+              "+120 to maximum Life",
+              "+29 to Strength",
+              "+30 to Dexterity",
+              "+12% to Fire Resistance",
+              "Remnants you create have 10% increased effect"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Fireflower",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+4 to Level of all Fire Skills",
+              "33% increased Mana Regeneration Rate",
+              "Take 100 Fire Damage when you Ignite an Enemy"
+            ],
+            "anoint": [
+              "Honed Blade"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Keelhaul",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "54% reduced Flask Life Recovery rate",
+              "42% reduced Flask Mana Recovery rate",
+              "Life Flasks gain 1.6 charges per Second",
+              "Mana Flasks gain 2.28 charges per Second",
+              "Trigger Geyser Skill when you use a Flask"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "49% increased Recovery rate",
+              "57% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Colossal Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "48% increased Recovery rate",
+              "44% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "39% increased maximum Charges",
+              "Grants up to your maximum Rage on use"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 178 Life when Used",
+              "48% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "25% increased Duration",
+              "40% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Damage Vs Rare Or Unique",
+              "Hazard Damage",
+              "Attack Speed",
+              "Movement Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "current-character",
+        "label": "Current Character",
+        "phase": "late",
+        "nodes": [
+          244,
+          3431,
+          3985,
+          4364,
+          5049,
+          5227,
+          5305,
+          5704,
+          8697,
+          9020,
+          9275,
+          9472,
+          10423,
+          10909,
+          11153,
+          11825,
+          11826,
+          11882,
+          12887,
+          13783,
+          14044,
+          14045,
+          14343,
+          15625,
+          16484,
+          16489,
+          17077,
+          17702,
+          17726,
+          17854,
+          18548,
+          18818,
+          18923,
+          19337,
+          19391,
+          19808,
+          20952,
+          21280,
+          21314,
+          22811,
+          23253,
+          23360,
+          23736,
+          23788,
+          24287,
+          24922,
+          25055,
+          26068,
+          26786,
+          27262,
+          27500,
+          28050,
+          28061,
+          28101,
+          28992,
+          29517,
+          30695,
+          30905,
+          31433,
+          31991,
+          33053,
+          33838,
+          34015,
+          34201,
+          35234,
+          35660,
+          35878,
+          35901,
+          35987,
+          36070,
+          36114,
+          36576,
+          37389,
+          37767,
+          38895,
+          40630,
+          40709,
+          41580,
+          42177,
+          42250,
+          42460,
+          42794,
+          43082,
+          43867,
+          44527,
+          45712,
+          46182,
+          46402,
+          48401,
+          48568,
+          49110,
+          49231,
+          49461,
+          50342,
+          50884,
+          50912,
+          51048,
+          51213,
+          51463,
+          53566,
+          54746,
+          54984,
+          55397,
+          56651,
+          58814,
+          60505,
+          60735,
+          62166,
+          62464,
+          63731,
+          63888,
+          64140,
+          64747,
+          65009,
+          65176,
+          16,
+          9798,
+          24868,
+          33736,
+          41619,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          10909,
+          11825,
+          16484,
+          16489,
+          17702,
+          18923,
+          20952,
+          21280,
+          24287,
+          24922,
+          26786,
+          27500,
+          28050,
+          29517,
+          34015,
+          34201,
+          35901,
+          42250,
+          48401,
+          48568,
+          51048,
+          54984,
+          58814,
+          60505,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 7,
+          "int": 17
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 5,
+          "int": 50
+        },
+        "gems": [
+          {
+            "skill": "Explosive Concoction",
+            "supports": [
+              "Fire Attunement",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Fire Mastery",
+              "Fiery Death"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Parry",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wildwood's Gifts",
+            "supports": [
+              "Remnant Potency",
+              "Herbalism II",
+              "Harmonic Remnants II",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Solar Orb",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Magnified Area II",
+              "Potent Exposure",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Remnants of Kalguur",
+            "supports": [
+              "Vitality II",
+              "Remnant Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Alchemist's Boon",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "off1",
+            "name": "Sunsplinter",
+            "unique": true,
+            "itemClass": "Bucklers",
+            "mods": [
+              "165% increased Evasion Rating",
+              "+2 to Level of all Fire Skills",
+              "+1 to Level of all Cold Skills",
+              "+1 to Level of all Lightning Skills",
+              "+1% to Maximum Fire Resistance",
+              "+3% to Maximum Cold Resistance"
+            ],
+            "runes": [
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Pyrophyte Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "33% more Spell Damage",
+              "+349 to maximum Mana",
+              "44% increased Cast Speed",
+              "+30 to Intelligence"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "128% increased Evasion Rating",
+              "+153 to maximum Life",
+              "+34% to Cold Resistance",
+              "9.8 Life Regeneration per second",
+              "+34% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "The Hollow Mask",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "+75 to maximum Life",
+              "15% additional Physical Damage Reduction",
+              "-10% to all Elemental Resistances",
+              "+13% to Chaos Resistance",
+              "Remnants you create affect Allies in your Presence as well as you when collected",
+              "97% increased Reservation Efficiency of Remnant Skills"
+            ],
+            "runes": [
+              "Greater Glacial Rune",
+              "Bear Idol"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Leopold's Applause",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "99% increased Energy Shield",
+              "+97 to maximum Mana",
+              "15% increased Rarity of Items found",
+              "Damage Penetrates 10% Elemental Resistances",
+              "Your Hits can Penetrate Elemental Resistances down to a minimum of -50%"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Leatherplate Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Gain Deflection Rating equal to 19% of Evasion Rating",
+              "30% increased Movement Speed",
+              "28% increased Evasion Rating",
+              "+31% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "+102 to maximum Life"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 13 to 27 Fire damage to Attacks",
+              "+101 to maximum Life",
+              "+110 to maximum Mana",
+              "+10% to all Elemental Resistances",
+              "+37% to Fire Resistance",
+              "+29% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Emerald Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 29 to 41 Fire damage to Attacks",
+              "+190 to Evasion Rating",
+              "+128 to maximum Life",
+              "+31 to Strength",
+              "+31 to Dexterity",
+              "+34% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Fireflower",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+4 to Level of all Fire Skills",
+              "33% increased Mana Regeneration Rate",
+              "Take 100 Fire Damage when you Ignite an Enemy"
+            ],
+            "anoint": [
+              "Honed Blade"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+79 to maximum Mana",
+              "+57% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+44% to Lightning Resistance",
+              "+103 to maximum Life",
+              "30% increased Explicit Resistance Modifier magnitudes"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "71% increased Amount Recovered",
+              "62% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "22% of Recovery applied Instantly",
+              "68% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "39% increased maximum Charges",
+              "Grants up to your maximum Rage on use"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "25% increased Duration",
+              "40% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Elemental Damage",
+              "Projectile Damage",
+              "Mana Flask Charge Gen",
+              "Mark Duration"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Damage Vs Rare Or Unique",
+              "Hazard Damage",
+              "Attack Speed",
+              "Movement Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

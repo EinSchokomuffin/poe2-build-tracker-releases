@@ -2534,5 +2534,1988 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mapping",
+        "label": "Early Mapping",
+        "phase": "early",
+        "nodes": [
+          95,
+          116,
+          229,
+          517,
+          1218,
+          1433,
+          2254,
+          3215,
+          3251,
+          3443,
+          4345,
+          4748,
+          5314,
+          6006,
+          6077,
+          6715,
+          7104,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          10320,
+          11376,
+          11672,
+          11679,
+          13123,
+          14258,
+          14548,
+          14598,
+          14666,
+          14686,
+          14945,
+          15358,
+          15408,
+          15782,
+          15809,
+          15885,
+          17394,
+          17501,
+          17672,
+          17973,
+          19006,
+          19318,
+          22783,
+          25927,
+          26926,
+          28544,
+          29009,
+          29123,
+          29148,
+          30346,
+          30720,
+          31175,
+          31238,
+          32847,
+          33240,
+          33612,
+          34006,
+          34840,
+          35560,
+          35645,
+          35896,
+          36507,
+          37594,
+          37974,
+          38105,
+          38732,
+          39037,
+          39461,
+          39567,
+          40200,
+          40783,
+          40894,
+          41372,
+          41511,
+          43979,
+          44299,
+          44495,
+          44871,
+          45343,
+          45885,
+          46365,
+          46554,
+          46628,
+          47155,
+          47168,
+          48030,
+          48552,
+          48736,
+          49088,
+          50104,
+          50483,
+          50720,
+          50816,
+          50837,
+          53675,
+          53795,
+          54036,
+          54453,
+          54521,
+          54632,
+          54733,
+          54814,
+          55180,
+          56349,
+          56956,
+          57021,
+          59362,
+          59498,
+          59541,
+          61042,
+          61403,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          62723,
+          63545,
+          64804,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          10131,
+          11672,
+          11679,
+          15782,
+          15885,
+          17672,
+          29009,
+          29148,
+          31238,
+          34840,
+          35896,
+          38732,
+          39037,
+          40783,
+          44495,
+          45885,
+          46554,
+          46628,
+          47168,
+          48552,
+          48736,
+          50104,
+          54521,
+          59362,
+          61042,
+          61403,
+          62677
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 0,
+          "int": 12
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Elemental Army",
+              "Meat Shield II",
+              "Danse Macabre",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Efficiency II",
+              "Heightened Curse",
+              "Cursed Ground",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Meat Shield II",
+              "Essence Harvest",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Long Fuse II",
+              "Spell Echo",
+              "Overabundance II",
+              "Potent Exposure"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Pierce III",
+              "Wildshards II",
+              "Muster",
+              "Last Gasp",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Long Fuse II",
+              "Bidding II",
+              "Fire Attunement",
+              "Minion Mastery",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Brutality II",
+              "Chaos Attunement",
+              "Minion Mastery",
+              "Heft"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Last Gasp",
+              "Loyalty",
+              "Rage III",
+              "Feeding Frenzy I",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Rapid Attacks II",
+              "Brutality II",
+              "Armour Demolisher II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Last Gasp",
+              "Maim",
+              "Chain III",
+              "Essence Harvest"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chronal Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "26% increased Spirit",
+              "Allies in your Presence deal 40% increased Damage",
+              "+2 to Level of all Minion Skills",
+              "51% increased Presence Area of Effect"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Painted Crest Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+159 to maximum Life",
+              "+22% to Chaos Resistance",
+              "+11% to all Elemental Resistances"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+2 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Enfolding Dawn",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "45% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "+35 to maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+29 to maximum Energy Shield",
+              "52% increased Energy Shield",
+              "+99 to maximum Life",
+              "+25% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bones of Ullr",
+            "unique": true,
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+99 to maximum Life",
+              "+35% to Cold Resistance",
+              "Minions deal 21% increased Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+99 to maximum Life",
+              "+35% to Lightning Resistance",
+              "Minions deal 22% increased Damage"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet (Unique)",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Essence Infusion"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Double Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "Minions deal 41% increased Damage with Command Skills",
+              "+25% to Fire Resistance",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Antidote Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield Delay",
+              "Energy Shield"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Energy Shield"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mid-ci",
+        "label": "Mid CI",
+        "phase": "mid",
+        "nodes": [
+          95,
+          116,
+          229,
+          517,
+          1218,
+          1433,
+          2254,
+          3215,
+          3251,
+          3443,
+          4345,
+          4748,
+          5314,
+          6006,
+          6077,
+          6715,
+          7104,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          10320,
+          11376,
+          11672,
+          11679,
+          13123,
+          14258,
+          14548,
+          14598,
+          14666,
+          14686,
+          14945,
+          15358,
+          15408,
+          15782,
+          15809,
+          15885,
+          17394,
+          17501,
+          17672,
+          17973,
+          19006,
+          19318,
+          22783,
+          25927,
+          26926,
+          28544,
+          29009,
+          29123,
+          29148,
+          30346,
+          30720,
+          31175,
+          31238,
+          32847,
+          33240,
+          33612,
+          34006,
+          34840,
+          35560,
+          35645,
+          35896,
+          36507,
+          37594,
+          37974,
+          38105,
+          38732,
+          39037,
+          39461,
+          39567,
+          40200,
+          40783,
+          40894,
+          41372,
+          41511,
+          43979,
+          44299,
+          44495,
+          44871,
+          45343,
+          45885,
+          46365,
+          46554,
+          46628,
+          47155,
+          47168,
+          48030,
+          48552,
+          48736,
+          49088,
+          50104,
+          50483,
+          50720,
+          50816,
+          50837,
+          53675,
+          53795,
+          54036,
+          54453,
+          54521,
+          54632,
+          54733,
+          54814,
+          55180,
+          56349,
+          56956,
+          57021,
+          59362,
+          59498,
+          59541,
+          61042,
+          61403,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          62723,
+          63545,
+          64804,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          10131,
+          11672,
+          11679,
+          15782,
+          15885,
+          17672,
+          29009,
+          29148,
+          31238,
+          34840,
+          35896,
+          38732,
+          39037,
+          40783,
+          44495,
+          45885,
+          46554,
+          46628,
+          47168,
+          48552,
+          48736,
+          50104,
+          54521,
+          59362,
+          61042,
+          61403,
+          62677
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 0,
+          "int": 12
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre",
+              "Sacrificial Offering",
+              "Meat Shield II",
+              "Elemental Army",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Efficiency II",
+              "Heightened Curse",
+              "Cursed Ground",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Rapid Casting II",
+              "Meat Shield II",
+              "Essence Harvest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Long Fuse II",
+              "Overabundance II",
+              "Spell Echo",
+              "Potent Exposure",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Pierce III",
+              "Wildshards II",
+              "Muster",
+              "Tecrod's Revenge",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Long Fuse II",
+              "Bidding II",
+              "Fire Attunement",
+              "Magnified Area II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Brutality II",
+              "Chaos Attunement",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Last Gasp",
+              "Loyalty",
+              "Brutality II",
+              "Rage III",
+              "Feeding Frenzy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Rapid Attacks II",
+              "Brutality II",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Last Gasp",
+              "Maim",
+              "Chain III",
+              "Essence Harvest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Second Wind II",
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chronal Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "26% increased Spirit",
+              "Allies in your Presence deal 40% increased Damage",
+              "45% increased Presence Area of Effect",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Intricate Crest Shield (Unique)",
+            "unique": true,
+            "itemClass": "Shields",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+3 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Arcane Raiment (Unique)",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+32 to maximum Energy Shield",
+              "55% increased Energy Shield",
+              "+2 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+37 to maximum Energy Shield",
+              "71% increased Energy Shield",
+              "+25% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bones of Ullr",
+            "unique": true,
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+28% to Cold Resistance",
+              "Minions deal 25% increased Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Pearl Ring (Unique)",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "25% increased maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "+35 to Spirit",
+              "+14 to all Attributes"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+25% to Lightning Resistance",
+              "+25% to Cold Resistance",
+              "+25% to Fire Resistance",
+              "Minions deal 41% increased Damage with Command Skills"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield Delay",
+              "Energy Shield"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Energy Shield",
+              "Minion Critical Multiplier"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "late-fire-and-sand-late",
+        "label": "Late Fire and Sand: Late",
+        "phase": "late",
+        "nodes": [
+          95,
+          116,
+          229,
+          517,
+          1218,
+          1433,
+          2254,
+          3215,
+          3251,
+          3443,
+          4345,
+          4748,
+          5314,
+          6006,
+          6077,
+          6715,
+          7104,
+          8483,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          10320,
+          11376,
+          11672,
+          11679,
+          13123,
+          14258,
+          14548,
+          14598,
+          14666,
+          14686,
+          14945,
+          15358,
+          15408,
+          15782,
+          15809,
+          15885,
+          17394,
+          17501,
+          17672,
+          17973,
+          19006,
+          19318,
+          22783,
+          23382,
+          25927,
+          26926,
+          28544,
+          29009,
+          29123,
+          29148,
+          30346,
+          30720,
+          31175,
+          31238,
+          31925,
+          32847,
+          33240,
+          33612,
+          34006,
+          34840,
+          35408,
+          35560,
+          35645,
+          35896,
+          37594,
+          37974,
+          38105,
+          38596,
+          38732,
+          39037,
+          39461,
+          39567,
+          40200,
+          40783,
+          40894,
+          41372,
+          41511,
+          41905,
+          43979,
+          44299,
+          44495,
+          44871,
+          45343,
+          45885,
+          46365,
+          46554,
+          46628,
+          47155,
+          47168,
+          48030,
+          48552,
+          48736,
+          49088,
+          50104,
+          50483,
+          50720,
+          50816,
+          50837,
+          53675,
+          53795,
+          54036,
+          54453,
+          54521,
+          54733,
+          54814,
+          55180,
+          56349,
+          57021,
+          59362,
+          59498,
+          59541,
+          61042,
+          61403,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          62723,
+          63545,
+          64804,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          10131,
+          11672,
+          11679,
+          15782,
+          15885,
+          17672,
+          23382,
+          29009,
+          29148,
+          31238,
+          34840,
+          35896,
+          38732,
+          39037,
+          40783,
+          44495,
+          45885,
+          46554,
+          46628,
+          47168,
+          48552,
+          48736,
+          50104,
+          54521,
+          59362,
+          61042,
+          61403,
+          62677
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 0,
+          "int": 13
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre",
+              "Sacrificial Offering",
+              "Meat Shield II",
+              "Elemental Army",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Cursed Ground",
+              "Prolonged Duration II",
+              "Efficiency II",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Last Gasp",
+              "Rapid Casting II",
+              "Meat Shield II",
+              "Essence Harvest",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Long Fuse II",
+              "Spell Echo",
+              "Overabundance II",
+              "Potent Exposure",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Pierce III",
+              "Wildshards II",
+              "Muster",
+              "Feeding Frenzy II",
+              "Tecrod's Revenge"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Long Fuse II",
+              "Bidding II",
+              "Fire Attunement",
+              "Magnified Area II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Vorana's Siege",
+              "Brutality II",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Loyalty",
+              "Last Gasp",
+              "Feeding Frenzy II",
+              "Brutality II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Rapid Attacks II",
+              "Brutality II",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Last Gasp",
+              "Maim",
+              "Chain III",
+              "Essence Harvest",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Uhtred's Constellation",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chronal Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "55% increased Spirit",
+              "Allies in your Presence deal 60% increased Damage",
+              "+4 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+90 to maximum Energy Shield",
+              "90% increased Energy Shield",
+              "+22 to Intelligence",
+              "+33% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+5 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Intricate Crest Shield (Unique)",
+            "unique": true,
+            "itemClass": "Shields",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Resolve Rune",
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Arcane Raiment (Unique)",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+55 to maximum Energy Shield",
+              "75% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "+33% to Cold Resistance",
+              "+33% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45 to maximum Energy Shield",
+              "85% increased Energy Shield",
+              "+33% to Lightning Resistance",
+              "+35% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bones of Ullr",
+            "unique": true,
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Minions have 28% increased Critical Damage Bonus",
+              "Minions deal 21% increased Damage",
+              "Minions have 21% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Minions deal 21% increased Damage",
+              "Minions have 30% increased Critical Hit Chance",
+              "+40% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3 to Level of all Minion Skills",
+              "36% increased maximum Energy Shield",
+              "+40 to Spirit"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+25% to Lightning Resistance",
+              "+25% to Cold Resistance",
+              "Minions deal 44% increased Damage with Command Skills",
+              "20% increased Flask Mana Recovery rate"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time-Lost Sapphire",
+            "mods": [
+              "Radius Minion Critical Chance",
+              "Radius Minion Critical Multiplier",
+              "Radius Focus Energy Shield"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Energy Shield Delay",
+              "Minion Critical Multiplier",
+              "Mana Regeneration"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "late-fire-and-sand-min-max",
+        "label": "Late Fire and Sand: Min-Max",
+        "phase": "late",
+        "nodes": [
+          95,
+          116,
+          229,
+          517,
+          1218,
+          1433,
+          1823,
+          2254,
+          3215,
+          3251,
+          3443,
+          4345,
+          4748,
+          5314,
+          6006,
+          6077,
+          6715,
+          7104,
+          7424,
+          8483,
+          8616,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          10320,
+          11376,
+          11672,
+          11679,
+          14258,
+          14543,
+          14548,
+          14598,
+          14666,
+          14686,
+          14945,
+          15358,
+          15408,
+          15782,
+          15809,
+          15885,
+          17394,
+          17501,
+          17973,
+          19006,
+          19318,
+          19355,
+          22783,
+          23382,
+          25927,
+          26926,
+          28544,
+          29009,
+          29123,
+          30346,
+          30720,
+          31175,
+          31238,
+          31925,
+          32847,
+          33240,
+          33612,
+          34006,
+          35408,
+          35560,
+          35645,
+          37594,
+          37974,
+          38105,
+          38596,
+          39037,
+          39461,
+          39567,
+          40200,
+          40783,
+          40894,
+          41372,
+          41511,
+          41905,
+          43979,
+          44299,
+          44495,
+          44871,
+          45343,
+          45885,
+          46554,
+          46628,
+          46819,
+          47155,
+          47168,
+          48030,
+          48552,
+          48736,
+          49088,
+          49512,
+          50104,
+          50483,
+          50720,
+          50816,
+          50837,
+          53675,
+          53795,
+          54036,
+          54453,
+          54521,
+          54733,
+          54814,
+          55180,
+          56349,
+          57021,
+          57710,
+          59362,
+          59498,
+          59541,
+          61042,
+          61403,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          63545,
+          64804,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11679,
+          14543,
+          15782,
+          15885,
+          23382,
+          29009,
+          31238,
+          39037,
+          40783,
+          44495,
+          45885,
+          46554,
+          46628,
+          46819,
+          47168,
+          48552,
+          48736,
+          49512,
+          50104,
+          54521,
+          57710,
+          59362,
+          61042,
+          61403,
+          62677
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 16
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre",
+              "Sacrificial Offering",
+              "Magnified Area II",
+              "Meat Shield II",
+              "Elemental Army"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Cursed Ground",
+              "Prolonged Duration II",
+              "Heightened Curse",
+              "Efficiency II",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Rapid Casting II",
+              "Meat Shield II",
+              "Prolonged Duration II",
+              "Essence Harvest"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Long Fuse II",
+              "Overabundance II",
+              "Spell Echo",
+              "Potent Exposure",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Pierce III",
+              "Wildshards II",
+              "Muster",
+              "Esh's Radiance",
+              "Tecrod's Revenge"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Long Fuse II",
+              "Bidding II",
+              "Magnified Area II",
+              "Xoph's Pyre",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Bidding II",
+              "Kurgal's Leash",
+              "Vorana's Siege",
+              "Uul-Netol's Embrace",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wolf Pack",
+            "supports": [
+              "Feeding Frenzy II",
+              "Loyalty",
+              "Last Gasp",
+              "Rage III",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Maim",
+              "Chain III",
+              "Essence Harvest",
+              "Deathmarch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [
+              "Last Gasp",
+              "Minion Splash II",
+              "Rage III",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Uhtred's Constellation",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Feeding Frenzy II",
+              "Rage III",
+              "Brutality II",
+              "Rapid Attacks II",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chronal Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence deal 119% increased Damage",
+              "65% increased Spirit",
+              "80% increased Presence Area of Effect",
+              "+4 to Level of all Minion Skills",
+              "Allies in your Presence have 20% increased Cast Speed"
+            ],
+            "runes": [
+              "Primate Idol",
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+95 to maximum Energy Shield",
+              "100% increased Energy Shield",
+              "+40% to Cold Resistance",
+              "+45% to Fire Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+5 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacramental Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+60 to Spirit",
+              "105% increased Energy Shield",
+              "+93 to maximum Energy Shield",
+              "+40% to Fire Resistance",
+              "+40% to Lightning Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+73 to maximum Energy Shield",
+              "100% increased Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "18% increased Rarity of Items found",
+              "+45% to Cold Resistance",
+              "18% increased Rarity of Items found"
+            ],
+            "anoint": [
+              "Zarokh's Gift"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+60 to maximum Energy Shield",
+              "100% increased Energy Shield",
+              "+45% to Cold Resistance",
+              "+45% to Fire Resistance",
+              "18% increased Rarity of Items found",
+              "42% increased Energy Shield",
+              "+49 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bones of Ullr",
+            "unique": true,
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "ringLeft",
+            "name": "Kalandra's Touch",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Minions deal 27% increased Damage",
+              "Minions have 47% increased Critical Hit Chance",
+              "Minions have 30% increased Critical Damage Bonus",
+              "19% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Portent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3 to Level of all Minion Skills",
+              "50% increased maximum Energy Shield",
+              "+20 to all Attributes",
+              "+50 to Spirit"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+30% to Lightning Resistance",
+              "+2 to Level of all Minion Skills",
+              "Minions deal 52% increased Damage with Command Skills",
+              "+124 to maximum Mana",
+              "40% increased Flask Mana Recovery rate"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield Delay",
+              "Energy Shield",
+              "Minion Critical Multiplier",
+              "Minion Attackand Cast Speed"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Energy Shield",
+              "Minion Critical Multiplier",
+              "Minion Attackand Cast Speed"
+            ]
+          },
+          {
+            "name": "Time-Lost Sapphire",
+            "mods": [
+              "Radius Focus Energy Shield",
+              "Radius Minion Critical Chance",
+              "Radius Minion Critical Multiplier",
+              "Radius Energy Shield"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minion Damage",
+              "Energy Shield",
+              "Minion Critical Multiplier",
+              "Minion Attackand Cast Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

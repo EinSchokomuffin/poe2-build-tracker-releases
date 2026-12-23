@@ -2202,5 +2202,1313 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "pre-giants-blood",
+        "label": "Pre-Giant's Blood",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          1200,
+          1207,
+          2491,
+          3446,
+          3936,
+          4442,
+          4527,
+          5642,
+          5710,
+          6529,
+          6544,
+          7716,
+          7721,
+          9352,
+          9638,
+          10474,
+          10774,
+          11786,
+          12276,
+          13397,
+          13937,
+          13980,
+          14693,
+          15427,
+          16626,
+          16725,
+          18073,
+          18157,
+          18505,
+          18684,
+          19674,
+          20251,
+          20350,
+          20989,
+          21184,
+          21387,
+          22928,
+          23307,
+          25482,
+          26092,
+          26437,
+          26568,
+          26725,
+          26798,
+          27082,
+          27296,
+          27373,
+          27726,
+          28304,
+          28542,
+          28982,
+          29447,
+          30123,
+          30141,
+          31295,
+          32071,
+          32416,
+          34210,
+          35863,
+          36027,
+          37258,
+          38323,
+          38646,
+          39083,
+          41493,
+          42111,
+          42984,
+          43174,
+          45090,
+          47006,
+          50253,
+          51129,
+          51369,
+          51561,
+          51732,
+          51749,
+          52298,
+          52392,
+          53089,
+          53405,
+          53443,
+          53719,
+          53785,
+          54485,
+          54811,
+          55190,
+          56061,
+          57379,
+          57405,
+          57703,
+          59767,
+          59777,
+          59785,
+          59886,
+          59945,
+          62034,
+          62498,
+          63114,
+          64443,
+          64807,
+          64939,
+          6127,
+          18585,
+          23005,
+          25935,
+          33812,
+          38769,
+          39365,
+          39411,
+          58704
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1200,
+          1207,
+          3446,
+          4527,
+          13397,
+          16725,
+          21387,
+          22928,
+          23307,
+          27082,
+          27296,
+          27373,
+          28304,
+          28982,
+          30141,
+          37258,
+          38323,
+          51561,
+          52298,
+          53405,
+          53719,
+          54811,
+          57703,
+          59777,
+          59785,
+          59945,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 100,
+          "dex": 25,
+          "int": 20
+        },
+        "gems": [
+          {
+            "skill": "Stampede",
+            "supports": [
+              "Crater",
+              "Branching Fissures II",
+              "Fire Penetration II",
+              "Aftershock II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Rageforged II",
+              "Fist of War II",
+              "Fire Penetration II",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Urgent Totems III",
+              "Rapid Attacks II",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Fist of War II",
+              "Fire Attunement",
+              "Aftershock II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ancestral Cry",
+            "supports": [
+              "Prolonged Duration II",
+              "Close Combat II",
+              "Fire Penetration II",
+              "Immolate"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Tireless"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area I",
+              "Concentrated Area",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time of Need",
+            "supports": [
+              "Cooldown Recovery II",
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Heavy Greathammer",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "Adds 47 to 74 Fire Damage",
+              "110% increased Physical Damage",
+              "17% increased Attack Speed",
+              "Adds 16 to 28 Physical Damage",
+              "+3 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Utzaal Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+30 to Spirit",
+              "+28 to Strength"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Paragon Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+21 to Strength",
+              "+141 to Armour",
+              "80% increased Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+80 to maximum Life",
+              "Adds 5 to 9 Physical Damage to Attacks",
+              "Adds 12 to 18 Fire damage to Attacks",
+              "+1 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+25 to Strength",
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+100 to maximum Life",
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "Adds 12 to 18 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+100 to maximum Life",
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "Adds 12 to 18 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+2 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+120 to maximum Life",
+              "+25 to Strength",
+              "23% increased Flask Life Recovery rate"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "giants-blood-endgame",
+        "label": "Giant's Blood Endgame",
+        "phase": "mid",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          1200,
+          1207,
+          1352,
+          2491,
+          3446,
+          3936,
+          4128,
+          4442,
+          4527,
+          5642,
+          5710,
+          6529,
+          7716,
+          7721,
+          9352,
+          9638,
+          10362,
+          10474,
+          10774,
+          11786,
+          12276,
+          13397,
+          13937,
+          13980,
+          14693,
+          15427,
+          16347,
+          16626,
+          16725,
+          18073,
+          18157,
+          18505,
+          18629,
+          18684,
+          19674,
+          20251,
+          20350,
+          20989,
+          21184,
+          21387,
+          21885,
+          22928,
+          22967,
+          22975,
+          23307,
+          25482,
+          26092,
+          26324,
+          26437,
+          26568,
+          26725,
+          26798,
+          27082,
+          27296,
+          27373,
+          27726,
+          27950,
+          28304,
+          28542,
+          28982,
+          29447,
+          30123,
+          30141,
+          31295,
+          32071,
+          32349,
+          32416,
+          34210,
+          35863,
+          36027,
+          37258,
+          37276,
+          38323,
+          39083,
+          41493,
+          42111,
+          42984,
+          43174,
+          45090,
+          45363,
+          47006,
+          49023,
+          49198,
+          50253,
+          51129,
+          51561,
+          51732,
+          51749,
+          52126,
+          52298,
+          52373,
+          52392,
+          52556,
+          52659,
+          53089,
+          53405,
+          53443,
+          53719,
+          53785,
+          54283,
+          54485,
+          54811,
+          55190,
+          57379,
+          57405,
+          57703,
+          58528,
+          59589,
+          59767,
+          59777,
+          59785,
+          59886,
+          59945,
+          62034,
+          62498,
+          63114,
+          64327,
+          64443,
+          64807,
+          64939,
+          6127,
+          18585,
+          23005,
+          25935,
+          33812,
+          38769,
+          39365,
+          39411,
+          58704
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1200,
+          1207,
+          3446,
+          4527,
+          13397,
+          16725,
+          21387,
+          22928,
+          22975,
+          23307,
+          27082,
+          27296,
+          27373,
+          28304,
+          28982,
+          30141,
+          37258,
+          38323,
+          51561,
+          52298,
+          53405,
+          53719,
+          54811,
+          57703,
+          59777,
+          59785,
+          59945,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 150,
+          "dex": 30,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Stampede",
+            "supports": [
+              "Crater",
+              "Branching Fissures II",
+              "Aftershock II",
+              "Fire Penetration II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Rageforged II",
+              "Fist of War II",
+              "Fire Penetration II",
+              "Fire Attunement",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Urgent Totems III",
+              "Rapid Attacks II",
+              "Magnified Area I",
+              "Font of Blood"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Fist of War II",
+              "Fire Attunement",
+              "Fire Penetration II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Tireless"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ancestral Cry",
+            "supports": [
+              "Prolonged Duration II",
+              "Close Combat II",
+              "Fire Penetration II",
+              "Immolate",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area I",
+              "Concentrated Area",
+              "Fire Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time of Need",
+            "supports": [
+              "Cooldown Recovery II",
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Cannibalism I",
+              "Magnified Area II",
+              "Daresso's Passion",
+              "Prolonged Duration II",
+              "Expanse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Encase in Jade",
+            "supports": [
+              "Physical Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ancestral Spirits",
+            "supports": [
+              "Culling Strike II",
+              "Immolate",
+              "Execute II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sacred Maul",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "65% increased Physical Damage",
+              "+150 to Accuracy Rating",
+              "120% increased Elemental Damage with Attacks",
+              "Adds 26 to 44 Physical Damage",
+              "+3 to Level of all Attack Skills",
+              "25% reduced Attribute Requirements",
+              "20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Chernobog's Pillar",
+            "unique": true,
+            "itemClass": "Shields",
+            "mods": [],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+20% to Chaos Resistance",
+              "+225 to maximum Life",
+              "+51 to Spirit",
+              "+28 to Strength",
+              "+44% of Armour also applies to Elemental Damage",
+              "101% increased Armour",
+              "20% reduced Attribute Requirements"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Warmonger Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+140 to maximum Life",
+              "+31% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+28 to Intelligence",
+              "+187 to Armour",
+              "80% increased Armour"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "+11% to Fire Resistance",
+              "+25 to Strength",
+              "+187 to Armour",
+              "+32% of Armour also applies to Elemental Damage",
+              "21% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+31 to Strength",
+              "+108 to Armour",
+              "+32% of Armour also applies to Elemental Damage",
+              "35% increased Movement Speed",
+              "46% reduced Chill Duration on you"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+17% to all Elemental Resistances",
+              "+120 to maximum Life",
+              "+21% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "Adds 25 to 37 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+120 to maximum Life",
+              "+26% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "+25 to maximum Mana",
+              "+237 to Accuracy Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+25 to Strength",
+              "3% increased maximum Life",
+              "21% increased maximum Energy Shield",
+              "+2 to Level of all Melee Skills",
+              "Equipment and Skill Gems have 15% reduced Attribute Requirements"
+            ],
+            "anoint": [
+              "Lay Siege"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Long Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+160 to maximum Life",
+              "+36% to Fire Resistance",
+              "+25 to Strength",
+              "+69 to Armour",
+              "29% increased Flask Life Recovery rate",
+              "+13% to Cold and Chaos Resistances"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "endgame",
+        "label": "$$$ Endgame",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5.",
+        "nodes": [
+          1200,
+          1207,
+          1352,
+          2491,
+          3446,
+          3936,
+          4128,
+          4527,
+          5642,
+          5710,
+          6529,
+          7716,
+          7721,
+          9638,
+          10362,
+          10474,
+          10774,
+          10873,
+          11786,
+          12276,
+          13397,
+          13937,
+          13980,
+          14693,
+          16347,
+          16626,
+          16725,
+          18157,
+          18629,
+          19674,
+          20350,
+          21387,
+          21885,
+          22928,
+          23307,
+          25482,
+          26324,
+          26437,
+          26568,
+          26725,
+          26798,
+          27082,
+          27296,
+          27373,
+          27726,
+          27950,
+          28304,
+          28542,
+          28982,
+          29447,
+          30141,
+          30390,
+          32349,
+          32416,
+          33978,
+          35863,
+          36163,
+          37258,
+          37276,
+          38323,
+          39083,
+          41493,
+          42111,
+          43174,
+          47006,
+          50253,
+          51129,
+          51561,
+          51732,
+          51749,
+          52126,
+          52298,
+          52373,
+          52556,
+          52659,
+          53089,
+          53405,
+          53443,
+          53719,
+          53785,
+          54283,
+          54485,
+          54811,
+          54937,
+          55190,
+          57405,
+          57703,
+          59589,
+          59777,
+          59785,
+          59945,
+          61472,
+          62034,
+          62498,
+          63114,
+          64327,
+          64443,
+          64807,
+          6127,
+          18585,
+          23005,
+          25935,
+          33812,
+          38769,
+          39365,
+          39411,
+          58704
+        ],
+        "weaponSet1": [
+          9352,
+          15427,
+          18073,
+          18505,
+          26092,
+          30123,
+          31295,
+          32071,
+          34210,
+          36027,
+          45090,
+          45363,
+          52392,
+          57379,
+          58528,
+          59767,
+          64939
+        ],
+        "weaponSet2": [
+          2575,
+          5580,
+          9417,
+          13171,
+          18419,
+          23667,
+          24259,
+          24438,
+          25312,
+          26339,
+          41186,
+          42710,
+          46748,
+          52348,
+          58117,
+          60568,
+          62609,
+          64405
+        ],
+        "attributeNodes": [
+          1200,
+          1207,
+          3446,
+          4527,
+          13397,
+          16725,
+          21387,
+          22928,
+          23307,
+          27082,
+          27296,
+          27373,
+          28304,
+          28982,
+          30141,
+          37258,
+          38323,
+          51561,
+          52298,
+          53405,
+          53719,
+          54811,
+          57703,
+          59777,
+          59785,
+          59945,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 140,
+          "dex": 35,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Stampede",
+            "supports": [
+              "Aftershock II",
+              "Armour Explosion",
+              "Rigwald's Ferocity",
+              "Fire Attunement",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Rageforged II",
+              "Fist of War II",
+              "Rakiata's Flow",
+              "Fire Attunement",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Overabundance II",
+              "Urgent Totems III",
+              "Rapid Attacks II",
+              "Magnified Area I",
+              "Font of Blood"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Fist of War II",
+              "Fire Attunement",
+              "Fire Penetration II",
+              "Elemental Armament II",
+              "Aftershock II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Tireless"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ancestral Cry",
+            "supports": [
+              "Prolonged Duration II",
+              "Close Combat II",
+              "Fire Penetration II",
+              "Immolate",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Vitality II",
+              "Magnified Area I",
+              "Concentrated Area",
+              "Fire Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Uhtred's Exodus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Cannibalism I",
+              "Magnified Area II",
+              "Daresso's Passion",
+              "Prolonged Duration II",
+              "Expanse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Encase in Jade",
+            "supports": [
+              "Physical Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ancestral Spirits",
+            "supports": [
+              "Brutus' Brain"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Massive Greathammer",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "Gain 28% of Damage as Extra Fire Damage",
+              "170% increased Physical Damage",
+              "Adds 26 to 44 Physical Damage",
+              "+3 to Level of all Attack Skills",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon",
+              "20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Chernobog's Pillar",
+            "unique": true,
+            "itemClass": "Shields",
+            "mods": [],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+20% to Chaos Resistance",
+              "+225 to maximum Life",
+              "+51 to Spirit",
+              "+28 to Strength",
+              "+44% of Armour also applies to Elemental Damage",
+              "101% increased Armour",
+              "20% reduced Attribute Requirements"
+            ],
+            "runes": [
+              "Soul Core of Jiquani",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+233 to maximum Life",
+              "+26% to Cold Resistance",
+              "+26% to Lightning Resistance",
+              "+31 to Strength",
+              "125% increased Armour"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "+11% to Fire Resistance",
+              "+25 to Strength",
+              "+187 to Armour",
+              "+32% of Armour also applies to Elemental Damage",
+              "21% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+31 to Strength",
+              "+108 to Armour",
+              "+32% of Armour also applies to Elemental Damage",
+              "35% increased Movement Speed",
+              "46% reduced Chill Duration on you"
+            ],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+17% to all Elemental Resistances",
+              "+120 to maximum Life",
+              "+21% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "Adds 25 to 37 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+80 to maximum Life",
+              "+41% to Cold Resistance",
+              "+21% to Lightning Resistance",
+              "Adds 20 to 33 Fire damage to Attacks",
+              "+21 to Strength",
+              "+237 to Accuracy Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+19 to all Attributes",
+              "+140 to maximum Life",
+              "27% increased Evasion Rating",
+              "21% increased Armour",
+              "15% reduced Attribute Requirements",
+              "+2 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Lay Siege"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+24% to Chaos Resistance",
+              "+140 to maximum Life",
+              "+31% to Lightning Resistance",
+              "+25 to Strength",
+              "+268 to Armour",
+              "24 to 36 Physical Thorns damage"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Ruby",
+            "mods": [
+              "Radius Armour",
+              "Radius Medium Size",
+              "Radius Rage on Hit",
+              "Radius Stun Threshold"
+            ]
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

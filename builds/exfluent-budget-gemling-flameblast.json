@@ -1979,5 +1979,990 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "swap-at-lvl-52",
+        "label": "Swap at lvl 52",
+        "phase": "early",
+        "nodes": [
+          364,
+          1019,
+          1200,
+          2617,
+          2843,
+          2847,
+          3446,
+          5332,
+          7218,
+          7716,
+          7741,
+          8493,
+          9736,
+          10998,
+          11275,
+          11786,
+          12293,
+          13326,
+          14602,
+          15522,
+          17340,
+          17348,
+          17702,
+          17717,
+          18073,
+          18157,
+          18923,
+          20952,
+          21274,
+          21387,
+          21438,
+          21755,
+          21762,
+          24367,
+          24630,
+          24922,
+          27082,
+          27296,
+          28175,
+          28304,
+          29447,
+          31903,
+          32976,
+          34201,
+          34202,
+          34813,
+          36044,
+          36325,
+          37258,
+          39884,
+          40341,
+          42500,
+          44487,
+          45137,
+          48635,
+          49285,
+          49657,
+          51048,
+          51561,
+          52125,
+          52746,
+          53719,
+          54099,
+          54148,
+          54282,
+          54417,
+          55449,
+          55802,
+          56608,
+          56978,
+          58713,
+          58814,
+          59777,
+          59785,
+          59881,
+          59915,
+          60191,
+          60203,
+          61318,
+          61396,
+          61976,
+          62051,
+          62310,
+          62498,
+          63114,
+          63526,
+          64471,
+          3084,
+          11641,
+          14429,
+          30996,
+          34882,
+          45248,
+          55582,
+          60287
+        ],
+        "weaponSet1": [
+          55,
+          1773,
+          2814,
+          8510,
+          10423,
+          12245,
+          13030,
+          13856,
+          14343,
+          17702,
+          18073,
+          18496,
+          18923,
+          26952,
+          27262,
+          28101,
+          31626,
+          36298,
+          37905,
+          40918,
+          49110,
+          49952,
+          50516,
+          51213,
+          54746,
+          57571,
+          58814,
+          59661,
+          61976
+        ],
+        "weaponSet2": [
+          354,
+          3109,
+          8493,
+          8810,
+          11037,
+          12451,
+          14572,
+          17026,
+          17303,
+          21077,
+          21755,
+          23373,
+          24922,
+          33751,
+          36169,
+          48429,
+          49657,
+          52274,
+          57039,
+          58714
+        ],
+        "attributeNodes": [
+          1200,
+          2847,
+          3446,
+          7741,
+          8493,
+          17702,
+          18923,
+          20952,
+          21274,
+          21387,
+          21755,
+          21762,
+          24922,
+          27082,
+          27296,
+          28175,
+          28304,
+          31903,
+          34201,
+          37258,
+          42500,
+          48635,
+          49657,
+          51048,
+          51561,
+          52125,
+          53719,
+          54099,
+          54282,
+          54417,
+          55802,
+          56608,
+          56978,
+          58814,
+          59777,
+          59785,
+          59881,
+          61976,
+          62498,
+          63114,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 16,
+          "dex": 6,
+          "int": 20
+        },
+        "attributes": {
+          "str": 65,
+          "dex": 30,
+          "int": 45
+        },
+        "gems": [
+          {
+            "skill": "Virtuous Barrier",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Overabundance I",
+              "Cooldown Recovery I",
+              "Second Wind I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blazing Glare",
+            "supports": [
+              "Cooldown Recovery II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Battershout",
+              "Tireless",
+              "Lifetap"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Arctic Armour",
+            "supports": [
+              "Cooldown Recovery II",
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Contagion",
+              "Magnified Area II",
+              "Efficiency II",
+              "Boundless Energy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Short Fuse II",
+              "Magnified Area II",
+              "Nova Projectiles",
+              "Encroaching Ground"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flameblast",
+            "supports": [
+              "Burgeon II",
+              "Considered Casting",
+              "Controlled Destruction",
+              "Searing Flame III",
+              "Ignite III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Prolonged Duration I",
+              "Font of Blood",
+              "Pure Brutality"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Seismic Cry",
+            "supports": [
+              "Battershout",
+              "Tireless",
+              "Lifetap"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+4 to Level of all Fire Spell Skills",
+              "46% increased Critical Hit Chance for Spells",
+              "19% increased Critical Spell Damage Bonus",
+              "+26 to Intelligence",
+              "11% more Spell Damage",
+              "+35 to maximum Mana",
+              "68% more Spell Damage"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Bombard Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 7 to 14 Physical Damage",
+              "+3 to Level of all Projectile Skills",
+              "Grants 4 Life per Enemy Hit",
+              "Gain 8 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Glorious Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+72 to Armour",
+              "85% increased Armour",
+              "+30 to maximum Life",
+              "+12% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Guardian Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+158 to Armour",
+              "30% increased Armour",
+              "+71 to maximum Life",
+              "+23 to maximum Mana",
+              "+35% to Fire Resistance",
+              "+26% to Cold Resistance",
+              "+31% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Doedre's Tenure",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Ornate Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+64 to Armour",
+              "73% increased Armour",
+              "+28% to Fire Resistance",
+              "+16% to Cold Resistance",
+              "+31% to Lightning Resistance"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Blackflame",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Grip of Kulemak",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased Spell Damage",
+              "32% increased Evasion Rating",
+              "+80 to maximum Mana",
+              "+2 to Level of all Spell Skills",
+              "+38% to Cold Resistance",
+              "+33% to Fire Resistance"
+            ],
+            "anoint": [
+              "Immolation"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Solerai's Radiance",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "56% increased Amount Recovered",
+              "17% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Colossal Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "21% of Recovery applied Instantly",
+              "31% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Antidote Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 58 Mana when Used",
+              "43% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Emerald",
+            "mods": [
+              "Radius Ailment Effect",
+              "Radius Elemental Damage",
+              "Radius Life Flask Recovery",
+              "Radius Quarterstaff Freeze Buildup"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "late",
+        "source": {
+          "name": "0.5.5 Fubgun Flameblast Oil Grenade",
+          "url": "https://mobalytics.gg/poe-2/builds/fubgun-flameblast-oil-grenade",
+          "author": "Fubgun"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide. Guide-Stand Patch 0.5.",
+        "nodes": [
+          364,
+          1200,
+          2491,
+          2847,
+          2864,
+          3446,
+          4140,
+          7526,
+          7741,
+          7960,
+          8493,
+          9737,
+          9745,
+          11037,
+          11066,
+          11741,
+          12245,
+          13610,
+          14343,
+          14572,
+          16484,
+          17340,
+          17702,
+          18923,
+          21387,
+          21755,
+          23382,
+          24922,
+          26196,
+          26663,
+          26725,
+          26952,
+          27082,
+          27262,
+          27296,
+          28175,
+          28982,
+          29285,
+          29611,
+          32474,
+          32564,
+          32976,
+          33722,
+          34201,
+          34202,
+          36522,
+          37519,
+          38463,
+          39131,
+          41447,
+          41768,
+          42250,
+          42500,
+          42658,
+          43044,
+          44765,
+          46882,
+          47931,
+          48635,
+          49110,
+          49285,
+          49657,
+          51048,
+          51561,
+          52125,
+          53329,
+          53719,
+          54099,
+          54127,
+          54282,
+          54417,
+          54746,
+          55131,
+          55190,
+          55802,
+          58814,
+          59093,
+          59480,
+          59661,
+          59777,
+          59785,
+          59881,
+          59915,
+          60735,
+          61976,
+          62051,
+          62498,
+          63114,
+          63526,
+          63566,
+          64471,
+          65176,
+          3084,
+          11641,
+          14429,
+          30996,
+          34882,
+          45248,
+          55536,
+          55582,
+          60287
+        ],
+        "weaponSet1": [
+          55,
+          1773,
+          2617,
+          8510,
+          11275,
+          11525,
+          13030,
+          13326,
+          13856,
+          15522,
+          17348,
+          18073,
+          18496,
+          36298,
+          39884,
+          40918,
+          44487,
+          45137,
+          49952,
+          51213,
+          52669,
+          53030,
+          55188,
+          64724
+        ],
+        "weaponSet2": [
+          354,
+          2814,
+          3109,
+          8810,
+          9352,
+          9472,
+          12451,
+          14045,
+          17026,
+          17303,
+          20397,
+          21077,
+          23373,
+          24813,
+          29514,
+          31295,
+          31991,
+          32071,
+          33751,
+          36070,
+          36169,
+          48429,
+          52274,
+          58714
+        ],
+        "attributeNodes": [
+          1200,
+          2847,
+          2864,
+          3446,
+          4140,
+          7526,
+          7741,
+          8493,
+          11741,
+          16484,
+          17702,
+          18923,
+          21387,
+          21755,
+          23382,
+          24922,
+          27082,
+          27296,
+          28175,
+          28982,
+          29611,
+          32474,
+          33722,
+          34201,
+          38463,
+          39131,
+          41768,
+          42250,
+          42500,
+          42658,
+          43044,
+          47931,
+          48635,
+          49657,
+          51048,
+          51561,
+          52125,
+          53719,
+          54099,
+          54282,
+          54417,
+          55802,
+          58814,
+          59093,
+          59777,
+          59785,
+          59881,
+          61976,
+          62498,
+          63114,
+          63526,
+          63566,
+          64471
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 0,
+          "int": 1
+        },
+        "attributes": {
+          "str": 20,
+          "dex": 15,
+          "int": 90
+        },
+        "gems": [
+          {
+            "skill": "Flameblast",
+            "supports": [
+              "Considered Casting",
+              "Searing Flame II",
+              "Concentrated Area",
+              "Burgeon II",
+              "Controlled Destruction"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Short Fuse II",
+              "Nova Projectiles",
+              "Multishot II",
+              "Magnified Area II",
+              "Encroaching Ground"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frost Bomb",
+            "supports": [
+              "Potent Exposure",
+              "Overabundance II",
+              "Spell Echo"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Heightened Curse",
+              "Focused Curse",
+              "Efficiency II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado",
+            "supports": [
+              "Expand",
+              "Advancing Storm",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Dodge",
+            "supports": [
+              "Tornado",
+              "Advancing Storm",
+              "Magnified Area II",
+              "Boundless Energy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Khatal's Rejuvenation",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Pyrophyte Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "Gain 49% of Damage as Extra Fire Damage",
+              "149% increased Spell Damage",
+              "149% increased Fire Damage",
+              "+7 to Level of all Fire Spell Skills"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Bombard Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Grenade Skills have +1 Cooldown Use",
+              "14% increased Attack Speed",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Soul Core of Jiquani",
+              "Greater Inspiration Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Fox Idol",
+              "Soul Core of Jiquani",
+              "Perfect Body Rune",
+              "Perfect Body Rune",
+              "Perfect Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Cryptic Crown",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "14% increased Rarity of Items found",
+              "+20% to Chaos Resistance",
+              "+180 to maximum Life"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Runeforged Adherent Cuffs",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+140 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Runeforged Cryptic Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+200 to maximum Life",
+              "35% increased Movement Speed"
+            ],
+            "runes": [
+              "Rune of Acrobatics"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "31% increased Rarity of Items found",
+              "+120 to maximum Life",
+              "+26% to Cold Resistance",
+              "+26% to Lightning Resistance",
+              "35% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "31% increased Rarity of Items found",
+              "+20% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+31% to Fire Resistance",
+              "29% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+120 to maximum Life",
+              "+94 to Spirit",
+              "+31% to Fire Resistance",
+              "+3% to Quality of all Skills",
+              "+3 to Level of all Spell Skills"
+            ],
+            "anoint": [
+              "Paragon"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+140 to maximum Life",
+              "+31% to Fire Resistance",
+              "+31 to Strength",
+              "+187 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "20% of Recovery applied Instantly"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Gargantuan Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Ignite Chance"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Ignite Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Ignite Effect",
+              "Ailment Effect",
+              "Faster Ailments"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

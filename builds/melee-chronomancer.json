@@ -2014,5 +2014,541 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "the-build",
+        "label": "The Build",
+        "phase": "early",
+        "nodes": [
+          517,
+          589,
+          1200,
+          1433,
+          1823,
+          1826,
+          2254,
+          3215,
+          3446,
+          4061,
+          4140,
+          6006,
+          7424,
+          9323,
+          9485,
+          9642,
+          11672,
+          12276,
+          13075,
+          13937,
+          13980,
+          14509,
+          14654,
+          14693,
+          17820,
+          18448,
+          20874,
+          21017,
+          21387,
+          23382,
+          24646,
+          25363,
+          26725,
+          27082,
+          27296,
+          27491,
+          27980,
+          28981,
+          28982,
+          29432,
+          29611,
+          30141,
+          30979,
+          31238,
+          32349,
+          32474,
+          33722,
+          34058,
+          34531,
+          34871,
+          36994,
+          38105,
+          38345,
+          39037,
+          40539,
+          41665,
+          41768,
+          44299,
+          44495,
+          44733,
+          44871,
+          46358,
+          46399,
+          47168,
+          47263,
+          47931,
+          48030,
+          48552,
+          50104,
+          50392,
+          50444,
+          50562,
+          51749,
+          52764,
+          53719,
+          55048,
+          55789,
+          56216,
+          56935,
+          56959,
+          57710,
+          58295,
+          59093,
+          59376,
+          59777,
+          59785,
+          60685,
+          61409,
+          62436,
+          63114,
+          10731,
+          18678,
+          26638,
+          27990,
+          28153,
+          43128,
+          49049,
+          63002
+        ],
+        "weaponSet1": [
+          750,
+          1170,
+          3027,
+          6952,
+          9352,
+          9918,
+          16626,
+          18073,
+          18505,
+          25162,
+          26176,
+          28982,
+          31295,
+          32071,
+          36027,
+          41126,
+          43650,
+          45090,
+          53386,
+          54228,
+          57388,
+          58295,
+          59785,
+          60064,
+          63114,
+          64240,
+          64443,
+          64489
+        ],
+        "weaponSet2": [
+          4328,
+          8540,
+          8569,
+          11672,
+          17672,
+          21208,
+          24165,
+          25557,
+          28229,
+          30061,
+          31908,
+          35896,
+          37991,
+          38732,
+          40345,
+          41029,
+          42290,
+          45230,
+          46034,
+          47177,
+          50485,
+          52254,
+          55420,
+          55668,
+          56336
+        ],
+        "attributeNodes": [
+          1200,
+          1433,
+          1826,
+          3446,
+          4140,
+          9485,
+          11672,
+          14654,
+          18448,
+          20874,
+          21387,
+          23382,
+          27082,
+          27296,
+          28982,
+          29611,
+          30141,
+          30979,
+          31238,
+          32474,
+          33722,
+          34058,
+          39037,
+          41768,
+          44495,
+          44733,
+          46358,
+          47168,
+          47263,
+          47931,
+          48552,
+          50104,
+          53719,
+          56216,
+          56935,
+          57710,
+          58295,
+          59093,
+          59376,
+          59777,
+          59785,
+          60685,
+          63114,
+          4328,
+          8569,
+          17672,
+          24165,
+          25557,
+          35896,
+          38732,
+          41029,
+          46034,
+          47177,
+          55668
+        ],
+        "attributePicks": {
+          "str": 47,
+          "dex": 1,
+          "int": 4
+        },
+        "attributes": {
+          "str": 95,
+          "dex": 55,
+          "int": 65
+        },
+        "gems": [
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Ancestral Call II",
+              "Concentrated Area",
+              "Blazing Critical"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Supercritical",
+              "Rapid Attacks II",
+              "Magnified Area II",
+              "Life Leech III",
+              "Aftershock II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Perfect Strike",
+            "supports": [
+              "Window of Opportunity II",
+              "Close Combat II",
+              "Ancestral Call II",
+              "Rapid Attacks II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Hammer of the Gods",
+            "supports": [
+              "Aftershock II",
+              "Fist of War III",
+              "Rageforged II",
+              "Hourglass",
+              "Zerphi's Infamy"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Boneshatter",
+            "supports": [
+              "Einhar's Beastrite",
+              "Execute II",
+              "Amanamu's Tithe",
+              "Culling Strike II",
+              "Supercritical"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Temporal Chains",
+            "supports": [
+              "Heightened Curse",
+              "Slow Potency",
+              "Atziri's Allure"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Tireless",
+              "Fire Mastery"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Mark of Siphoning II",
+              "Charged Mark",
+              "Mark for Death II",
+              "Eternal Mark"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Fire Exposure"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "War Banner",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Vitality II",
+              "Daresso's Passion"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Temporal Rift",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "The Hammer of Faith",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [],
+            "runes": [
+              "Farrul's Rune of the Hunt",
+              "Saqawal's Rune of the Sky",
+              "Greater Rune of Alacrity"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "The Hammer of Faith",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Rune of Alacrity",
+              "Greater Rune of Alacrity",
+              "Fenumus' Rune of Agony"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Leyline Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "86% increased Energy Shield",
+              "+143 to maximum Mana",
+              "35% reduced Attribute Requirements",
+              "25% increased Critical Spell Damage Bonus",
+              "+32% to Fire Resistance",
+              "16% increased Curse Magnitudes"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Cospri's Will",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+66 to maximum Energy Shield",
+              "96% increased Energy Shield",
+              "+32% to Fire Resistance",
+              "+43% to Cold Resistance",
+              "+42% to Lightning Resistance",
+              "26% increased Energy Shield",
+              "+21 to maximum Life"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+60 to maximum Energy Shield",
+              "128% increased Energy Shield",
+              "+39 to maximum Life",
+              "16% increased Attack Speed",
+              "+35% to Lightning Resistance",
+              "15% increased Rarity of Items found"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Wanderlust",
+            "unique": true,
+            "itemClass": "Boots",
+            "mods": [],
+            "runes": [
+              "Soul Core of Tacati",
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Blackflame",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 16 to 37 Fire damage to Attacks",
+              "+110 to maximum Life",
+              "17% increased Rarity of Items found",
+              "+51% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "Leech 5.23% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Astramentis",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Jack of all Trades"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Soul Tether",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.2 Charges per Second",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Cradle of Blood",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Charms gain 0.1 charges per Second"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Attack Damage",
+              "Mace Damage",
+              "Life Leech",
+              "Stun Buildup"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Heroic Tragedy",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

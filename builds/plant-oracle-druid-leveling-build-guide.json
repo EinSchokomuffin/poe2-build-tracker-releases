@@ -2221,5 +2221,1490 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "cheap",
+        "label": "Cheap",
+        "phase": "early",
+        "source": {
+          "name": "Raxx's 1.0 Plant Oracle Druid Endgame Build Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
+          "author": "Raxxanterax"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          904,
+          1433,
+          1823,
+          2672,
+          3251,
+          3472,
+          4061,
+          4810,
+          4873,
+          5284,
+          5314,
+          6008,
+          6490,
+          6898,
+          7128,
+          7424,
+          7782,
+          8831,
+          8938,
+          9009,
+          10131,
+          10382,
+          10398,
+          11248,
+          11679,
+          11741,
+          12430,
+          12462,
+          12610,
+          12683,
+          12851,
+          13233,
+          13696,
+          14082,
+          14543,
+          15287,
+          15580,
+          15782,
+          15885,
+          16721,
+          16940,
+          17517,
+          17584,
+          17655,
+          20499,
+          20848,
+          21568,
+          21984,
+          25363,
+          26682,
+          27388,
+          27491,
+          27900,
+          28002,
+          28087,
+          28267,
+          28446,
+          28578,
+          29009,
+          29123,
+          29432,
+          29652,
+          30494,
+          30979,
+          31238,
+          32078,
+          32194,
+          32239,
+          32367,
+          32507,
+          32745,
+          34096,
+          34187,
+          34327,
+          34415,
+          34531,
+          35831,
+          36994,
+          37608,
+          38615,
+          39131,
+          40276,
+          41645,
+          44495,
+          44733,
+          44872,
+          45569,
+          46554,
+          46572,
+          46628,
+          46819,
+          48387,
+          48552,
+          48736,
+          48805,
+          49153,
+          49363,
+          49512,
+          49938,
+          50084,
+          50104,
+          50558,
+          52973,
+          52977,
+          54640,
+          55422,
+          55596,
+          57178,
+          57555,
+          58096,
+          58183,
+          59362,
+          60028,
+          60241,
+          61042,
+          61444,
+          61471,
+          61905,
+          61977,
+          62677,
+          64299,
+          378,
+          5571,
+          11335,
+          25092,
+          34313,
+          37782,
+          39659,
+          55135
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          10131,
+          10382,
+          11248,
+          11679,
+          11741,
+          14543,
+          15782,
+          15885,
+          21568,
+          28002,
+          29009,
+          30494,
+          30979,
+          31238,
+          32194,
+          39131,
+          44495,
+          44733,
+          44872,
+          46554,
+          46628,
+          46819,
+          48552,
+          48736,
+          49512,
+          49938,
+          50104,
+          59362,
+          61042,
+          62677
+        ],
+        "attributes": {
+          "str": 30,
+          "dex": 5,
+          "int": 65
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Zenith II",
+              "Accelerated Growth",
+              "Heft",
+              "Physical Mastery",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Rapid Casting II",
+              "Physical Mastery",
+              "Considered Casting",
+              "Concentrated Area",
+              "Heft"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Thunderstorm",
+              "Shock",
+              "Efficiency II",
+              "Boundless Energy II",
+              "Zenith II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Clarity II",
+              "Harmonic Remnants II",
+              "Remnant Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vulnerability",
+            "supports": [
+              "Heightened Curse",
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Druidic Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "43% increased Cast Speed",
+              "Gain 55% of Damage as Extra Lightning Damage",
+              "90% increased Critical Hit Chance for Spells",
+              "88% more Spell Damage",
+              "+5 to Level of all Physical Spell Skills",
+              "53% increased Critical Spell Damage Bonus"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Jiquani's Soul Core of Abundance"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "43% increased Cast Speed",
+              "+5 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacramental Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+24% to Chaos Resistance",
+              "+57 to Spirit",
+              "+41% to Lightning Resistance",
+              "+80 to maximum Energy Shield",
+              "Hits against you have 48% reduced Critical Damage Bonus",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+80 to maximum Energy Shield",
+              "+33 to maximum Mana",
+              "24% increased Energy Shield Recharge Rate",
+              "35% increased Critical Hit Chance",
+              "140% increased Energy Shield"
+            ],
+            "runes": [
+              "Idol of Eeshta",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+180 to maximum Mana",
+              "35% increased Critical Damage Bonus",
+              "35% increased Critical Hit Chance",
+              "+91 to maximum Energy Shield",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Fenumus' Rune of Spinning",
+              "Thane Grannell's Rune of Mastery"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+80 to maximum Energy Shield",
+              "35% increased Movement Speed",
+              "24% increased Energy Shield Recharge Rate",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "45% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+125 to maximum Mana",
+              "28% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Rarity of Items found",
+              "+120 to maximum Life",
+              "+41% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+125 to maximum Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Energy Shield",
+              "28% increased Cast Speed",
+              "39% increased Spell Damage",
+              "35% increased Critical Damage Bonus",
+              "+3 to Level of all Spell Skills",
+              "45% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "Acceleration"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+225 to maximum Life",
+              "+41% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+180 to maximum Mana",
+              "+312 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "17% reduced Charges per use",
+              "20% of Recovery applied Instantly"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Cast Speed",
+              "24% increased Critical Spell Damage Bonus"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "source": {
+          "name": "Raxx's 1.0 Plant Oracle Druid Endgame Build Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
+          "author": "Raxxanterax"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          904,
+          1433,
+          1823,
+          2672,
+          3281,
+          3472,
+          4061,
+          4873,
+          5284,
+          5777,
+          6006,
+          6008,
+          6088,
+          6744,
+          7128,
+          7258,
+          7424,
+          8631,
+          9009,
+          10156,
+          10398,
+          11248,
+          11679,
+          11741,
+          11861,
+          12610,
+          12683,
+          12851,
+          12940,
+          13855,
+          14543,
+          15580,
+          15782,
+          15885,
+          16721,
+          16940,
+          17729,
+          20499,
+          20848,
+          21549,
+          21568,
+          24483,
+          25337,
+          25363,
+          25570,
+          26682,
+          27388,
+          27491,
+          27900,
+          28002,
+          28087,
+          28267,
+          28578,
+          28950,
+          29123,
+          29432,
+          29652,
+          30494,
+          30979,
+          31238,
+          32078,
+          32194,
+          32239,
+          32507,
+          32660,
+          32745,
+          34096,
+          34187,
+          34327,
+          34415,
+          34531,
+          34990,
+          35720,
+          35831,
+          36994,
+          37608,
+          38105,
+          38615,
+          38856,
+          39131,
+          40276,
+          44299,
+          44495,
+          44733,
+          44872,
+          45569,
+          46572,
+          46628,
+          46819,
+          47168,
+          48387,
+          48552,
+          49153,
+          49357,
+          49363,
+          49512,
+          49938,
+          50104,
+          52973,
+          52977,
+          53396,
+          54640,
+          55422,
+          55596,
+          56090,
+          56466,
+          57178,
+          57555,
+          58096,
+          58183,
+          58651,
+          59136,
+          59795,
+          60028,
+          60241,
+          61042,
+          61444,
+          61471,
+          61977,
+          64370,
+          378,
+          5571,
+          11335,
+          25092,
+          34313,
+          37782,
+          39659,
+          55135
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          6744,
+          10156,
+          11248,
+          11679,
+          11741,
+          14543,
+          15782,
+          15885,
+          21568,
+          28002,
+          30494,
+          30979,
+          31238,
+          32194,
+          38856,
+          39131,
+          44495,
+          44733,
+          44872,
+          46628,
+          46819,
+          47168,
+          48552,
+          49357,
+          49512,
+          49938,
+          50104,
+          53396,
+          59795,
+          61042,
+          64370
+        ],
+        "attributes": {
+          "str": 50,
+          "dex": 15,
+          "int": 55
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Corrosion",
+              "Accelerated Growth",
+              "Heft",
+              "Physical Mastery",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Rapid Casting II",
+              "Physical Mastery",
+              "Concentrated Area",
+              "Heft",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Thunderstorm",
+              "Magnified Area II",
+              "Efficiency II",
+              "Boundless Energy II",
+              "Zenith II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Excision",
+              "Rapid Attacks II",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vulnerability",
+            "supports": [
+              "Heightened Curse",
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Screams",
+            "supports": [
+              "Heft",
+              "Brutality II",
+              "Physical Mastery",
+              "Bone Shrapnel"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Align Fate",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Screamcatcher",
+            "unique": true,
+            "itemClass": "Staves",
+            "mods": [],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Jiquani's Soul Core of Abundance"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "43% increased Cast Speed",
+              "+5 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacramental Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+24% to Chaos Resistance",
+              "+41% to Lightning Resistance",
+              "+80 to maximum Energy Shield",
+              "Hits against you have 48% reduced Critical Damage Bonus",
+              "+26 to maximum Energy Shield",
+              "140% increased Energy Shield"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+80 to maximum Energy Shield",
+              "+33 to maximum Mana",
+              "24% increased Energy Shield Recharge Rate",
+              "35% increased Critical Hit Chance",
+              "140% increased Energy Shield"
+            ],
+            "runes": [
+              "Idol of Eeshta",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Dreadfist",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Fenumus' Rune of Spinning"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+80 to maximum Energy Shield",
+              "35% increased Movement Speed",
+              "24% increased Energy Shield Recharge Rate",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "45% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+125 to maximum Mana",
+              "28% increased Cast Speed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Rarity of Items found",
+              "+120 to maximum Life",
+              "+41% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+125 to maximum Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+35 to Spirit",
+              "28% increased Cast Speed",
+              "39% increased Spell Damage",
+              "35% increased Critical Damage Bonus",
+              "+3 to Level of all Spell Skills",
+              "45% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "Touch of the Grave"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+225 to maximum Life",
+              "+41% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+180 to maximum Mana",
+              "+312 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "17% reduced Charges per use",
+              "20% of Recovery applied Instantly"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Cast Speed",
+              "24% increased Critical Spell Damage Bonus"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          },
+          {
+            "name": "Prism of Belief",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "god-tier",
+        "label": "God Tier",
+        "phase": "late",
+        "source": {
+          "name": "Raxx's 1.0 Plant Oracle Druid Endgame Build Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
+          "author": "Raxxanterax"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          904,
+          1433,
+          1823,
+          2254,
+          2672,
+          3472,
+          4061,
+          4748,
+          4873,
+          5501,
+          5777,
+          6008,
+          6356,
+          6898,
+          7128,
+          7424,
+          8616,
+          8631,
+          9009,
+          9642,
+          10398,
+          11248,
+          11428,
+          11679,
+          11741,
+          12610,
+          12683,
+          12851,
+          14543,
+          14666,
+          15114,
+          15580,
+          15618,
+          15782,
+          15885,
+          16721,
+          16940,
+          17729,
+          17973,
+          20499,
+          20848,
+          21568,
+          22290,
+          23436,
+          24483,
+          25363,
+          26300,
+          26682,
+          27388,
+          27491,
+          27900,
+          28002,
+          28267,
+          28578,
+          29123,
+          29197,
+          29432,
+          29502,
+          29652,
+          30494,
+          30979,
+          32078,
+          32194,
+          32239,
+          32507,
+          32660,
+          34096,
+          34187,
+          34327,
+          34415,
+          34531,
+          35831,
+          36302,
+          36994,
+          37608,
+          37629,
+          38615,
+          38856,
+          39131,
+          44733,
+          44872,
+          45569,
+          45923,
+          46628,
+          46819,
+          47307,
+          48305,
+          48387,
+          48821,
+          49153,
+          49357,
+          49363,
+          49512,
+          49938,
+          50084,
+          51184,
+          52319,
+          52973,
+          54640,
+          55422,
+          55596,
+          55933,
+          56090,
+          56466,
+          56640,
+          57555,
+          57710,
+          58096,
+          58651,
+          59136,
+          59256,
+          60028,
+          61042,
+          61444,
+          61471,
+          61977,
+          378,
+          5571,
+          11335,
+          25092,
+          34313,
+          37782,
+          39659,
+          55135
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          8616,
+          11248,
+          11679,
+          11741,
+          14543,
+          15782,
+          15885,
+          21568,
+          28002,
+          30494,
+          30979,
+          32194,
+          37629,
+          38856,
+          39131,
+          44733,
+          44872,
+          45923,
+          46628,
+          46819,
+          48305,
+          49357,
+          49512,
+          49938,
+          52319,
+          55933,
+          57710,
+          61042
+        ],
+        "attributes": {
+          "str": 30,
+          "dex": 20,
+          "int": 50
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Uul-Netol's Embrace",
+              "Accelerated Growth",
+              "Heft",
+              "Physical Mastery",
+              "Dialla's Desire"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Accelerated Growth",
+              "Physical Mastery",
+              "Concentrated Area",
+              "Heft",
+              "Exploit Weakness"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Bone Cage",
+              "Astral Projection",
+              "Efficiency II",
+              "Boundless Energy II",
+              "Zenith II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ravenous Swarm",
+            "supports": [
+              "Excision",
+              "Rapid Attacks II",
+              "Culling Strike II",
+              "Rage III",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Align Fate",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "43% increased Cast Speed",
+              "Gain 55% of Damage as Extra Lightning Damage",
+              "90% increased Critical Hit Chance for Spells",
+              "88% more Spell Damage",
+              "+5 to Level of all Physical Spell Skills",
+              "25% chance to gain Nature's Archon when your Plants Overgrow"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Jiquani's Soul Core of Abundance"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "43% increased Cast Speed",
+              "+5 to Level of all Spell Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacramental Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+57 to Spirit",
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+80 to maximum Energy Shield",
+              "101% increased Energy Shield",
+              "+13% to Fire and Chaos Resistances"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "31% increased Rarity of Items found",
+              "+80 to maximum Energy Shield",
+              "24% increased Energy Shield Recharge Rate",
+              "35% increased Critical Hit Chance",
+              "101% increased Energy Shield"
+            ],
+            "runes": [
+              "Idol of Eeshta",
+              "Raven Touched Shard"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Dreadfist",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Fenumus' Rune of Spinning",
+              "Kurgals Gaze"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "+80 to maximum Energy Shield",
+              "35% increased Movement Speed",
+              "101% increased Energy Shield",
+              "+13% to Fire and Chaos Resistances"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase",
+              "Perfect Resolve Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "16% increased Rarity of Items found",
+              "+41% to Lightning Resistance",
+              "28% increased Cast Speed",
+              "39% increased Spell Damage",
+              "60% increased Critical Hit Chance for Spells",
+              "23% increased Mana Cost Efficiency of Spells"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "16% increased Rarity of Items found",
+              "+41% to Fire Resistance",
+              "28% increased Cast Speed",
+              "39% increased Spell Damage",
+              "60% increased Critical Hit Chance for Spells",
+              "23% increased Mana Cost Efficiency of Spells"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "16% increased Rarity of Items found",
+              "28% increased Cast Speed",
+              "39% increased Spell Damage",
+              "+3 to Level of all Spell Skills",
+              "35% increased Critical Hit Chance",
+              "45% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "Dominion"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "17% reduced Charges per use",
+              "20% of Recovery applied Instantly"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Cast Speed",
+              "24% increased Critical Spell Damage Bonus"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Spell Damage",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Cast Speed"
+            ]
+          },
+          {
+            "name": "Voices",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Prism of Belief",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Plant Damage",
+              "Spell Damage",
+              "Cast Speed",
+              "Critical Damage"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2137,5 +2137,832 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame-t15-maps",
+        "label": "Endgame T15 Maps",
+        "phase": "early",
+        "nodes": [
+          479,
+          1143,
+          3348,
+          4140,
+          6100,
+          6222,
+          6735,
+          6872,
+          6898,
+          8553,
+          9037,
+          9328,
+          11741,
+          13233,
+          13293,
+          13693,
+          14432,
+          14654,
+          16506,
+          17260,
+          17517,
+          18441,
+          18448,
+          18465,
+          19236,
+          19563,
+          19873,
+          20289,
+          21017,
+          26104,
+          27611,
+          27860,
+          28002,
+          28223,
+          28770,
+          28892,
+          28950,
+          29126,
+          29611,
+          30457,
+          30494,
+          30546,
+          30704,
+          32194,
+          32353,
+          32474,
+          33562,
+          33722,
+          33939,
+          34181,
+          34308,
+          35417,
+          36100,
+          36478,
+          36602,
+          37187,
+          37290,
+          37415,
+          37509,
+          39131,
+          39540,
+          41665,
+          41935,
+          42452,
+          43014,
+          43941,
+          47263,
+          47931,
+          48314,
+          49938,
+          50084,
+          50558,
+          50562,
+          51328,
+          51743,
+          55789,
+          55897,
+          55925,
+          57242,
+          57273,
+          57617,
+          58170,
+          58295,
+          58496,
+          59039,
+          60068,
+          60274,
+          61067,
+          61393,
+          61896,
+          61942,
+          62034,
+          63085,
+          63209,
+          65189,
+          5571,
+          11335,
+          25092,
+          34313
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          4140,
+          11741,
+          14654,
+          18448,
+          28002,
+          29611,
+          30494,
+          32194,
+          32474,
+          33722,
+          39131,
+          47263,
+          47931,
+          49938,
+          58295
+        ],
+        "attributes": {
+          "str": 65,
+          "dex": 35,
+          "int": 60
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Magnified Area II",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Rage III",
+              "Crescendo II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Freeze",
+              "Close Combat II",
+              "Bhatair's Vengeance"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Execute II",
+              "Fist of War II",
+              "Freezing Mark",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Arctic Howl",
+            "supports": [
+              "Deep Freeze",
+              "Ice Bite II",
+              "Raging Cry",
+              "Brittle Armour"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Execute II",
+              "Heavy Swing",
+              "Close Combat II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Deadly Herald",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Prolonged Duration II",
+              "Cold Attunement",
+              "Cooldown Recovery II",
+              "Second Wind III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "170% increased Physical Damage",
+              "26% increased Attack Speed",
+              "Adds 34 to 58 Physical Damage",
+              "209% increased Cold Damage",
+              "+5 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Stoic Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "61% increased Spirit"
+            ],
+            "runes": [
+              "Primate Idol",
+              "Primate Idol",
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Seastorm Mantle",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+24% to Chaos Resistance",
+              "+225 to maximum Life",
+              "101% increased Armour",
+              "101% increased Armour and Energy Shield"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Archon Crown",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+41% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "101% increased Armour and Energy Shield"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Adherent Cuffs",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "+41% to Cold Resistance",
+              "+41% to Lightning Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "Adds 21 to 32 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Adherent Leggings",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+6% to Lightning Resistance",
+              "Adds 2 to 4 Physical Damage to Attacks",
+              "+5 to Strength",
+              "+5 to Intelligence",
+              "Adds 3 to 5 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "(2–3)% increased Attack Speed",
+              "+3% to all Elemental Resistances",
+              "Adds 2 to 4 Physical Damage to Attacks",
+              "+5 to Dexterity",
+              "+5 to Intelligence",
+              "Adds 3 to 5 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3% to all Elemental Resistances",
+              "3% increased maximum Life",
+              "+4 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ornate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "15% increased Armour and Energy Shield"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "recoup",
+        "label": "Recoup",
+        "phase": "late",
+        "source": {
+          "name": "Lunar Assault Werewolf Oracle",
+          "url": "https://maxroll.gg/poe2/build-guides/lunar-assault-werewolf-oracle-build-guide",
+          "author": "zenm"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          1200,
+          1878,
+          4091,
+          4140,
+          5777,
+          6006,
+          6100,
+          10452,
+          10635,
+          11464,
+          11741,
+          12777,
+          13855,
+          14328,
+          14654,
+          18101,
+          18441,
+          18448,
+          18959,
+          19236,
+          20115,
+          20558,
+          20874,
+          20963,
+          21017,
+          21568,
+          22616,
+          23382,
+          27405,
+          28002,
+          28223,
+          28892,
+          28950,
+          30141,
+          30258,
+          30494,
+          30781,
+          31238,
+          31724,
+          32128,
+          32194,
+          32597,
+          33722,
+          34181,
+          35966,
+          37290,
+          37888,
+          38105,
+          38368,
+          38535,
+          38707,
+          38835,
+          38856,
+          39131,
+          39710,
+          40105,
+          41105,
+          41665,
+          44299,
+          44495,
+          44951,
+          45202,
+          45422,
+          46358,
+          47168,
+          47263,
+          47931,
+          48552,
+          49357,
+          49734,
+          49938,
+          50104,
+          50216,
+          50423,
+          50558,
+          50626,
+          51052,
+          51105,
+          51183,
+          51749,
+          51821,
+          54288,
+          54937,
+          55789,
+          55925,
+          57379,
+          58295,
+          58651,
+          59039,
+          59093,
+          59413,
+          59438,
+          59442,
+          59785,
+          60068,
+          61615,
+          62034,
+          63469,
+          63772,
+          378,
+          5571,
+          11335,
+          25092,
+          32905,
+          34313,
+          47190,
+          55135
+        ],
+        "weaponSet1": [
+          750,
+          2344,
+          6898,
+          6952,
+          7128,
+          13233,
+          15580,
+          17517,
+          17655,
+          18465,
+          25162,
+          26104,
+          30546,
+          39540,
+          49153,
+          50562,
+          61471,
+          61977,
+          64299,
+          64489
+        ],
+        "weaponSet2": [
+          8982,
+          14952,
+          17468,
+          19162,
+          21809,
+          21985,
+          25429,
+          31419,
+          31554,
+          35787,
+          38103,
+          41838,
+          42813,
+          44452,
+          48925,
+          49929,
+          53405,
+          61811
+        ],
+        "attributeNodes": [
+          1200,
+          4140,
+          11741,
+          14654,
+          18448,
+          20115,
+          20874,
+          21568,
+          22616,
+          23382,
+          28002,
+          30141,
+          30494,
+          31238,
+          32194,
+          33722,
+          38707,
+          38856,
+          39131,
+          39710,
+          44495,
+          46358,
+          47168,
+          47263,
+          47931,
+          48552,
+          49357,
+          49734,
+          49938,
+          50104,
+          50423,
+          51052,
+          51821,
+          58295,
+          59093,
+          59785,
+          17468,
+          53405
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Shred",
+            "supports": [
+              "Rapid Attacks II",
+              "Supercritical",
+              "Close Combat II",
+              "Rage III",
+              "Crescendo II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Supercritical",
+              "Bhatair's Vengeance",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Eternal Mark",
+              "Blazing Critical",
+              "Freezing Mark",
+              "Mark of Siphoning II",
+              "Ice Bite II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Arctic Howl",
+            "supports": [
+              "Deep Freeze",
+              "Ice Bite II",
+              "Tireless",
+              "Raging Cry"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cross Slash",
+            "supports": [
+              "Close Combat II",
+              "Supercritical",
+              "Culmination II",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lunar Blessing",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Elemental Confluence",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Frozen Spite"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Cannibalism I",
+              "Vitality I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rend",
+            "supports": [
+              "Innervate",
+              "Blazing Critical",
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Fungal Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 24 to 40 Physical Damage",
+              "169% increased Physical Damage",
+              "Gain 26% of Damage as Extra Physical Damage",
+              "14% increased Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Fungal Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "150% increased Physical Damage",
+              "28% increased Attack Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacrosanctum",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Fox Idol"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Cryptic Crown",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "79% increased Armour and Energy Shield",
+              "+102 to Armour",
+              "+29 to maximum Energy Shield",
+              "+39% of Armour also applies to Elemental Damage",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sine Aequo",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "77% increased Energy Shield",
+              "+49 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "60% increased effect of Socketed Augment Items",
+              "+38% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "+352 to Accuracy Rating",
+              "Leech 7.9% of Physical Attack Damage as Life",
+              "+32% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 16 to 27 Fire damage to Attacks",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+35% to Cold Resistance",
+              "+44% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+39% to Fire Resistance",
+              "21% of Damage taken Recouped as Life",
+              "+46 to Spirit",
+              "27% increased Global Armour, Evasion and Energy Shield"
+            ],
+            "anoint": [
+              "Pliable Flesh"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+179 to maximum Life",
+              "+140 to Armour",
+              "+40% to Cold Resistance",
+              "+40% to Fire Resistance",
+              "+40% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Blood of the Warrior",
+            "unique": true,
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

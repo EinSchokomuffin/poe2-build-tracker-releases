@@ -2297,5 +2297,493 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-maps",
+        "label": "Early Maps",
+        "phase": "early",
+        "note": "Weitere Skills des Guides, die die Gem-Daten nicht kennen: Mirage Archer.",
+        "nodes": [
+          244,
+          3717,
+          3985,
+          4364,
+          4844,
+          5295,
+          5704,
+          5961,
+          6660,
+          7062,
+          7526,
+          7741,
+          9020,
+          9275,
+          10909,
+          11153,
+          11315,
+          11825,
+          12120,
+          12337,
+          12611,
+          16489,
+          16680,
+          17077,
+          17854,
+          17955,
+          18923,
+          19337,
+          19998,
+          20831,
+          21280,
+          21495,
+          21572,
+          23702,
+          23736,
+          23788,
+          24922,
+          25055,
+          25619,
+          25700,
+          26068,
+          27500,
+          28050,
+          28061,
+          28556,
+          29843,
+          30372,
+          30905,
+          31345,
+          31433,
+          31683,
+          32155,
+          33053,
+          33887,
+          34201,
+          35878,
+          35901,
+          35987,
+          36341,
+          36576,
+          37220,
+          37389,
+          37767,
+          39050,
+          41096,
+          41171,
+          41580,
+          42065,
+          42177,
+          42500,
+          42794,
+          43044,
+          43183,
+          43562,
+          44430,
+          44566,
+          44605,
+          46402,
+          48137,
+          48401,
+          48585,
+          48846,
+          49231,
+          50795,
+          50884,
+          51048,
+          51336,
+          51463,
+          51606,
+          52354,
+          53965,
+          54127,
+          54675,
+          54984,
+          55400,
+          55802,
+          56325,
+          58013,
+          58814,
+          59653,
+          59881,
+          59915,
+          61976,
+          62166,
+          62464,
+          63445,
+          63731,
+          63888,
+          64140,
+          6935,
+          20830,
+          34501,
+          37078,
+          38601,
+          43131,
+          61897,
+          61973
+        ],
+        "weaponSet1": [
+          17077,
+          23360,
+          36114,
+          53566,
+          59653,
+          61106
+        ],
+        "weaponSet2": [
+          32301,
+          44932,
+          50277,
+          50701,
+          54984
+        ],
+        "attributeNodes": [
+          7526,
+          7741,
+          10909,
+          11825,
+          16489,
+          18923,
+          21280,
+          24922,
+          27500,
+          28050,
+          28556,
+          34201,
+          35901,
+          42500,
+          43044,
+          48401,
+          51048,
+          54984,
+          55802,
+          58814,
+          59881,
+          61976,
+          63888
+        ],
+        "attributePicks": {
+          "str": 12,
+          "dex": 6,
+          "int": 5
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 50,
+          "int": 40
+        },
+        "gems": [
+          {
+            "skill": "Galvanic Rounds",
+            "supports": [
+              "Elemental Armament II",
+              "Fresh Clip",
+              "Fork",
+              "Lightning Attunement",
+              "Efficiency II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Rapid Attacks II",
+              "Electrocute",
+              "Efficiency II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Prolonged Duration II",
+              "Eternal Mark",
+              "Charged Mark",
+              "Mark of Siphoning II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Emergency Reload",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Life Drain",
+              "Soul Drain",
+              "Living Lightning II",
+              "Elemental Armament II",
+              "Magnified Area II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Sorcery Ward",
+            "supports": [
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 67 to 102 Cold Damage",
+              "Adds 7 to 197 Lightning Damage",
+              "12% increased Attack Speed",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Greater Glacial Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 67 to 102 Cold Damage",
+              "Adds 7 to 197 Lightning Damage",
+              "12% increased Attack Speed",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Greater Glacial Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Corsair Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+132 to Evasion Rating",
+              "67% increased Evasion Rating",
+              "+60 to Spirit",
+              "+26 to Dexterity",
+              "+32% to Fire Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+172 to Evasion Rating",
+              "91% increased Evasion Rating",
+              "16% increased Rarity of Items found",
+              "+37% to Cold Resistance",
+              "+38% to Lightning Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Leopold's Applause",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Greater Robust Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "89% increased Evasion Rating",
+              "16% increased Rarity of Items found",
+              "+29 to Dexterity",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 2 to 45 Lightning damage to Attacks",
+              "+32 to Strength",
+              "+16% to all Elemental Resistances",
+              "+36% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 23 Cold damage to Attacks",
+              "Adds 2 to 45 Lightning damage to Attacks",
+              "+16% to all Elemental Resistances",
+              "+36% to Cold Resistance",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+40 to Spirit",
+              "+2 to Level of all Projectile Skills",
+              "+23 to all Attributes"
+            ],
+            "anoint": [
+              "Battle Trance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Darkness Enthroned",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "49% increased Amount Recovered",
+              "34% increased Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "26% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "23% increased Duration",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration",
+              "28% Chance to gain a Charge when you kill an enemy"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Lightning Penetration",
+              "Crossbow Reload Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "20% increased Evasion Rating",
+              "Attack Damage",
+              "Attack Speed",
+              "Crossbow Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

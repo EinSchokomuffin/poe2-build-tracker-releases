@@ -3042,5 +3042,1324 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-endgame-l80",
+        "label": "Early Endgame (~L80)",
+        "phase": "early",
+        "nodes": [
+          372,
+          3936,
+          4128,
+          4442,
+          4527,
+          5686,
+          5710,
+          6529,
+          7721,
+          8600,
+          9638,
+          10048,
+          10100,
+          10774,
+          14540,
+          14655,
+          16347,
+          16725,
+          16845,
+          17029,
+          19011,
+          19820,
+          21286,
+          22975,
+          23307,
+          24912,
+          25315,
+          25591,
+          26568,
+          26798,
+          27373,
+          27439,
+          27726,
+          27860,
+          28304,
+          28892,
+          31903,
+          32416,
+          33556,
+          34090,
+          35863,
+          37084,
+          37258,
+          37276,
+          37290,
+          38345,
+          38876,
+          39083,
+          40539,
+          43164,
+          45363,
+          45992,
+          46325,
+          47263,
+          50444,
+          51732,
+          52298,
+          52373,
+          52556,
+          53405,
+          54811,
+          55473,
+          55925,
+          56959,
+          57703,
+          58528,
+          58815,
+          59886,
+          59945,
+          60068,
+          61490,
+          62034,
+          63114,
+          64284,
+          64870,
+          32534,
+          3762,
+          19424,
+          27418,
+          30115,
+          35453,
+          38014,
+          42275,
+          60634
+        ],
+        "weaponSet1": [
+          1087,
+          5642,
+          6923,
+          10474,
+          16626,
+          18073,
+          18505,
+          19674,
+          26092,
+          30123,
+          34210,
+          35921,
+          36027,
+          41493,
+          45090,
+          46674,
+          52392,
+          53089,
+          53443,
+          53785,
+          59767,
+          64443,
+          64807,
+          64939
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          9187,
+          17999,
+          21387,
+          21762,
+          27296,
+          28564,
+          28613,
+          29762,
+          35876,
+          37226,
+          38130,
+          38707,
+          39598,
+          40328,
+          42026,
+          47429,
+          51561,
+          53194,
+          53719,
+          54923,
+          59777,
+          63813
+        ],
+        "attributeNodes": [
+          4527,
+          8600,
+          10100,
+          16725,
+          16845,
+          22975,
+          23307,
+          27373,
+          27439,
+          28304,
+          31903,
+          37258,
+          38876,
+          47263,
+          52298,
+          53405,
+          54811,
+          57703,
+          59945,
+          61490,
+          63114,
+          21387,
+          21762,
+          27296,
+          38707,
+          51561,
+          53719,
+          59777
+        ],
+        "attributes": {
+          "str": 65,
+          "dex": 25,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Infernal Empowerment",
+              "Enraged Warcry I",
+              "Corrupting Cry II",
+              "Efficiency II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Prolonged Duration II",
+              "Elemental Focus",
+              "Concentrated Area"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Bhatair's Vengeance",
+              "Freeze",
+              "Prolonged Duration II",
+              "Embitter"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Rapid Attacks II",
+              "Mark of Siphoning II",
+              "Cooldown Recovery II",
+              "Efficiency II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II",
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Wildwood Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "11% increased Attack Speed",
+              "85% increased Physical Damage",
+              "Adds 13 to 23 Physical Damage",
+              "+3 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Amor Mandragora",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+31% to Lightning Resistance",
+              "6.1 Life Regeneration per second",
+              "80% increased Armour"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Paragon Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+21% to Cold Resistance",
+              "+26% to Lightning Resistance",
+              "+69 to Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ornate Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+80 to maximum Life",
+              "Adds 1 to 20 Lightning Damage",
+              "+26% to Cold Resistance",
+              "+21 to Strength"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Ornate Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+80 to maximum Life",
+              "+31% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+80 to maximum Life",
+              "+26% to Lightning Resistance",
+              "Adds 6 to 11 Physical Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+80 to maximum Life",
+              "+26% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+80 to maximum Life",
+              "+21% to Fire Resistance",
+              "+21 to Intelligence"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+8% to Chaos Resistance",
+              "+120 to maximum Life",
+              "+21% to Fire Resistance",
+              "+108 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Staunching Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "pure-armour-endgame",
+        "label": "Pure Armour Endgame",
+        "phase": "mid",
+        "nodes": [
+          372,
+          1466,
+          2864,
+          3936,
+          3980,
+          4128,
+          4442,
+          4527,
+          5686,
+          5710,
+          6529,
+          6839,
+          7721,
+          8600,
+          9638,
+          10048,
+          10100,
+          10774,
+          13279,
+          14540,
+          14655,
+          16347,
+          16725,
+          16845,
+          17029,
+          17138,
+          19011,
+          19820,
+          21286,
+          22975,
+          23307,
+          24912,
+          25315,
+          25591,
+          26568,
+          26798,
+          27373,
+          27439,
+          27726,
+          27860,
+          28304,
+          28892,
+          29997,
+          30636,
+          31903,
+          32416,
+          32564,
+          34090,
+          35863,
+          37084,
+          37258,
+          37276,
+          37290,
+          37519,
+          37612,
+          38345,
+          38876,
+          39083,
+          39347,
+          39581,
+          40415,
+          40539,
+          45363,
+          45992,
+          46325,
+          47263,
+          48014,
+          50444,
+          51732,
+          51903,
+          52298,
+          52373,
+          52556,
+          53308,
+          53405,
+          54811,
+          55058,
+          55131,
+          55925,
+          56959,
+          57292,
+          57703,
+          58528,
+          58815,
+          59886,
+          59945,
+          60068,
+          61490,
+          62034,
+          63114,
+          63790,
+          64284,
+          64870,
+          3762,
+          19424,
+          27418,
+          30115,
+          32534,
+          35453,
+          38014,
+          42275,
+          60634
+        ],
+        "weaponSet1": [
+          1087,
+          5642,
+          6923,
+          10474,
+          16626,
+          18073,
+          18505,
+          19674,
+          26092,
+          30123,
+          34210,
+          35921,
+          36027,
+          41493,
+          45090,
+          46674,
+          52392,
+          53089,
+          53443,
+          53785,
+          59767,
+          64443,
+          64807,
+          64939
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          9187,
+          17999,
+          21387,
+          21762,
+          27296,
+          28564,
+          28613,
+          29762,
+          35876,
+          37226,
+          38130,
+          38707,
+          39598,
+          40328,
+          42026,
+          47429,
+          51561,
+          53194,
+          53719,
+          54923,
+          59777,
+          63813
+        ],
+        "attributeNodes": [
+          2864,
+          4527,
+          8600,
+          10100,
+          13279,
+          16725,
+          16845,
+          22975,
+          23307,
+          27373,
+          27439,
+          28304,
+          31903,
+          37258,
+          37612,
+          38876,
+          47263,
+          52298,
+          53405,
+          54811,
+          57703,
+          59945,
+          61490,
+          63114,
+          21387,
+          21762,
+          27296,
+          38707,
+          51561,
+          53719,
+          59777
+        ],
+        "attributes": {
+          "str": 70,
+          "dex": 25,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Furious Slam",
+            "supports": [
+              "Aftershock II",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Fist of War III",
+              "Vorana's Siege"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Infernal Empowerment",
+              "Efficiency II",
+              "Enraged Warcry I",
+              "Corrupting Cry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Prolonged Duration II",
+              "Elemental Focus",
+              "Concentrated Area",
+              "Execute II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Cold Attunement",
+              "Embitter",
+              "Prolonged Duration II",
+              "Bhatair's Vengeance",
+              "Freeze"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Holy Descent",
+              "Rapid Attacks II",
+              "Efficiency II",
+              "Cooldown Recovery II",
+              "Mark of Siphoning II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 67 to 102 Fire Damage",
+              "135% increased Physical Damage",
+              "12% increased Attack Speed",
+              "Adds 21 to 36 Physical Damage",
+              "Companions have 12% increased Attack Speed",
+              "+5 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Amor Mandragora",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+200 to maximum Life",
+              "+36% to Cold Resistance",
+              "+38% of Armour also applies to Elemental Damage",
+              "+249 to Armour",
+              "92% increased Armour"
+            ],
+            "runes": [
+              "Soul Core of Tacati",
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+140 to maximum Life",
+              "+36% to Cold Resistance",
+              "+38% of Armour also applies to Elemental Damage",
+              "80% increased Armour"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Fire Resistance",
+              "80% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Fire Resistance",
+              "+38% of Armour also applies to Elemental Damage",
+              "30% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+100 to maximum Life",
+              "+36% to Fire Resistance",
+              "+28 to Intelligence",
+              "Leech 6% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+100 to maximum Life",
+              "+36% to Lightning Resistance",
+              "Adds 7 to 14 Physical Damage to Attacks",
+              "+28 to Strength",
+              "Leech 7% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Cold Resistance",
+              "39% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Acceleration"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+140 to maximum Life",
+              "+31% to Cold Resistance",
+              "+36% to Lightning Resistance",
+              "+31 to Strength",
+              "+268 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "51% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Charms gain 0.1 charges per Second"
+            ]
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "lightning-coil-endgame",
+        "label": "Lightning Coil Endgame",
+        "phase": "late",
+        "nodes": [
+          372,
+          1466,
+          2864,
+          3936,
+          3980,
+          4128,
+          4442,
+          4527,
+          5686,
+          5710,
+          6839,
+          8600,
+          9638,
+          10048,
+          10100,
+          10774,
+          13279,
+          14540,
+          14655,
+          16347,
+          16725,
+          16845,
+          17029,
+          17138,
+          19011,
+          19820,
+          21286,
+          22975,
+          23307,
+          24912,
+          25315,
+          25591,
+          26532,
+          26568,
+          26798,
+          27373,
+          27439,
+          27860,
+          28304,
+          28892,
+          29997,
+          30636,
+          31903,
+          32564,
+          34090,
+          35863,
+          37084,
+          37258,
+          37276,
+          37290,
+          37519,
+          37612,
+          38345,
+          38876,
+          39083,
+          39347,
+          39581,
+          40415,
+          40539,
+          41657,
+          45363,
+          45992,
+          46023,
+          46325,
+          47263,
+          48014,
+          50444,
+          51732,
+          51903,
+          52298,
+          52373,
+          52556,
+          53308,
+          53405,
+          54283,
+          54811,
+          55058,
+          55131,
+          55925,
+          56959,
+          57292,
+          57703,
+          58528,
+          58815,
+          59886,
+          59945,
+          60068,
+          61490,
+          62034,
+          63114,
+          63790,
+          64284,
+          64870,
+          3762,
+          19424,
+          27418,
+          30115,
+          32534,
+          35453,
+          38014,
+          42275,
+          60634
+        ],
+        "weaponSet1": [
+          1087,
+          5642,
+          6923,
+          10474,
+          16626,
+          18073,
+          18505,
+          19674,
+          26092,
+          30123,
+          34210,
+          35921,
+          36027,
+          41493,
+          45090,
+          46674,
+          52392,
+          53089,
+          53443,
+          53785,
+          59767,
+          64443,
+          64807,
+          64939
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          9187,
+          17999,
+          21387,
+          21762,
+          27296,
+          28564,
+          28613,
+          29762,
+          35876,
+          37226,
+          38130,
+          38707,
+          39598,
+          40328,
+          42026,
+          47429,
+          51561,
+          53194,
+          53719,
+          54923,
+          59777,
+          63813
+        ],
+        "attributeNodes": [
+          2864,
+          4527,
+          8600,
+          10100,
+          13279,
+          16725,
+          16845,
+          22975,
+          23307,
+          27373,
+          27439,
+          28304,
+          31903,
+          37258,
+          37612,
+          38876,
+          47263,
+          52298,
+          53405,
+          54811,
+          57703,
+          59945,
+          61490,
+          63114,
+          21387,
+          21762,
+          27296,
+          38707,
+          51561,
+          53719,
+          59777
+        ],
+        "attributes": {
+          "str": 70,
+          "dex": 25,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Furious Slam",
+            "supports": [
+              "Aftershock II",
+              "Rapid Attacks II",
+              "Close Combat II",
+              "Fist of War III",
+              "Vorana's Siege"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Infernal Empowerment",
+              "Efficiency II",
+              "Enraged Warcry I",
+              "Corrupting Cry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Elemental Armament II",
+              "Prolonged Duration II",
+              "Elemental Focus",
+              "Concentrated Area",
+              "Execute II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Lunar Assault",
+            "supports": [
+              "Cold Attunement",
+              "Embitter",
+              "Prolonged Duration II",
+              "Bhatair's Vengeance",
+              "Freeze"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Holy Descent",
+              "Rapid Attacks II",
+              "Cooldown Recovery II",
+              "Efficiency II",
+              "Mark of Siphoning II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Overwhelming Presence",
+            "supports": [],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Maji Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "Adds 67 to 102 Fire Damage",
+              "135% increased Physical Damage",
+              "12% increased Attack Speed",
+              "Adds 21 to 36 Physical Damage",
+              "Companions have 12% increased Attack Speed",
+              "+5 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Amor Mandragora",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Lightning Coil",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Glacial Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Imperial Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+140 to maximum Life",
+              "+36% to Cold Resistance",
+              "+38% of Armour also applies to Elemental Damage",
+              "80% increased Armour"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Fire Resistance",
+              "80% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Tasalian Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Fire Resistance",
+              "+36% to Lightning Resistance",
+              "30% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "12% increased Rarity of Items found",
+              "+100 to maximum Life",
+              "+36% to Fire Resistance",
+              "+28 to Dexterity",
+              "Leech 6% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+100 to maximum Life",
+              "+36% to Lightning Resistance",
+              "Adds 7 to 14 Physical Damage to Attacks",
+              "+28 to Intelligence",
+              "Leech 7% of Physical Attack Damage as Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+120 to maximum Life",
+              "+36% to Cold Resistance",
+              "39% increased Armour",
+              "+2 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Acceleration"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ornate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+140 to maximum Life",
+              "+31% to Cold Resistance",
+              "+36% to Lightning Resistance",
+              "+28 to Strength",
+              "+268 to Armour",
+              "Charms gain 0.1 charges per Second"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "51% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Valako's Roar",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Charms gain 0.1 charges per Second"
+            ]
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

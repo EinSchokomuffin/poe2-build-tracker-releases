@@ -2077,5 +2077,1565 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-waystones",
+        "label": "Early Waystones",
+        "phase": "early",
+        "source": {
+          "name": "1.0 Shield Wall + Avatar of Fire Smith of Kitava Build",
+          "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd",
+          "author": "LexD"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          1200,
+          1207,
+          2864,
+          3446,
+          3936,
+          7341,
+          9163,
+          9638,
+          10362,
+          10500,
+          11066,
+          13241,
+          13279,
+          13397,
+          14205,
+          15182,
+          16347,
+          16620,
+          16725,
+          18073,
+          18505,
+          18684,
+          19598,
+          20350,
+          20874,
+          21161,
+          21387,
+          21762,
+          22928,
+          24880,
+          25753,
+          25990,
+          26663,
+          26798,
+          27082,
+          27108,
+          27296,
+          27373,
+          28304,
+          28542,
+          30141,
+          31903,
+          32564,
+          32932,
+          35265,
+          36027,
+          36629,
+          37258,
+          37276,
+          37519,
+          37612,
+          38323,
+          38501,
+          39083,
+          43174,
+          43461,
+          44765,
+          44952,
+          45090,
+          45196,
+          45751,
+          47006,
+          48670,
+          51299,
+          51561,
+          51749,
+          51921,
+          52373,
+          52556,
+          53405,
+          53719,
+          54282,
+          54818,
+          55131,
+          56342,
+          56608,
+          58088,
+          59777,
+          59785,
+          62498,
+          62640,
+          63114,
+          8525,
+          9988,
+          9997,
+          14960,
+          25438,
+          57959,
+          60913
+        ],
+        "weaponSet1": [
+          11275,
+          13856,
+          15522,
+          17348,
+          18073,
+          18496,
+          24630,
+          27296,
+          31903,
+          36325,
+          39884,
+          44487,
+          45137,
+          49952,
+          52746,
+          54148,
+          54282,
+          62310
+        ],
+        "weaponSet2": [
+          1169,
+          3988,
+          12418,
+          13482,
+          15892,
+          17999,
+          21387,
+          26437,
+          30136,
+          31373,
+          42026,
+          42111,
+          50561,
+          51129,
+          51561,
+          63813
+        ],
+        "attributeNodes": [
+          1200,
+          1207,
+          2864,
+          3446,
+          13241,
+          13279,
+          13397,
+          15182,
+          16725,
+          20874,
+          21387,
+          21762,
+          22928,
+          27082,
+          27296,
+          27373,
+          28304,
+          30141,
+          31903,
+          35265,
+          36629,
+          37258,
+          37612,
+          38323,
+          48670,
+          51299,
+          51561,
+          51921,
+          53405,
+          53719,
+          54282,
+          54818,
+          56608,
+          59777,
+          59785,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 31,
+          "dex": 1,
+          "int": 1
+        },
+        "attributes": {
+          "str": 65,
+          "dex": 35,
+          "int": 15
+        },
+        "gems": [
+          {
+            "skill": "Shield Wall",
+            "supports": [
+              "Ignite III",
+              "Fire Attunement",
+              "Elemental Armament II",
+              "Close Combat II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Intimidate",
+            "supports": [
+              "Magnified Area II",
+              "Cooldown Recovery II",
+              "Enraged Warcry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Wildfire",
+              "Magnified Area II",
+              "Ignite III"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Resonating Shield",
+            "supports": [
+              "Armour Demolisher II",
+              "Rage III",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Break Endurance (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Tireless",
+              "Raging Cry"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Magma Barrier",
+            "supports": [
+              "Cooldown Recovery II",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Vitality II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Fire Attunement",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Precision II"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Torment Club",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "79% increased Elemental Damage with Attacks",
+              "+3 to Level of all Melee Skills",
+              "Causes 50% increased Stun Buildup",
+              "23% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Royal Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+206 to Armour",
+              "110% increased Armour",
+              "30% reduced Attribute Requirements",
+              "5% additional Physical Damage Reduction",
+              "+25% to Lightning Resistance",
+              "+35 to Stun Threshold"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Body Rune",
+              "Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Sentinel Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+166 to Armour",
+              "26% increased Armour",
+              "+316 to Accuracy Rating",
+              "+20 to maximum Life",
+              "+37% to Fire Resistance",
+              "+21% to Chaos Resistance",
+              "15.4 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Detailed Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+125 to Armour",
+              "Adds 2 to 3 Physical Damage to Attacks",
+              "13% increased Attack Speed",
+              "+82 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "7% increased Armour",
+              "+155 to maximum Life",
+              "+25 to Strength",
+              "+23% to Chaos Resistance",
+              "+180 to Stun Threshold"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Fire Damage",
+              "+443 to Accuracy Rating",
+              "+102 to maximum Mana",
+              "+18 to Dexterity",
+              "+31% to Fire Resistance",
+              "+16% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "26% increased Fire Damage",
+              "+56 to Accuracy Rating",
+              "+23 to Evasion Rating",
+              "+16 to Dexterity",
+              "+21% to Chaos Resistance",
+              "Gain 23 Mana per enemy killed"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+120 to Accuracy Rating",
+              "27% increased Armour",
+              "+40 to Spirit",
+              "19% increased Critical Damage Bonus",
+              "+31% to Fire Resistance",
+              "31% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Molten Tenet",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "Gain 10% of Physical Damage as Extra Fire Damage",
+              "+19 to Strength",
+              "+45% to Fire Resistance",
+              "+34% of Armour also applies to Fire Damage",
+              "Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage",
+              "10% of Fire Damage prevented Recouped as Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "53% increased Amount Recovered",
+              "26% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "49% increased Recovery rate",
+              "25% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used",
+              "37% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "53% increased Charges gained"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "14% increased Armour",
+              "+1% to Maximum Fire Resistance"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Empowered Attack Damage",
+              "Fire Penetration",
+              "Stun Buildup",
+              "Stun Threshold"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame-progression",
+        "label": "Endgame Progression",
+        "phase": "mid",
+        "source": {
+          "name": "1.0 Shield Wall + Avatar of Fire Smith of Kitava Build",
+          "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd",
+          "author": "LexD"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          1200,
+          1207,
+          2847,
+          2864,
+          3446,
+          3936,
+          7341,
+          9163,
+          9638,
+          10362,
+          10500,
+          11066,
+          13241,
+          13279,
+          13397,
+          14205,
+          15182,
+          16347,
+          16620,
+          16725,
+          18073,
+          18505,
+          18684,
+          19598,
+          20350,
+          20874,
+          21161,
+          21387,
+          21762,
+          22928,
+          23702,
+          24880,
+          25619,
+          25753,
+          25990,
+          26663,
+          26798,
+          27082,
+          27108,
+          27296,
+          27373,
+          28304,
+          28542,
+          30141,
+          31903,
+          32564,
+          32932,
+          35265,
+          36027,
+          36629,
+          37258,
+          37276,
+          37519,
+          37612,
+          38323,
+          38501,
+          39083,
+          43174,
+          43461,
+          43562,
+          44765,
+          44952,
+          45090,
+          45196,
+          47006,
+          48670,
+          51299,
+          51561,
+          51749,
+          51921,
+          52125,
+          52373,
+          52556,
+          53405,
+          53719,
+          54282,
+          54818,
+          55131,
+          55802,
+          56342,
+          56608,
+          58088,
+          59777,
+          59785,
+          62498,
+          62640,
+          63114,
+          63445,
+          8525,
+          9988,
+          9997,
+          13772,
+          14960,
+          25438,
+          57959,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          11275,
+          13856,
+          15522,
+          17348,
+          18073,
+          18496,
+          24630,
+          27296,
+          27687,
+          30371,
+          31903,
+          33452,
+          36325,
+          39884,
+          44487,
+          45137,
+          45196,
+          45751,
+          49952,
+          52746,
+          52796,
+          54148,
+          54282,
+          59785,
+          62310
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          3988,
+          12418,
+          13482,
+          15247,
+          15892,
+          17999,
+          21387,
+          22626,
+          26437,
+          27296,
+          28613,
+          30136,
+          31373,
+          39598,
+          42026,
+          42111,
+          50561,
+          51129,
+          51561,
+          63813
+        ],
+        "attributeNodes": [
+          1200,
+          1207,
+          2847,
+          2864,
+          3446,
+          13241,
+          13279,
+          13397,
+          15182,
+          16725,
+          20874,
+          21387,
+          21762,
+          22928,
+          27082,
+          27296,
+          27373,
+          28304,
+          30141,
+          31903,
+          35265,
+          36629,
+          37258,
+          37612,
+          38323,
+          48670,
+          51299,
+          51561,
+          51921,
+          52125,
+          53405,
+          53719,
+          54282,
+          54818,
+          55802,
+          56608,
+          59777,
+          59785,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 35,
+          "dex": 1,
+          "int": 4
+        },
+        "attributes": {
+          "str": 85,
+          "dex": 35,
+          "int": 30
+        },
+        "gems": [
+          {
+            "skill": "Shield Wall",
+            "supports": [
+              "Ahn's Citadel",
+              "Kaom's Madness",
+              "Elemental Armament II",
+              "Fire Attunement",
+              "Elemental Penetration"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Raise Shield",
+            "supports": [
+              "Scouring Flame",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Intimidate",
+            "supports": [
+              "Enraged Warcry II",
+              "Cooldown Recovery II",
+              "Magnified Area II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Magma Barrier",
+            "supports": [
+              "Cooldown Recovery II",
+              "Charge Profusion II",
+              "Fire Mastery",
+              "Fire Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Vitality II",
+              "Herbalism II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Resonating Shield",
+            "supports": [
+              "Armour Demolisher II",
+              "Rage III",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Break Endurance (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Precision II",
+              "Cannibalism II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Tireless",
+              "Raging Cry",
+              "Corrupting Cry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Scouring Flame",
+              "Wildfire",
+              "Magnified Area II",
+              "Ignite III"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Molten Shortsword",
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Adds 26 to 48 Fire Damage",
+              "+178 to Accuracy Rating",
+              "82% increased Elemental Damage with Attacks",
+              "+4 to Level of all Melee Skills",
+              "Causes 73% increased Stun Buildup",
+              "26% increased Magnitude of Damaging Ailments you inflict"
+            ],
+            "runes": [
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Fortress Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+258 to Armour",
+              "100% increased Armour",
+              "7% additional Physical Damage Reduction",
+              "+36% to Cold Resistance",
+              "34% increased Armour",
+              "+92 to Stun Threshold",
+              "+32% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Sculpted Suffering",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "Adds 23 to 29 Physical Damage",
+              "15% increased Attack Speed",
+              "Breaks Armour equal to 40% of damage from Hits with this weapon",
+              "Fully Armour Broken enemies you kill with Hits Shatter"
+            ],
+            "runes": [
+              "Ancient Rune of Shattering"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Runeforged Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Body Rune",
+              "Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Sentinel Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+166 to Armour",
+              "26% increased Armour",
+              "+316 to Accuracy Rating",
+              "+20 to maximum Life",
+              "+37% to Fire Resistance",
+              "+21% to Chaos Resistance",
+              "15.4 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+112 to maximum Life",
+              "16% increased Attack Speed",
+              "+31 to Dexterity",
+              "Gain 33 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "7% increased Armour",
+              "+155 to maximum Life",
+              "+25 to Strength",
+              "+23% to Chaos Resistance",
+              "+180 to Stun Threshold"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Fire Damage",
+              "+443 to Accuracy Rating",
+              "+102 to maximum Mana",
+              "+18 to Dexterity",
+              "+31% to Fire Resistance",
+              "+16% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Iron Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "39% increased Fire Damage",
+              "+94 to maximum Life",
+              "+159 to maximum Mana",
+              "+32 to Dexterity",
+              "+31% to Fire Resistance",
+              "+23% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+120 to Accuracy Rating",
+              "27% increased Armour",
+              "+40 to Spirit",
+              "19% increased Critical Damage Bonus",
+              "+31% to Fire Resistance",
+              "31% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Molten Tenet",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "Gain 10% of Physical Damage as Extra Fire Damage",
+              "+19 to Strength",
+              "+45% to Fire Resistance",
+              "+34% of Armour also applies to Fire Damage",
+              "Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage",
+              "10% of Fire Damage prevented Recouped as Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "53% increased Amount Recovered",
+              "26% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "49% increased Recovery rate",
+              "25% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used",
+              "37% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "53% increased Charges gained"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Empowered Attack Damage",
+              "Fire Penetration",
+              "Stun Buildup",
+              "Stun Threshold"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Empowered Attack Damage",
+              "Ignite Effect",
+              "Ragewhen Hit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "optimized-endgame",
+        "label": "Optimized Endgame",
+        "phase": "late",
+        "source": {
+          "name": "1.0 Shield Wall + Avatar of Fire Smith of Kitava Build",
+          "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd",
+          "author": "LexD"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          364,
+          1169,
+          1200,
+          1207,
+          2847,
+          3446,
+          3936,
+          7341,
+          7716,
+          8493,
+          9163,
+          10362,
+          10500,
+          10830,
+          11786,
+          13241,
+          13397,
+          14205,
+          16347,
+          16620,
+          16725,
+          17999,
+          18157,
+          19598,
+          20350,
+          20874,
+          21161,
+          21387,
+          21762,
+          22928,
+          24880,
+          25753,
+          25990,
+          26324,
+          26532,
+          26798,
+          27082,
+          27108,
+          27296,
+          27373,
+          27950,
+          28175,
+          28304,
+          29447,
+          30141,
+          31903,
+          32932,
+          32976,
+          34202,
+          35265,
+          36629,
+          37258,
+          37276,
+          37612,
+          38323,
+          38501,
+          39047,
+          41657,
+          42026,
+          43174,
+          43461,
+          44952,
+          45196,
+          45751,
+          45992,
+          46023,
+          47006,
+          48670,
+          49285,
+          51299,
+          51561,
+          51749,
+          51921,
+          52125,
+          52373,
+          52556,
+          53405,
+          53719,
+          54099,
+          54282,
+          56342,
+          58088,
+          59589,
+          59777,
+          59785,
+          62498,
+          62640,
+          63114,
+          63813,
+          64471,
+          8525,
+          9988,
+          9997,
+          13772,
+          14960,
+          25438,
+          57959,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          9638,
+          11275,
+          13856,
+          15522,
+          17348,
+          18073,
+          18496,
+          18505,
+          24630,
+          26798,
+          27296,
+          27687,
+          30371,
+          31903,
+          33452,
+          36027,
+          36325,
+          39083,
+          39884,
+          44487,
+          45090,
+          45137,
+          49952,
+          52746,
+          52796,
+          54148,
+          54282,
+          59785,
+          62310,
+          63114
+        ],
+        "weaponSet2": [
+          3949,
+          3988,
+          7668,
+          11066,
+          12418,
+          13482,
+          15892,
+          17867,
+          21387,
+          21982,
+          22626,
+          26437,
+          26663,
+          27296,
+          28542,
+          28613,
+          30136,
+          31373,
+          37092,
+          37612,
+          39598,
+          42111,
+          43174,
+          44765,
+          47371,
+          50561,
+          51129,
+          54282,
+          55817
+        ],
+        "attributeNodes": [
+          1200,
+          1207,
+          2847,
+          3446,
+          8493,
+          13241,
+          13397,
+          16725,
+          20874,
+          21387,
+          21762,
+          22928,
+          27082,
+          27296,
+          27373,
+          28175,
+          28304,
+          30141,
+          31903,
+          35265,
+          36629,
+          37258,
+          37612,
+          38323,
+          48670,
+          51299,
+          51561,
+          51921,
+          52125,
+          53405,
+          53719,
+          54099,
+          54282,
+          59777,
+          59785,
+          62498,
+          63114,
+          64471
+        ],
+        "attributePicks": {
+          "str": 30,
+          "dex": 3,
+          "int": 5
+        },
+        "attributes": {
+          "str": 100,
+          "dex": 30,
+          "int": 40
+        },
+        "gems": [
+          {
+            "skill": "Shield Wall",
+            "supports": [
+              "Ahn's Citadel",
+              "Kaom's Madness",
+              "Fire Attunement",
+              "Elemental Armament II",
+              "Scouring Flame"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Raise Shield",
+            "supports": [
+              "Concentrated Area",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Wildfire",
+              "Magnified Area II",
+              "Searing Flame III",
+              "Fire Exposure",
+              "Potent Exposure"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Defiance Banner",
+            "supports": [
+              "Daresso's Passion",
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Subjugation"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Tireless",
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Perpetual Charge",
+              "Corrupting Cry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Intimidate",
+            "supports": [
+              "Enraged Warcry II",
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Corrupting Cry II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Resonating Shield",
+            "supports": [
+              "Armour Demolisher II",
+              "Rage III",
+              "Styrn's Mountain",
+              "Mobility"
+            ],
+            "weaponSet": 2,
+            "note": "Der Guide nennt auch Break Endurance (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Berserk",
+            "supports": [
+              "Precision I",
+              "Vitality I"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Cannibalism II"
+            ],
+            "weaponSet": 2
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Molten Shortsword",
+            "itemClass": "One Hand Swords",
+            "mods": [
+              "Causes 71% increased Stun Buildup",
+              "Adds 25 to 38 Fire Damage",
+              "+168 to Accuracy Rating",
+              "72% increased Elemental Damage with Attacks",
+              "20% increased Magnitude of Damaging Ailments you inflict",
+              "+4 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Farrul's Rune of the Hunt",
+              "Soul Core of Puhuarte"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Vaal Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+254 to Armour",
+              "149% increased Armour",
+              "5% additional Physical Damage Reduction",
+              "+3% to Maximum Fire Resistance",
+              "+38% to Lightning Resistance",
+              "+104 to Stun Threshold"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Sculpted Suffering",
+            "unique": true,
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "Adds 23 to 29 Physical Damage",
+              "15% increased Attack Speed",
+              "Breaks Armour equal to 40% of damage from Hits with this weapon",
+              "Fully Armour Broken enemies you kill with Hits Shatter"
+            ],
+            "runes": [
+              "Ancient Rune of Shattering",
+              "Guatelitzi's Soul Core of Endurance"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Runeforged Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [],
+            "runes": [
+              "Perfect Body Rune",
+              "Perfect Body Rune",
+              "Soul Core of Tacati",
+              "Perfect Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Thrillsteel",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "Onslaught"
+            ],
+            "runes": [
+              "Tzamoto's Soul Core of Ferocity",
+              "Saqawal's Rune of Erosion"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ornate Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+180 to maximum Life",
+              "+36% to Fire Resistance",
+              "14% increased Attack Speed",
+              "+347 to Accuracy Rating",
+              "41% increased Exposure Effect",
+              "45% increased Armour"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "Idol of Sirrius"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "25% increased Movement Speed",
+              "+117 to maximum Life",
+              "+25% to Chaos Resistance",
+              "+40% of Armour also applies to Elemental Damage",
+              "+279 to Stun Threshold",
+              "+154 to Armour"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+20% to Chaos Resistance",
+              "+36% to Fire Resistance",
+              "Adds 20 to 33 Fire damage to Attacks",
+              "+31 to Dexterity",
+              "+347 to Accuracy Rating",
+              "29% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+20% to Chaos Resistance",
+              "+200 to maximum Life",
+              "+36% to Fire Resistance",
+              "Adds 20 to 33 Fire damage to Attacks",
+              "+31 to Dexterity",
+              "29% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Xoph's Blood",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased maximum Life",
+              "+92% to Fire Resistance",
+              "19% of Non-Fire Damage is taken as Fire damage",
+              "Enemies in your Presence have -25% to Fire Resistance",
+              "Avatar of Fire"
+            ],
+            "anoint": [
+              "Stripped Defences"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Molten Tenet",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "Gain 10% of Physical Damage as Extra Fire Damage",
+              "+19 to Strength",
+              "+45% to Fire Resistance",
+              "+34% of Armour also applies to Fire Damage",
+              "Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage",
+              "10% of Fire Damage prevented Recouped as Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "53% increased Amount Recovered",
+              "26% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "49% increased Recovery rate",
+              "25% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used",
+              "37% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "18% increased Duration",
+              "53% increased Charges gained"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "20% increased Armour",
+              "Empowered Attack Damage",
+              "Life Regeneration",
+              "+1% to Maximum Fire Resistance"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "20% increased Armour",
+              "Empowered Attack Damage",
+              "Warcry Speed",
+              "+1% to Maximum Fire Resistance"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

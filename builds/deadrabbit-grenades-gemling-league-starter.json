@@ -2685,5 +2685,1266 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-endgame",
+        "label": "Early Endgame",
+        "phase": "early",
+        "note": "Guide-Stand Patch 0.5. Weitere Skills des Guides, die die Gem-Daten nicht kennen: Mirage Archer.",
+        "nodes": [
+          244,
+          354,
+          364,
+          2455,
+          2491,
+          2847,
+          2864,
+          3109,
+          3717,
+          3985,
+          3999,
+          4364,
+          4577,
+          7716,
+          8092,
+          8493,
+          8810,
+          9020,
+          9164,
+          11037,
+          11066,
+          11786,
+          12451,
+          13081,
+          14997,
+          17026,
+          17077,
+          17118,
+          17340,
+          17882,
+          18115,
+          18157,
+          18923,
+          20397,
+          21077,
+          21274,
+          21755,
+          23373,
+          23428,
+          23736,
+          23888,
+          24922,
+          25513,
+          26663,
+          28175,
+          28370,
+          28492,
+          29399,
+          29447,
+          29514,
+          30905,
+          32561,
+          32564,
+          32976,
+          33751,
+          34201,
+          34202,
+          35653,
+          35739,
+          36325,
+          36522,
+          37519,
+          37665,
+          37767,
+          38570,
+          38779,
+          38814,
+          39298,
+          40341,
+          41210,
+          43578,
+          44605,
+          44765,
+          44836,
+          47150,
+          47363,
+          47623,
+          47856,
+          48429,
+          48588,
+          48635,
+          48856,
+          49285,
+          49657,
+          51446,
+          51463,
+          51561,
+          51825,
+          52125,
+          52274,
+          52746,
+          53895,
+          54099,
+          54127,
+          54148,
+          54282,
+          55131,
+          55802,
+          56910,
+          57039,
+          58714,
+          58814,
+          59028,
+          59480,
+          59915,
+          62051,
+          62310,
+          63526,
+          63731,
+          64140,
+          64471,
+          65468,
+          3084,
+          11641,
+          14429,
+          30996,
+          34882,
+          45248,
+          55536,
+          55582,
+          60287
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2847,
+          2864,
+          8493,
+          17118,
+          18923,
+          21274,
+          21755,
+          24922,
+          28175,
+          28370,
+          34201,
+          38814,
+          39298,
+          48635,
+          49657,
+          51561,
+          52125,
+          54099,
+          54282,
+          55802,
+          58814,
+          63526,
+          64471
+        ],
+        "attributes": {
+          "str": 35,
+          "dex": 60,
+          "int": 25
+        },
+        "gems": [
+          {
+            "skill": "Explosive Grenade",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Deliberation",
+              "Short Fuse I",
+              "Payload"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cluster Grenade",
+            "supports": [
+              "Multishot II",
+              "Deliberation",
+              "Concentrated Area",
+              "Payload"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Potent Exposure",
+              "Persistent Ground I",
+              "Encroaching Ground",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flash Grenade",
+            "supports": [
+              "Multishot II",
+              "Stun II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Grenade",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Swift Affliction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Virtuous Barrier",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Trarthan Cannon",
+            "itemClass": "Crossbows",
+            "mods": [
+              "110% increased Physical Damage",
+              "Adds 13 to 23 Physical Damage",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Saqawal's Rune of the Sky",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+160 to maximum Life",
+              "+31% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+14% of Armour also applies to Elemental Damage",
+              "+222 to Armour"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Gladiatorial Helm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "+31% to Fire Resistance",
+              "+26% to Cold Resistance",
+              "+23% of Armour also applies to Chaos Damage"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ancient Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "Adds 1 to 157 Lightning Damage",
+              "7% increased Attack Speed",
+              "+14% of Armour also applies to Elemental Damage"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bulwark Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "+38% of Armour also applies to Elemental Damage",
+              "35% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+9% to all Elemental Resistances",
+              "+160 to maximum Life",
+              "Adds 1 to 48 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+12% to all Elemental Resistances",
+              "+180 to maximum Life",
+              "Adds 20 to 33 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+60 to maximum Life",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Paragon"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+160 to maximum Life",
+              "+21% to Fire Resistance",
+              "+6% to Cold Resistance",
+              "+26% to Lightning Resistance",
+              "+268 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "mid-endgame",
+        "label": "Mid Endgame",
+        "phase": "mid",
+        "note": "Guide-Stand Patch 0.5. Weitere Skills des Guides, die die Gem-Daten nicht kennen: Mirage Archer.",
+        "nodes": [
+          244,
+          354,
+          364,
+          2397,
+          2455,
+          2491,
+          2847,
+          2864,
+          3109,
+          3339,
+          3717,
+          3999,
+          4577,
+          7049,
+          7716,
+          8092,
+          8493,
+          9020,
+          9164,
+          11037,
+          11066,
+          11257,
+          11786,
+          13081,
+          13708,
+          14997,
+          16111,
+          17026,
+          17340,
+          17825,
+          17882,
+          18115,
+          18157,
+          20397,
+          21077,
+          21274,
+          21755,
+          22556,
+          23036,
+          23373,
+          23428,
+          23888,
+          24766,
+          25513,
+          25711,
+          26663,
+          28175,
+          28370,
+          28492,
+          29399,
+          29447,
+          29514,
+          29914,
+          31566,
+          32561,
+          32564,
+          32976,
+          34202,
+          35028,
+          35653,
+          36325,
+          36522,
+          37519,
+          37767,
+          38570,
+          38779,
+          39298,
+          40341,
+          41210,
+          43578,
+          44605,
+          44765,
+          44836,
+          46931,
+          47150,
+          47363,
+          47623,
+          47856,
+          48429,
+          48588,
+          48635,
+          48856,
+          49285,
+          49657,
+          51446,
+          51561,
+          51825,
+          52125,
+          52274,
+          52746,
+          53895,
+          54099,
+          54127,
+          54148,
+          54282,
+          55131,
+          55802,
+          56910,
+          57039,
+          58038,
+          58714,
+          58814,
+          59028,
+          59208,
+          59480,
+          59915,
+          62051,
+          62310,
+          63526,
+          63731,
+          64471,
+          65468,
+          3084,
+          11641,
+          14429,
+          30996,
+          34882,
+          45248,
+          55536,
+          55582,
+          60287
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2847,
+          2864,
+          8493,
+          21274,
+          21755,
+          28175,
+          28370,
+          39298,
+          48635,
+          49657,
+          51561,
+          52125,
+          54099,
+          54282,
+          55802,
+          58814,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 0,
+          "int": 8
+        },
+        "attributes": {
+          "str": 55,
+          "dex": 50,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Explosive Grenade",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Fire Attunement",
+              "Defy II",
+              "Fire Penetration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cluster Grenade",
+            "supports": [
+              "Multishot II",
+              "Cooldown Recovery II",
+              "Defy II",
+              "Concentrated Area",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Grenade",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flash Grenade",
+            "supports": [
+              "Multishot II",
+              "Stun II",
+              "Magnified Area II",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Potent Exposure",
+              "Persistent Ground III",
+              "Ignite I",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Swift Affliction II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time of Need",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Redemption",
+            "unique": true,
+            "itemClass": "Crossbows",
+            "mods": [
+              "389% increased Physical Damage",
+              "Hits with this Weapon have no Critical Damage Bonus",
+              "36% reduced Cooldown Recovery Rate",
+              "Gain 1 Explosive Rhythm every 2 times you use a Grenade Skill\n Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
+            ],
+            "runes": [
+              "Saqawal's Rune of the Sky"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Soldier Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+296 to Armour",
+              "43% increased Armour",
+              "+199 to maximum Life",
+              "+37% to Chaos Resistance",
+              "+36% of Armour also applies to Elemental Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Constricting Command",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "+120 to maximum Life",
+              "+13 to all Attributes",
+              "10.2 Life Regeneration per second",
+              "Require 4 fewer enemies to be Surrounded"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Feathered Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+146 to Armour",
+              "+142 to maximum Life",
+              "+95 to maximum Mana",
+              "15% increased Attack Speed",
+              "+26 to Dexterity",
+              "+17% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bastion Sabatons",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "55% increased Armour and Evasion",
+              "+34% to Fire Resistance",
+              "+43% to Cold Resistance",
+              "+37% to Lightning Resistance",
+              "+76 to Armour",
+              "+76 to Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 2 to 44 Lightning damage to Attacks",
+              "+193 to Evasion Rating",
+              "+115 to maximum Life",
+              "+31 to Dexterity",
+              "+37% to Fire Resistance",
+              "+38% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 25 Physical Damage to Attacks",
+              "Adds 2 to 42 Lightning damage to Attacks",
+              "+95 to maximum Life",
+              "Leech 6.32% of Physical Attack Damage as Mana",
+              "+32% to Lightning Resistance",
+              "+33% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+47 to maximum Energy Shield",
+              "+2 to Level of all Projectile Skills",
+              "+9% to all Elemental Resistances",
+              "15% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mail Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+220 to Armour",
+              "+141 to maximum Life",
+              "+102 to maximum Mana",
+              "+32 to Strength",
+              "+32% to Cold Resistance",
+              "+30% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "61% increased Recovery rate",
+              "58% increased Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "56% increased Recovery rate",
+              "46% increased Charges"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 53 Guard",
+              "38% increased Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "23% Chance to gain a Charge when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "17% increased Duration"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "17% increased Chaos Damage",
+              "Elemental Damage",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "14% increased Critical Damage Bonus for Attack Damage",
+              "10% increased Flask Charges gained"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uber-endgame",
+        "label": "Uber Endgame",
+        "phase": "late",
+        "note": "Guide-Stand Patch 0.5. Weitere Skills des Guides, die die Gem-Daten nicht kennen: Mirage Archer.",
+        "nodes": [
+          244,
+          354,
+          364,
+          2397,
+          2455,
+          2491,
+          2847,
+          2864,
+          3109,
+          3339,
+          3717,
+          3999,
+          4577,
+          7716,
+          8092,
+          8493,
+          9020,
+          9164,
+          11037,
+          11066,
+          11257,
+          11786,
+          13081,
+          13708,
+          14997,
+          16111,
+          17026,
+          17340,
+          17825,
+          17882,
+          18115,
+          18157,
+          20350,
+          20397,
+          21077,
+          21274,
+          21755,
+          23036,
+          23373,
+          23428,
+          23888,
+          24009,
+          24766,
+          25513,
+          25711,
+          26663,
+          28175,
+          28304,
+          28370,
+          28492,
+          28542,
+          29399,
+          29447,
+          29514,
+          31566,
+          32354,
+          32561,
+          32564,
+          32976,
+          34202,
+          34433,
+          35653,
+          36325,
+          36522,
+          37519,
+          37767,
+          38570,
+          38779,
+          39298,
+          40341,
+          41210,
+          43174,
+          43578,
+          44605,
+          44765,
+          44836,
+          46931,
+          47006,
+          47150,
+          47363,
+          47623,
+          47856,
+          48429,
+          48588,
+          48635,
+          48856,
+          49285,
+          49657,
+          51446,
+          51561,
+          51825,
+          52125,
+          52274,
+          52746,
+          53895,
+          54099,
+          54127,
+          54148,
+          54282,
+          55131,
+          55802,
+          56910,
+          57039,
+          58038,
+          58714,
+          58814,
+          59028,
+          59208,
+          59480,
+          59915,
+          62051,
+          62310,
+          63526,
+          63731,
+          64471,
+          65468,
+          3084,
+          11641,
+          14429,
+          30996,
+          34882,
+          45248,
+          55536,
+          55582,
+          60287
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2847,
+          2864,
+          8493,
+          21274,
+          21755,
+          28175,
+          28304,
+          28370,
+          39298,
+          48635,
+          49657,
+          51561,
+          52125,
+          54099,
+          54282,
+          55802,
+          58814,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 11,
+          "dex": 0,
+          "int": 8
+        },
+        "attributes": {
+          "str": 60,
+          "dex": 60,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Explosive Grenade",
+            "supports": [
+              "Multishot II",
+              "Deliberation",
+              "Elemental Armament II",
+              "Defy II",
+              "Short Fuse I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cluster Grenade",
+            "supports": [
+              "Multishot II",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Defy II",
+              "Vorana's Siege"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Grenade",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Corrosion"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flash Grenade",
+            "supports": [
+              "Multishot II",
+              "Heft",
+              "Defy II",
+              "Armour Break III",
+              "Armour Demolisher II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Potent Exposure",
+              "Magnified Area II",
+              "Persistent Ground III",
+              "Encroaching Ground",
+              "Ignite III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Swift Affliction II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time of Need",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Siege Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "225% increased Physical Damage",
+              "+124 to Accuracy Rating",
+              "Adds 17 to 30 Physical Damage",
+              "+3 to Level of all Attack Skills",
+              "+2.11% to Critical Hit Chance",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Saqawal's Rune of the Sky"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Soldier Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+296 to Armour",
+              "43% increased Armour",
+              "+199 to maximum Life",
+              "+37% to Chaos Resistance",
+              "+36% of Armour also applies to Elemental Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Constricting Command",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "+120 to maximum Life",
+              "+13 to all Attributes",
+              "10.2 Life Regeneration per second",
+              "Require 4 fewer enemies to be Surrounded"
+            ],
+            "runes": [
+              "Quipolatl's Soul Core of Flow"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+72 to Armour",
+              "81% increased Armour",
+              "+109 to maximum Life",
+              "+20% to Chaos Resistance",
+              "+40% of Armour also applies to Elemental Damage",
+              "+27% to Chaos Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bastion Sabatons",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "55% increased Armour and Evasion",
+              "+34% to Fire Resistance",
+              "+43% to Cold Resistance",
+              "+37% to Lightning Resistance",
+              "+76 to Armour",
+              "+76 to Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 2 to 44 Lightning damage to Attacks",
+              "+193 to Evasion Rating",
+              "+115 to maximum Life",
+              "+31 to Dexterity",
+              "+37% to Fire Resistance",
+              "+38% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 25 Physical Damage to Attacks",
+              "Adds 2 to 42 Lightning damage to Attacks",
+              "+95 to maximum Life",
+              "Leech 6.32% of Physical Attack Damage as Mana",
+              "+32% to Lightning Resistance",
+              "+33% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+83 to maximum Energy Shield",
+              "+103 to maximum Life",
+              "+3 to Level of all Projectile Skills",
+              "+17% to all Elemental Resistances",
+              "+14% to Cold Resistance",
+              "25% increased Global Armour, Evasion and Energy Shield"
+            ],
+            "anoint": [
+              "Paragon"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Headhunter",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": [
+              "+42 to maximum Life",
+              "+36 to Strength",
+              "+36 to Dexterity",
+              "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "61% increased Recovery rate",
+              "58% increased Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "This Flask cannot be Used but applies its Effect constantly",
+              "71% reduced Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 53 Guard",
+              "38% increased Charges"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "23% Chance to gain a Charge when you kill an enemy",
+              "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "Possessed by Spirit Of The Wolf for 18 seconds on use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Crossbow Damage",
+              "Projectile Damage",
+              "14% increased Critical Hit Chance for Attacks",
+              "Movement Speed"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

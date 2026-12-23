@@ -2105,5 +2105,399 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "level-90",
+        "label": "Level 90",
+        "phase": "early",
+        "nodes": [
+          95,
+          116,
+          517,
+          1433,
+          1447,
+          3025,
+          3215,
+          4061,
+          4140,
+          4725,
+          4739,
+          5314,
+          5777,
+          6006,
+          6077,
+          6715,
+          7424,
+          8357,
+          8616,
+          8737,
+          8957,
+          8983,
+          9642,
+          10742,
+          11376,
+          11672,
+          11679,
+          14543,
+          14945,
+          15809,
+          15885,
+          17394,
+          17501,
+          17672,
+          17973,
+          18160,
+          18407,
+          22393,
+          22419,
+          22691,
+          22783,
+          23382,
+          25927,
+          26945,
+          27491,
+          28458,
+          28544,
+          29009,
+          29432,
+          30720,
+          30979,
+          31175,
+          32847,
+          33240,
+          33612,
+          34058,
+          34199,
+          34493,
+          34531,
+          35560,
+          35645,
+          35896,
+          36994,
+          37594,
+          37974,
+          38105,
+          38732,
+          38856,
+          38972,
+          39037,
+          39886,
+          40200,
+          41372,
+          41511,
+          43557,
+          44098,
+          44299,
+          44495,
+          44733,
+          45343,
+          45530,
+          45885,
+          46358,
+          46554,
+          46819,
+          47155,
+          47168,
+          47555,
+          48030,
+          48565,
+          49088,
+          49357,
+          49512,
+          49593,
+          50104,
+          50423,
+          50483,
+          50720,
+          50816,
+          54036,
+          54521,
+          55180,
+          56935,
+          57021,
+          57710,
+          58651,
+          59093,
+          59362,
+          59376,
+          61027,
+          61842,
+          62230,
+          62436,
+          62677,
+          65328,
+          10561,
+          13289,
+          23265,
+          32705
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3025,
+          4140,
+          5314,
+          8616,
+          11672,
+          11679,
+          14543,
+          15885,
+          17672,
+          18407,
+          22419,
+          23382,
+          29009,
+          30979,
+          34058,
+          35896,
+          38732,
+          38856,
+          39037,
+          39886,
+          44495,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47168,
+          47555,
+          49357,
+          49512,
+          50104,
+          50423,
+          54521,
+          56935,
+          57710,
+          59093,
+          59362,
+          59376,
+          62677
+        ],
+        "attributePicks": {
+          "str": 13,
+          "dex": 2,
+          "int": 4
+        },
+        "attributes": {
+          "str": 10,
+          "dex": 10,
+          "int": 20
+        },
+        "gems": [
+          {
+            "skill": "Spectre: {0}",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Shock"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Living Lightning (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Multishot II",
+              "Cold Attunement",
+              "Freeze"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pain Offering",
+            "supports": [
+              "Danse Macabre"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Prolonged Duration I"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Mark For Death (in den Gem-Daten unbekannt)."
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "31% increased Spirit",
+              "Allies in your Presence deal 5 to 8 added Attack Physical Damage",
+              "Allies in your Presence deal 1 to 4 added Attack Fire Damage",
+              "Allies in your Presence have 29% increased Critical Damage Bonus",
+              "15% reduced Attribute Requirements",
+              "+2 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Window to Paradise",
+            "unique": true,
+            "itemClass": "Shields",
+            "mods": []
+          },
+          {
+            "place": "main2",
+            "name": "Changeling Talisman",
+            "itemClass": "Talismans",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Full Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+129 to Armour",
+              "13% increased Armour",
+              "+35 to Spirit",
+              "+13% to Cold Resistance",
+              "+7% to Lightning Resistance",
+              "+8% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Soldier Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+18 to Armour",
+              "39% increased Armour",
+              "11% increased Rarity of Items found",
+              "+1 to Level of all Minion Skills",
+              "17% increased Critical Hit Chance",
+              "2.6 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Ringmail Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+11 to maximum Life",
+              "+6 to Dexterity",
+              "+9% to Cold Resistance",
+              "+9% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Straw Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "10% increased Movement Speed",
+              "+7 to Intelligence"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 2 to 4 Physical Damage to Attacks",
+              "4% increased Cold Damage",
+              "+66 to Accuracy Rating",
+              "+6 to all Attributes",
+              "Gain 5 Life per enemy killed",
+              "Gain 6 Mana per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 8 Physical Damage to Attacks",
+              "+46 to maximum Life",
+              "11% increased Rarity of Items found",
+              "+20 to Intelligence",
+              "+10% to Cold Resistance",
+              "5.9 Life Regeneration per second"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "13% increased maximum Energy Shield",
+              "+20 to maximum Life",
+              "+16 to maximum Mana",
+              "+1 to Level of all Minion Skills",
+              "+6% to Fire Resistance",
+              "+10% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+134 to Armour",
+              "+38 to maximum Life",
+              "+12 to maximum Mana",
+              "+20% to Lightning Resistance",
+              "8.1 Life Regeneration per second",
+              "+8 to Stun Threshold"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Colossal Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.20 Charges per Second",
+              "Grants 53% of Life Recovery to Minions"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Colossal Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "27% of Recovery applied Instantly",
+              "33% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Sapphire Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

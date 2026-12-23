@@ -2370,5 +2370,938 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "early",
+        "nodes": [
+          630,
+          722,
+          1420,
+          2582,
+          3209,
+          3640,
+          4959,
+          7054,
+          7576,
+          10364,
+          11604,
+          12249,
+          12761,
+          13419,
+          14262,
+          14267,
+          14446,
+          14539,
+          14725,
+          15343,
+          15671,
+          15775,
+          15975,
+          16387,
+          16705,
+          17088,
+          17101,
+          17367,
+          17548,
+          17724,
+          19156,
+          19722,
+          21336,
+          21945,
+          22713,
+          24958,
+          25362,
+          25520,
+          25971,
+          26034,
+          26556,
+          26572,
+          27705,
+          27910,
+          28044,
+          28835,
+          30808,
+          31765,
+          32545,
+          32683,
+          33463,
+          33866,
+          34168,
+          34233,
+          34324,
+          36931,
+          37250,
+          37691,
+          38342,
+          38676,
+          38728,
+          40068,
+          41877,
+          42379,
+          42750,
+          42805,
+          42857,
+          44776,
+          47009,
+          47514,
+          47976,
+          48198,
+          48773,
+          49220,
+          49356,
+          50121,
+          50635,
+          51707,
+          51741,
+          53938,
+          53941,
+          55088,
+          56045,
+          56453,
+          56838,
+          56847,
+          57821,
+          58593,
+          59538,
+          59657,
+          59720,
+          60239,
+          61196,
+          61718,
+          62841,
+          62984,
+          64601,
+          65091,
+          17356,
+          19370,
+          34081,
+          37604,
+          39595,
+          51546,
+          52295,
+          57449
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          2582,
+          11604,
+          14262,
+          14267,
+          14446,
+          15671,
+          15775,
+          16387,
+          16705,
+          17088,
+          24958,
+          27705,
+          30808,
+          31765,
+          33463,
+          41877,
+          42379,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 11,
+          "int": 0
+        },
+        "attributes": {
+          "str": 70,
+          "dex": 65,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Ice Strike",
+            "supports": [
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Rage III",
+              "Crescendo II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Ancestral Call II",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Rageforged II",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Perpetual Charge",
+              "Prolonged Duration II",
+              "Shock",
+              "Elemental Armament II",
+              "Culling Strike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shattering Palm",
+            "supports": [
+              "Ancestral Call II",
+              "Frozen Spite",
+              "Ice Bite II",
+              "Freeze",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hand of Chayula",
+            "supports": [
+              "Freezing Mark",
+              "Mark of Siphoning II",
+              "Elemental Weakness",
+              "Heightened Curse",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Cold Attunement",
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Combat Frenzy",
+            "supports": [
+              "Charge Profusion II",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area II",
+              "Maim"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Hollow Focus",
+            "supports": [
+              "Concentrated Area",
+              "Cooldown Recovery II",
+              "Supercritical",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Resonance",
+            "supports": [
+              "Magnified Area II",
+              "Close Combat II",
+              "Living Lightning II",
+              "Execute II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gelid Palm",
+            "supports": [
+              "Elemental Armament II",
+              "Cold Attunement",
+              "Freeze",
+              "Oisin's Oath"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+51 to Spirit",
+              "Gain Deflection Rating equal to 24% of Evasion Rating",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+142 to Evasion Rating",
+              "92% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Pariah Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "Gain Deflection Rating equal to 21% of Evasion Rating",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "68% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Thunderfist",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+100 to maximum Life",
+              "Gain Deflection Rating equal to 18% of Evasion Rating",
+              "35% increased Movement Speed",
+              "92% increased Evasion and Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+36% to Lightning Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "Adds 21 to 32 Cold damage to Attacks",
+              "Leech 7% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+34 to Intelligence",
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "Adds 21 to 32 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+30 to Spirit",
+              "+21% to Fire Resistance",
+              "20% increased Global Armour, Evasion and Energy Shield",
+              "27% increased maximum Energy Shield",
+              "+3 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Overwhelming Strike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+200 to maximum Life",
+              "+36% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+36% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Arakaali's Gift",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "endgame-rend-t16",
+        "label": "Endgame (Rend T16)",
+        "phase": "late",
+        "nodes": [
+          630,
+          722,
+          1420,
+          2582,
+          3209,
+          3336,
+          4959,
+          7054,
+          7576,
+          10364,
+          11604,
+          12249,
+          12761,
+          13419,
+          14262,
+          14267,
+          14446,
+          14539,
+          14725,
+          15343,
+          15671,
+          15775,
+          15975,
+          16387,
+          17088,
+          17367,
+          17548,
+          19156,
+          19722,
+          20916,
+          21336,
+          21746,
+          21945,
+          22713,
+          24647,
+          24958,
+          25971,
+          26034,
+          26556,
+          26572,
+          27705,
+          27910,
+          28044,
+          28835,
+          29408,
+          29959,
+          30615,
+          30808,
+          31765,
+          31888,
+          32545,
+          32683,
+          32701,
+          33463,
+          33866,
+          34168,
+          34233,
+          34300,
+          34324,
+          36231,
+          36931,
+          37250,
+          37691,
+          38342,
+          38676,
+          38728,
+          40068,
+          41877,
+          42750,
+          42805,
+          42857,
+          43691,
+          43877,
+          44776,
+          46782,
+          47009,
+          47514,
+          47976,
+          48198,
+          48736,
+          48773,
+          49220,
+          49356,
+          50121,
+          50635,
+          51522,
+          51707,
+          51741,
+          53698,
+          53938,
+          53941,
+          55088,
+          56045,
+          56265,
+          56453,
+          56493,
+          56838,
+          56847,
+          57821,
+          58593,
+          59538,
+          59657,
+          59720,
+          60239,
+          60362,
+          61196,
+          61403,
+          61718,
+          62841,
+          62984,
+          64601,
+          65091,
+          65204,
+          17356,
+          19370,
+          34081,
+          37604,
+          39595,
+          51546,
+          52295,
+          57449
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [
+          3128,
+          3251,
+          10131,
+          26331,
+          32951,
+          39280,
+          44669
+        ],
+        "attributeNodes": [
+          722,
+          2582,
+          11604,
+          14262,
+          14267,
+          14446,
+          15671,
+          15775,
+          16387,
+          17088,
+          21746,
+          24647,
+          24958,
+          27705,
+          30808,
+          31765,
+          32701,
+          33463,
+          41877,
+          43691,
+          47976,
+          48736,
+          48773,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196,
+          61403,
+          3251,
+          10131
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 10,
+          "int": 0
+        },
+        "attributes": {
+          "str": 80,
+          "dex": 65,
+          "int": 130
+        },
+        "gems": [
+          {
+            "skill": "Ice Strike",
+            "supports": [
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Rage III",
+              "Crescendo II",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Ancestral Call II",
+              "Elemental Armament II",
+              "Close Combat II",
+              "Rageforged II",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Perpetual Charge",
+              "Prolonged Duration II",
+              "Shock",
+              "Elemental Armament II",
+              "Blazing Critical"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Killing Palm",
+            "supports": [
+              "Charge Profusion II",
+              "Thrill of the Kill II",
+              "Blazing Critical",
+              "Ancestral Call II",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shattering Palm",
+            "supports": [
+              "Ancestral Call II",
+              "Frozen Spite",
+              "Ice Bite II",
+              "Embitter",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hand of Chayula",
+            "supports": [
+              "Freezing Mark",
+              "Mark of Siphoning II",
+              "Elemental Weakness",
+              "Heightened Curse",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Cold Attunement",
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Clarity II",
+              "Cannibalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area II",
+              "Maim"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Hollow Focus",
+            "supports": [
+              "Concentrated Area",
+              "Cooldown Recovery II",
+              "Supercritical",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Resonance",
+            "supports": [
+              "Magnified Area II",
+              "Close Combat II",
+              "Living Lightning II",
+              "Execute II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gelid Palm",
+            "supports": [
+              "Elemental Armament II",
+              "Cold Attunement",
+              "Freeze",
+              "Oisin's Oath"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rend",
+            "supports": [
+              "Prolonged Duration II",
+              "Perpetual Charge",
+              "Hit and Run",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main2",
+            "name": "Amor Mandragora",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+51 to Spirit",
+              "Gain Deflection Rating equal to 24% of Evasion Rating",
+              "+31% to Fire Resistance",
+              "+31% to Cold Resistance",
+              "+142 to Evasion Rating",
+              "92% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Pariah Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "Gain Deflection Rating equal to 21% of Evasion Rating",
+              "+31% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "68% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Thunderfist",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "The Greatwolf's Rune of Claws"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+100 to maximum Life",
+              "Gain Deflection Rating equal to 18% of Evasion Rating",
+              "35% increased Movement Speed",
+              "92% increased Evasion and Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+36% to Lightning Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "Adds 21 to 32 Cold damage to Attacks",
+              "Leech 7% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Unset Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "22% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "Adds 12 to 22 Physical Damage to Attacks",
+              "+34 to Intelligence",
+              "Adds 1 to 60 Lightning damage to Attacks",
+              "Adds 21 to 32 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+30 to Spirit",
+              "+21% to Fire Resistance",
+              "20% increased Global Armour, Evasion and Energy Shield",
+              "27% increased maximum Energy Shield",
+              "+3 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Overwhelming Strike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+200 to maximum Life",
+              "+36% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+36% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Arakaali's Gift",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

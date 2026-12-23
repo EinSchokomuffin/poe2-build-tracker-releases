@@ -2681,5 +2681,815 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "maps",
+        "label": "Maps",
+        "phase": "early",
+        "nodes": [
+          2864,
+          3936,
+          3988,
+          4128,
+          4442,
+          4527,
+          5642,
+          5710,
+          5800,
+          6544,
+          6689,
+          7716,
+          8600,
+          9737,
+          11786,
+          12418,
+          13279,
+          16347,
+          16725,
+          16845,
+          18073,
+          18157,
+          18505,
+          19011,
+          21387,
+          21762,
+          22975,
+          23307,
+          25482,
+          26070,
+          26324,
+          27296,
+          27373,
+          27439,
+          27687,
+          27950,
+          28304,
+          29447,
+          30371,
+          31903,
+          32564,
+          33452,
+          33556,
+          35739,
+          36027,
+          37258,
+          37276,
+          37519,
+          37612,
+          38130,
+          38876,
+          40292,
+          42410,
+          43149,
+          43164,
+          44707,
+          45090,
+          45363,
+          45599,
+          46325,
+          50561,
+          51369,
+          51561,
+          51735,
+          52298,
+          52373,
+          52556,
+          52796,
+          53405,
+          53443,
+          53719,
+          54283,
+          54485,
+          54811,
+          54818,
+          55131,
+          55473,
+          56061,
+          57405,
+          57703,
+          58528,
+          59480,
+          59767,
+          59777,
+          59785,
+          59886,
+          59945,
+          61490,
+          62034,
+          62216,
+          62498,
+          63114,
+          64284,
+          64807,
+          9988,
+          9997,
+          13772,
+          14960,
+          57959,
+          60913,
+          61039
+        ],
+        "weaponSet1": [
+          9638,
+          10474,
+          10774,
+          16626,
+          20397,
+          24813,
+          26437,
+          26568,
+          26798,
+          35863,
+          39083,
+          42111,
+          51129,
+          51732,
+          53089,
+          53785,
+          64443
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          6514,
+          17999,
+          27540,
+          28613,
+          31373,
+          35876,
+          39598,
+          42026,
+          47722,
+          51832,
+          53194,
+          62973,
+          63813
+        ],
+        "attributeNodes": [
+          2864,
+          4527,
+          8600,
+          13279,
+          16725,
+          16845,
+          21387,
+          21762,
+          22975,
+          23307,
+          27296,
+          27373,
+          27439,
+          28304,
+          31903,
+          37258,
+          37612,
+          38876,
+          51561,
+          52298,
+          53405,
+          53719,
+          54811,
+          54818,
+          57703,
+          59777,
+          59785,
+          59945,
+          61490,
+          62498,
+          63114
+        ],
+        "attributePicks": {
+          "str": 11,
+          "dex": 4,
+          "int": 4
+        },
+        "attributes": {
+          "str": 85,
+          "dex": 35,
+          "int": 15
+        },
+        "gems": [
+          {
+            "skill": "Fortifying Cry",
+            "supports": [
+              "Heavy Swing",
+              "Enraged Warcry II",
+              "Heft",
+              "Brutality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shield Wall",
+            "supports": [
+              "Rapid Attacks II",
+              "Magnified Area II",
+              "Ahn's Citadel",
+              "Kaom's Madness",
+              "Impale"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Precision I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Urgent Totems II",
+              "Hardy Totems II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whispers of the Damned",
+            "supports": [
+              "Tireless",
+              "Raging Cry",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Tireless",
+              "Raging Cry",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shield Charge",
+            "supports": [
+              "Rapid Attacks II",
+              "Rage III",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Attrition",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Warpick",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "Adds 1 to 4 Lightning Damage",
+              "+28 to Strength",
+              "+11 to Accuracy Rating",
+              "Gain 21% of Damage as Extra Physical Damage",
+              "+3 to Level of all Melee Skills",
+              "Break Armour equal to 2% of Physical Damage dealt"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Vaal Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+26% to Fire Resistance",
+              "+278 to Armour",
+              "68% increased Armour"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Warlord Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Thrillsteel",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": []
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+160 to maximum Life",
+              "5% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "Leech 8% of Physical Attack Damage as Life",
+              "Leech 7% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "Adds 1 to 33 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "+2 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Acceleration"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+16% to Chaos Resistance",
+              "+140 to maximum Life",
+              "+31% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "late-maps",
+        "label": "Late maps",
+        "phase": "mid",
+        "nodes": [
+          2864,
+          3936,
+          3988,
+          4128,
+          4442,
+          4527,
+          5710,
+          5800,
+          6689,
+          7716,
+          8600,
+          9737,
+          10474,
+          11786,
+          12418,
+          13279,
+          16347,
+          16626,
+          16725,
+          16845,
+          18073,
+          18157,
+          18505,
+          19011,
+          20350,
+          20397,
+          21387,
+          21762,
+          22975,
+          23307,
+          24813,
+          25482,
+          26070,
+          26324,
+          26568,
+          27296,
+          27373,
+          27439,
+          27687,
+          27950,
+          28304,
+          28542,
+          29447,
+          30371,
+          31903,
+          32564,
+          33452,
+          33556,
+          35739,
+          36027,
+          36629,
+          37258,
+          37276,
+          37519,
+          37612,
+          38130,
+          38876,
+          40292,
+          42410,
+          43149,
+          43164,
+          43174,
+          44707,
+          45090,
+          45363,
+          45599,
+          46325,
+          47006,
+          51561,
+          51735,
+          51921,
+          52298,
+          52373,
+          52556,
+          52796,
+          53089,
+          53405,
+          53443,
+          53719,
+          53785,
+          54283,
+          54485,
+          54811,
+          54818,
+          55131,
+          55473,
+          57703,
+          58528,
+          59480,
+          59767,
+          59777,
+          59785,
+          59886,
+          59945,
+          61490,
+          62034,
+          62216,
+          62498,
+          63114,
+          64284,
+          64443,
+          9988,
+          9997,
+          13772,
+          14960,
+          22908,
+          25438,
+          57959,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          1155,
+          8987,
+          9638,
+          10774,
+          15892,
+          21426,
+          26437,
+          26798,
+          29646,
+          30118,
+          33496,
+          35220,
+          35863,
+          39083,
+          42111,
+          43235,
+          51129,
+          51732
+        ],
+        "weaponSet2": [
+          1169,
+          3949,
+          6514,
+          15247,
+          17999,
+          27540,
+          28613,
+          31373,
+          35876,
+          39598,
+          42026,
+          46683,
+          47722,
+          50561,
+          51832,
+          53194,
+          62973,
+          63813
+        ],
+        "attributeNodes": [
+          2864,
+          4527,
+          8600,
+          13279,
+          16725,
+          16845,
+          21387,
+          21762,
+          22975,
+          23307,
+          27296,
+          27373,
+          27439,
+          28304,
+          31903,
+          36629,
+          37258,
+          37612,
+          38876,
+          51561,
+          51921,
+          52298,
+          53405,
+          53719,
+          54811,
+          54818,
+          57703,
+          59777,
+          59785,
+          59945,
+          61490,
+          62498,
+          63114
+        ],
+        "attributes": {
+          "str": 110,
+          "dex": 20,
+          "int": 10
+        },
+        "gems": [
+          {
+            "skill": "Fortifying Cry",
+            "supports": [
+              "Heavy Swing",
+              "Enraged Warcry II",
+              "Execute III",
+              "Brutality II",
+              "Atalui's Bloodletting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shield Wall",
+            "supports": [
+              "Execute III",
+              "Vorana's Siege",
+              "Ahn's Citadel",
+              "Kaom's Madness",
+              "Uul-Netol's Embrace"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Scavenged Plating",
+            "supports": [
+              "Prolonged Duration II",
+              "Direstrike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ash",
+            "supports": [
+              "Magnified Area II",
+              "Direstrike I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shockwave Totem",
+            "supports": [
+              "Urgent Totems III",
+              "Hardy Totems II",
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sunder",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Tireless",
+              "Raging Cry",
+              "Cooldown Recovery II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shield Charge",
+            "supports": [
+              "Rapid Attacks II",
+              "Rage III",
+              "Efficiency II",
+              "Rigwald's Ferocity"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Warpick",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "Gain 4 Life per enemy killed",
+              "+28 to Strength",
+              "+11 to Accuracy Rating",
+              "Gain 21% of Damage as Extra Physical Damage",
+              "+4 to Level of all Melee Skills",
+              "41% increased Damage against Enemies with Fully Broken Armour"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tawhoan Tower Shield",
+            "itemClass": "Shields",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+26% to Fire Resistance",
+              "+278 to Armour",
+              "140% increased Armour",
+              "+95 to Stun Threshold",
+              "8% additional Physical Damage Reduction"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Warlord Cuirass",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Thrillsteel",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": []
+          },
+          {
+            "place": "gloves",
+            "name": "Massive Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+160 to maximum Life",
+              "5% increased Attack Speed",
+              "+2 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+10 to Spirit",
+              "+31% to Fire Resistance",
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "Leech 8% of Physical Attack Damage as Life",
+              "Leech 7% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+31% to Fire Resistance",
+              "Adds 1 to 33 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "15% increased Rarity of Items found",
+              "+47 to Spirit",
+              "+31% to Fire Resistance",
+              "+3 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Acceleration"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Coward's Legacy",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }

@@ -2123,5 +2123,856 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "mapping",
+        "label": "Mapping",
+        "phase": "early",
+        "nodes": [
+          364,
+          2455,
+          2847,
+          3234,
+          3431,
+          3608,
+          3717,
+          3985,
+          4364,
+          5049,
+          5305,
+          7062,
+          7716,
+          8092,
+          8493,
+          8697,
+          9164,
+          9272,
+          10927,
+          11153,
+          11786,
+          12906,
+          13081,
+          14602,
+          14997,
+          16347,
+          16484,
+          16680,
+          17077,
+          17702,
+          18157,
+          18923,
+          19998,
+          20749,
+          20952,
+          21755,
+          21762,
+          23360,
+          23702,
+          23736,
+          23788,
+          24287,
+          24786,
+          24922,
+          25055,
+          25513,
+          25619,
+          27240,
+          28175,
+          28304,
+          28370,
+          29447,
+          30082,
+          30657,
+          30905,
+          31745,
+          32561,
+          32976,
+          33887,
+          34015,
+          34201,
+          34202,
+          36114,
+          36576,
+          37276,
+          38463,
+          38895,
+          41210,
+          41580,
+          42177,
+          43082,
+          43562,
+          43578,
+          44430,
+          44605,
+          47363,
+          47856,
+          48137,
+          48588,
+          48635,
+          49231,
+          49285,
+          49657,
+          51048,
+          51463,
+          51561,
+          51825,
+          52125,
+          52373,
+          52556,
+          53566,
+          53683,
+          54099,
+          54127,
+          54282,
+          54984,
+          55131,
+          55802,
+          56608,
+          58814,
+          58827,
+          59028,
+          59915,
+          60191,
+          62498,
+          63445,
+          63526,
+          64140,
+          64471,
+          4245,
+          15044,
+          29162,
+          44371,
+          44746,
+          46522,
+          54838,
+          54892
+        ],
+        "weaponSet1": [
+          244,
+          6596,
+          9020,
+          17867,
+          37092,
+          37767,
+          55817,
+          63731
+        ],
+        "weaponSet2": [
+          9745,
+          11066,
+          17340,
+          26663,
+          29285,
+          40341,
+          44765,
+          62051
+        ],
+        "attributeNodes": [
+          2847,
+          8493,
+          16484,
+          17702,
+          18923,
+          20952,
+          21755,
+          21762,
+          24287,
+          24786,
+          24922,
+          28175,
+          28304,
+          28370,
+          30657,
+          34015,
+          34201,
+          38463,
+          48635,
+          49657,
+          51048,
+          51561,
+          52125,
+          54099,
+          54282,
+          54984,
+          55802,
+          56608,
+          58814,
+          62498,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Galvanic Rounds",
+            "supports": [
+              "Fork",
+              "Multishot II",
+              "Rapid Clip",
+              "Ricochet II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Close Combat II",
+              "Deliberation",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Longshot II",
+              "Elemental Focus",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Explosive Shot",
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Berserk",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Trinity",
+            "supports": [
+              "Fire Mastery",
+              "Armour Demolisher I",
+              "Uhtred's Augury"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Magnified Area II",
+              "Potent Exposure",
+              "Encroaching Ground",
+              "Short Fuse II"
+            ],
+            "weaponSet": 1
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Runemastered Tense Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "120% increased Physical Damage",
+              "Adds 64 to 84 Fire Damage",
+              "Adds 28 to 38 Cold Damage",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Iron Rune",
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Enfolding Dawn",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Glacial Rune",
+              "Storm Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Warded Helm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+159 to maximum Life",
+              "+24% to Cold Resistance",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Storm Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Painter's Servant",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Veteran Sabatons",
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+139 to maximum Life",
+              "+28% to Cold Resistance",
+              "+21% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 22 Lightning damage to Attacks",
+              "Adds 12 to 19 Fire damage to Attacks",
+              "Adds 16 to 27 Cold damage to Attacks",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 22 Lightning damage to Attacks",
+              "Adds 12 to 19 Fire damage to Attacks",
+              "Adds 16 to 27 Cold damage to Attacks",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Defiance of Destiny",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Split Shot"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life",
+              "+20% to Fire Resistance",
+              "+20% to Lightning Resistance",
+              "+17% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Golden Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Crossbow Damage",
+              "Pin Buildup"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Crossbow Damage",
+              "Pin Buildup"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          364,
+          2397,
+          2455,
+          2847,
+          2864,
+          3234,
+          3339,
+          3431,
+          3608,
+          3717,
+          3985,
+          4364,
+          5049,
+          5305,
+          7049,
+          7062,
+          8092,
+          8493,
+          8697,
+          9272,
+          10271,
+          10927,
+          11153,
+          12906,
+          13081,
+          13279,
+          14602,
+          16111,
+          16347,
+          16484,
+          16680,
+          17077,
+          17702,
+          17825,
+          18923,
+          19998,
+          20749,
+          20952,
+          21755,
+          21762,
+          22556,
+          23036,
+          23360,
+          23702,
+          23736,
+          23788,
+          24287,
+          24766,
+          24786,
+          24922,
+          25055,
+          25619,
+          25711,
+          27240,
+          28175,
+          28304,
+          30082,
+          30657,
+          30905,
+          31566,
+          31745,
+          32564,
+          32976,
+          33887,
+          34015,
+          34201,
+          34202,
+          35028,
+          36114,
+          36576,
+          37276,
+          37519,
+          38463,
+          38895,
+          41210,
+          41580,
+          42177,
+          43082,
+          43562,
+          43578,
+          44430,
+          44605,
+          46931,
+          48137,
+          48588,
+          48635,
+          49231,
+          49285,
+          49657,
+          51048,
+          51463,
+          52125,
+          52373,
+          52556,
+          53566,
+          53683,
+          54099,
+          54127,
+          54282,
+          54437,
+          54984,
+          55131,
+          55802,
+          56608,
+          58038,
+          58814,
+          58827,
+          59028,
+          59208,
+          59915,
+          60191,
+          63445,
+          63526,
+          64140,
+          64471,
+          4245,
+          15044,
+          29162,
+          44371,
+          44746,
+          46522,
+          54838,
+          54892
+        ],
+        "weaponSet1": [
+          244,
+          6596,
+          9020,
+          17867,
+          37092,
+          37767,
+          55817,
+          63731
+        ],
+        "weaponSet2": [
+          9745,
+          11066,
+          17340,
+          26663,
+          29285,
+          40341,
+          44765,
+          62051
+        ],
+        "attributeNodes": [
+          2847,
+          2864,
+          8493,
+          13279,
+          16484,
+          17702,
+          18923,
+          20952,
+          21755,
+          21762,
+          24287,
+          24786,
+          24922,
+          28175,
+          28304,
+          30657,
+          34015,
+          34201,
+          38463,
+          48635,
+          49657,
+          51048,
+          52125,
+          54099,
+          54282,
+          54984,
+          55802,
+          56608,
+          58814,
+          63526,
+          64471
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 0,
+          "int": 0
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Galvanic Rounds",
+            "supports": [
+              "Fork",
+              "Multishot II",
+              "Defy II",
+              "Elemental Penetration",
+              "Rapid Clip"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Stormblast Bolts",
+            "supports": [
+              "Elemental Armament II",
+              "Elemental Penetration",
+              "Defy II",
+              "Concentrated Area",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Longshot II",
+              "Elemental Focus",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Explosive Shot",
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Pierce III"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Berserk",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Trinity",
+            "supports": [
+              "Fire Mastery",
+              "Armour Demolisher I",
+              "Uhtred's Augury"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [
+              "Vitality II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Desolate Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Adds 10 to 328 Lightning Damage",
+              "172% increased Physical Damage",
+              "135% increased Elemental Damage with Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Constricting Command",
+            "unique": true,
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": []
+          },
+          {
+            "place": "gloves",
+            "name": "Painter's Servant",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Glacial Rune",
+              "Perfect Storm Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Ancient Leggings (Unique)",
+            "unique": true,
+            "itemClass": "Boots",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Refined Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+30 to Dexterity",
+              "+37% to Fire Resistance",
+              "+22% to Chaos Resistance",
+              "Adds 29 to 45 Fire damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Kalandra's Touch",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Defiance of Destiny",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Split Shot"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+174 to maximum Life",
+              "+45% to Fire Resistance",
+              "+45% to Lightning Resistance",
+              "+27% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Crossbow Damage",
+              "Pin Buildup",
+              "Crossbow Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Crossbow Damage",
+              "Pin Buildup",
+              "Crossbow Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

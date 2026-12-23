@@ -2654,5 +2654,923 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "early",
+        "nodes": [
+          904,
+          1433,
+          1823,
+          2672,
+          3027,
+          4061,
+          5284,
+          6008,
+          6100,
+          6356,
+          6898,
+          7128,
+          7424,
+          7960,
+          11248,
+          11464,
+          11679,
+          11741,
+          12430,
+          12462,
+          12683,
+          14654,
+          15114,
+          15580,
+          15782,
+          15885,
+          16721,
+          16861,
+          16940,
+          17517,
+          17584,
+          17655,
+          18448,
+          20115,
+          20499,
+          20848,
+          20963,
+          21017,
+          21568,
+          25363,
+          25503,
+          26196,
+          26969,
+          27068,
+          27303,
+          27388,
+          27405,
+          27491,
+          27900,
+          28002,
+          28223,
+          28267,
+          28446,
+          28578,
+          29432,
+          29652,
+          30141,
+          30781,
+          31238,
+          32078,
+          32194,
+          32507,
+          34096,
+          34187,
+          34327,
+          34415,
+          34531,
+          35831,
+          36994,
+          37888,
+          38707,
+          39131,
+          39710,
+          41665,
+          42680,
+          44733,
+          44872,
+          45569,
+          45632,
+          46628,
+          46742,
+          47263,
+          48387,
+          48552,
+          49153,
+          49363,
+          49512,
+          49734,
+          49938,
+          50084,
+          50104,
+          50558,
+          50562,
+          51821,
+          54228,
+          54640,
+          54814,
+          55190,
+          55422,
+          55596,
+          55789,
+          58096,
+          58183,
+          58295,
+          59039,
+          60064,
+          61419,
+          61444,
+          61471,
+          61977,
+          63772,
+          64240,
+          64299,
+          378,
+          5571,
+          11335,
+          25092,
+          32905,
+          34313,
+          42761,
+          47190,
+          55135
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          11248,
+          11679,
+          11741,
+          14654,
+          15782,
+          15885,
+          18448,
+          20115,
+          21568,
+          28002,
+          30141,
+          31238,
+          32194,
+          38707,
+          39131,
+          39710,
+          44733,
+          44872,
+          46628,
+          47263,
+          48552,
+          49512,
+          49734,
+          49938,
+          50104,
+          51821,
+          58295
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 1,
+          "int": 15
+        },
+        "attributes": {
+          "str": 30,
+          "dex": 20,
+          "int": 75
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Accelerated Growth",
+              "Considered Casting",
+              "Magnified Area II",
+              "Branching Fissures II",
+              "Supercritical"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Considered Casting",
+              "Concentrated Area",
+              "Supercritical",
+              "Heft",
+              "Physical Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Shock",
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Living Lightning II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Detonate Dead",
+              "Boundless Energy II",
+              "Magnified Area II",
+              "Efficiency II",
+              "Energy Retention"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Second Wind III",
+              "Cooldown Recovery II",
+              "Prolonged Duration II",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+90 to maximum Mana",
+              "98% increased Spell Damage",
+              "148% increased Spell Physical Damage",
+              "+6 to Level of all Physical Spell Skills",
+              "45% increased Cast Speed",
+              "109% increased Critical Hit Chance for Spells"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+40% to Fire Resistance",
+              "+40% to Cold Resistance",
+              "+35% to Lightning Resistance",
+              "+41 to maximum Life",
+              "+20 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "80% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+30% to Fire Resistance",
+              "+23% to Chaos Resistance",
+              "+26 to maximum Mana",
+              "+51 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "74% increased Energy Shield",
+              "40% increased Energy Shield Recharge Rate"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Nightscale",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Soul Core of Tacati"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+30 to Intelligence",
+              "+45% to Fire Resistance",
+              "+19% to Chaos Resistance",
+              "+20 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "42% increased Energy Shield",
+              "35% increased Movement Speed"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Topaz Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+45% to Lightning Resistance",
+              "+18% to all Elemental Resistances",
+              "+119 to maximum Life",
+              "+164 to maximum Mana",
+              "34% increased Lightning Damage",
+              "18% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+16 to Intelligence",
+              "+30% to Cold Resistance",
+              "+39 to maximum Life",
+              "+149 to maximum Mana",
+              "39% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "32% increased Evasion Rating",
+              "19% increased Critical Hit Chance",
+              "15% increased Rarity of Items found",
+              "+37 to Spirit"
+            ],
+            "anoint": [
+              "Bone Spike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ingenuity",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "30% increased Charges gained",
+              "75% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "38% increased Charges",
+              "65% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "Plant Damage",
+              "Spell Critical Chance",
+              "14% increased Critical Spell Damage Bonus"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Spell Damage",
+              "Spell Critical Chance",
+              "Spell Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Plant Damage",
+              "Critical Chance",
+              "Abyss Mod Helm Ulaman Suffix Critical Hit Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Spell Damage",
+              "Spell Critical Chance",
+              "Spell Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Plant Damage",
+              "Spell Critical Damage",
+              "Abyss Mod Helm Ulaman Suffix Critical Hit Damage"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expensive-uber-endgame",
+        "label": "Expensive Uber Endgame",
+        "phase": "late",
+        "nodes": [
+          904,
+          1433,
+          1823,
+          2672,
+          3027,
+          4061,
+          5284,
+          6006,
+          6008,
+          6100,
+          6356,
+          6898,
+          7128,
+          7424,
+          7960,
+          10398,
+          11248,
+          11464,
+          11679,
+          11741,
+          12430,
+          12462,
+          12683,
+          14654,
+          15114,
+          15628,
+          15782,
+          15885,
+          16721,
+          16861,
+          16940,
+          17517,
+          17584,
+          17655,
+          18448,
+          20115,
+          20499,
+          20848,
+          20963,
+          21017,
+          21568,
+          25363,
+          25503,
+          26196,
+          26969,
+          27068,
+          27303,
+          27388,
+          27405,
+          27491,
+          27626,
+          27900,
+          28002,
+          28223,
+          28267,
+          28446,
+          28578,
+          29432,
+          29652,
+          30141,
+          30781,
+          31238,
+          32078,
+          32194,
+          32507,
+          34096,
+          34187,
+          34327,
+          34415,
+          34531,
+          35831,
+          36880,
+          36994,
+          37888,
+          38105,
+          38707,
+          39131,
+          39710,
+          41665,
+          42680,
+          43036,
+          44299,
+          44733,
+          44872,
+          45569,
+          45632,
+          46628,
+          46742,
+          47168,
+          47263,
+          48387,
+          48552,
+          49363,
+          49512,
+          49734,
+          49938,
+          50084,
+          50104,
+          50558,
+          50562,
+          51821,
+          54228,
+          54640,
+          54814,
+          55190,
+          55422,
+          55596,
+          55789,
+          58096,
+          58183,
+          58295,
+          59039,
+          60064,
+          61419,
+          61444,
+          63772,
+          64240,
+          64299,
+          378,
+          5571,
+          11335,
+          25092,
+          32905,
+          34313,
+          42761,
+          47190,
+          55135
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          11248,
+          11679,
+          11741,
+          14654,
+          15782,
+          15885,
+          18448,
+          20115,
+          21568,
+          28002,
+          30141,
+          31238,
+          32194,
+          38707,
+          39131,
+          39710,
+          44733,
+          44872,
+          46628,
+          47168,
+          47263,
+          48552,
+          49512,
+          49734,
+          49938,
+          50104,
+          51821,
+          58295
+        ],
+        "attributePicks": {
+          "str": 8,
+          "dex": 0,
+          "int": 21
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 15,
+          "int": 65
+        },
+        "gems": [
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Accelerated Growth",
+              "Branching Fissures II",
+              "Magnified Area II",
+              "Heft",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thrashing Vines",
+            "supports": [
+              "Accelerated Growth",
+              "Concentrated Area",
+              "Rapid Casting II",
+              "Heft",
+              "Uul-Netol's Embrace"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Detonate Dead",
+              "Magnified Area II",
+              "Boundless Energy II",
+              "Energy Retention",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Shock",
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Living Lightning II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Second Wind III",
+              "Cooldown Recovery II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency III"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "188% increased Spell Damage",
+              "188% increased Spell Physical Damage",
+              "+7 to Level of all Physical Spell Skills",
+              "79% increased Critical Hit Chance for Spells",
+              "39% increased Critical Spell Damage Bonus",
+              "Gain 60% of Damage as Extra Lightning Damage"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+40% to Fire Resistance",
+              "+45% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "+79 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "121% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+20 to Intelligence",
+              "+27% to Chaos Resistance",
+              "+41 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "42% increased Energy Shield",
+              "19% increased Rarity of Items found"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Nightscale",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Kurgals Gaze"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Bound Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+45% to Fire Resistance",
+              "+45% to Lightning Resistance",
+              "+19% to Chaos Resistance",
+              "+30 to maximum Energy Shield",
+              "84% increased Energy Shield",
+              "35% increased Movement Speed"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+14% to all Elemental Resistances",
+              "+124 to maximum Mana",
+              "25% increased Cast Speed",
+              "35% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Kalandra's Touch",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Gold Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+35% to all Elemental Resistances",
+              "20% increased maximum Energy Shield",
+              "+3 to Level of all Spell Skills",
+              "19% increased Rarity of Items found",
+              "+50 to Spirit"
+            ],
+            "anoint": [
+              "Cooked"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Headhunter",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "38% increased Charges",
+              "65% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "30% increased Charges gained",
+              "75% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "Plant Damage",
+              "Spell Critical Chance",
+              "14% increased Critical Spell Damage Bonus"
+            ]
+          },
+          {
+            "name": "Megalomaniac",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Spell Damage",
+              "Spell Critical Chance",
+              "Spell Critical Damage"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "prefix-heart-of-the-well-",
+              "Energy Shield",
+              "Spell Critical Damage",
+              "Spell Critical Chance"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Spell Damage",
+              "Abyss Mod Helm Ulaman Suffix Critical Hit Damage",
+              "Spell Critical Chance"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

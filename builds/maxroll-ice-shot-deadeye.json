@@ -2172,5 +2172,959 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "mapping",
+        "label": "Mapping",
+        "phase": "early",
+        "nodes": [
+          336,
+          2582,
+          3209,
+          3431,
+          3543,
+          4157,
+          4806,
+          5305,
+          5802,
+          9050,
+          11604,
+          11825,
+          12078,
+          12253,
+          13624,
+          13783,
+          13828,
+          14262,
+          14539,
+          15438,
+          15625,
+          15671,
+          16142,
+          16387,
+          17088,
+          17854,
+          18049,
+          18548,
+          19808,
+          20831,
+          21280,
+          22811,
+          23253,
+          24287,
+          24647,
+          24786,
+          24958,
+          25055,
+          25971,
+          26068,
+          26107,
+          27500,
+          27705,
+          27910,
+          28044,
+          28050,
+          28061,
+          28258,
+          28835,
+          28992,
+          29408,
+          29843,
+          30657,
+          30695,
+          31433,
+          31825,
+          31888,
+          32183,
+          32319,
+          32545,
+          32671,
+          32683,
+          33463,
+          33542,
+          33713,
+          34015,
+          34168,
+          34233,
+          34300,
+          35234,
+          35660,
+          35878,
+          35901,
+          35987,
+          36576,
+          36931,
+          36976,
+          37389,
+          37691,
+          38676,
+          38728,
+          40068,
+          41017,
+          41096,
+          41580,
+          41877,
+          42794,
+          43082,
+          44776,
+          44974,
+          47374,
+          48116,
+          48198,
+          48585,
+          48773,
+          49220,
+          49691,
+          49996,
+          50635,
+          50884,
+          51707,
+          52501,
+          52800,
+          53149,
+          53938,
+          54984,
+          55088,
+          56045,
+          56325,
+          56453,
+          56651,
+          56847,
+          57462,
+          57615,
+          59064,
+          59653,
+          59720,
+          60505,
+          60700,
+          61106,
+          61196,
+          62464,
+          63830,
+          63888,
+          65091,
+          30,
+          3987,
+          5817,
+          39723,
+          42416,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11604,
+          11825,
+          12253,
+          14262,
+          15671,
+          16387,
+          17088,
+          21280,
+          24287,
+          24647,
+          24786,
+          24958,
+          27500,
+          27705,
+          28050,
+          30657,
+          32183,
+          33463,
+          34015,
+          35901,
+          41017,
+          41877,
+          48116,
+          48773,
+          49996,
+          54984,
+          56045,
+          60505,
+          61196,
+          63888
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 12,
+          "int": 9
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Ice Shot",
+            "supports": [
+              "Elemental Armament II",
+              "Ricochet II",
+              "Ice Bite II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Snipe",
+            "supports": [
+              "Window of Opportunity II",
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Rakiata's Flow"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ice-Tipped Arrows",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Short Fuse I",
+              "Longshot II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Durability I"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Freezing Mark",
+            "supports": [
+              "Mark of Siphoning II",
+              "Charged Mark",
+              "Prolonged Duration II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Cooldown Recovery II",
+              "Rapid Casting II",
+              "Tireless",
+              "Reprieve"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Knockback",
+              "Pin",
+              "Pinned"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Longshot II",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Ice Shot",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Deliberation",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Ice Shot",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Deliberation",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Guardian Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 7 to 16 Physical Damage",
+              "19% increased Attack Speed",
+              "105% increased Physical Damage",
+              "Leeches 4.9% of Physical Damage as Mana",
+              "Adds 33 to 47 Cold Damage",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Volant Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "45% increased Damage with Bow Skills",
+              "40% increased Projectile Speed",
+              "+1 to Level of all Projectile Skills",
+              "16% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Hyrri's Ire",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "77% increased Evasion Rating",
+              "+207 to Evasion Rating",
+              "+159 to maximum Life",
+              "Gain Deflection Rating equal to 15% of Evasion Rating"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "66% increased Evasion Rating",
+              "+139 to maximum Life",
+              "Gain Deflection Rating equal to 15% of Evasion Rating",
+              "Adds 19 to 32 Physical Damage to Attacks"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "55% increased Evasion Rating",
+              "+139 to maximum Life",
+              "Gain Deflection Rating equal to 15% of Evasion Rating"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Leech 7.9% of Physical Attack Damage as Life",
+              "+119 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Leech 7.9% of Physical Attack Damage as Life",
+              "+119 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+159 to maximum Life",
+              "+48 to Spirit",
+              "50% increased Evasion Rating",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Infused Edge"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Wide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Valako's Roar",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Phoenix Curio",
+            "mods": [
+              "Radius Notable Effect New",
+              "Radius Damage Vs Rare Or Unique",
+              "Radius Evasion",
+              "Radius Attack Critical Chance"
+            ]
+          },
+          {
+            "name": "Damnation Dew",
+            "mods": [
+              "Cold Penetration",
+              "Critical Chance",
+              "Critical Damage",
+              "Attack Damage"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          336,
+          2582,
+          3209,
+          3431,
+          3543,
+          4157,
+          4806,
+          5305,
+          5802,
+          9050,
+          11604,
+          11825,
+          12078,
+          12253,
+          13624,
+          13783,
+          13828,
+          14262,
+          14539,
+          15438,
+          15625,
+          15671,
+          16142,
+          16387,
+          17088,
+          17854,
+          18049,
+          18548,
+          19808,
+          20831,
+          21280,
+          22811,
+          23253,
+          24287,
+          24647,
+          24786,
+          24958,
+          25055,
+          25971,
+          26068,
+          26107,
+          27500,
+          27705,
+          27910,
+          28044,
+          28050,
+          28061,
+          28258,
+          28835,
+          28992,
+          29408,
+          29843,
+          30657,
+          30695,
+          31433,
+          31825,
+          31888,
+          32183,
+          32319,
+          32545,
+          32671,
+          32683,
+          33463,
+          33542,
+          33713,
+          34015,
+          34168,
+          34233,
+          34300,
+          35234,
+          35660,
+          35878,
+          35901,
+          35987,
+          36576,
+          36931,
+          36976,
+          37389,
+          37691,
+          38676,
+          38728,
+          40068,
+          41017,
+          41096,
+          41580,
+          41877,
+          42794,
+          43082,
+          44776,
+          44974,
+          47374,
+          48116,
+          48198,
+          48585,
+          48773,
+          49220,
+          49691,
+          49996,
+          50635,
+          50884,
+          51707,
+          52501,
+          52800,
+          53149,
+          53938,
+          54984,
+          55088,
+          56045,
+          56325,
+          56453,
+          56651,
+          56847,
+          57462,
+          57615,
+          59064,
+          59653,
+          59720,
+          60505,
+          60700,
+          61106,
+          61196,
+          62464,
+          63830,
+          63888,
+          65091,
+          30,
+          3987,
+          5817,
+          39723,
+          42416,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11604,
+          11825,
+          12253,
+          14262,
+          15671,
+          16387,
+          17088,
+          21280,
+          24287,
+          24647,
+          24786,
+          24958,
+          27500,
+          27705,
+          28050,
+          30657,
+          32183,
+          33463,
+          34015,
+          35901,
+          41017,
+          41877,
+          48116,
+          48773,
+          49996,
+          54984,
+          56045,
+          60505,
+          61196,
+          63888
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 12,
+          "int": 9
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Ice Shot",
+            "supports": [
+              "Elemental Armament II",
+              "Ice Bite II",
+              "Ricochet II",
+              "Rapid Attacks II",
+              "Cold Attunement"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Snipe",
+            "supports": [
+              "Window of Opportunity II",
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Rakiata's Flow"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ice-Tipped Arrows",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Short Fuse I",
+              "Longshot II"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Durability I"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Freezing Mark",
+            "supports": [
+              "Mark of Siphoning II",
+              "Charged Mark",
+              "Prolonged Duration II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Cooldown Recovery II",
+              "Rapid Casting II",
+              "Tireless",
+              "Reprieve"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Pin",
+              "Pinned",
+              "Knockback",
+              "Vitality I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Longshot II",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Ice Shot",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Deliberation",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Ice Shot",
+              "Elemental Armament II",
+              "Rapid Attacks II",
+              "Deliberation",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Warmonger Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "179% increased Physical Damage",
+              "79% increased Physical Damage",
+              "+200 to Accuracy Rating",
+              "Adds 39 to 66 Physical Damage",
+              "19% increased Attack Speed",
+              "Bow Attacks have +200% Surpassing chance to fire an additional Projectile",
+              "+4 to Level of all Projectile Skills"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Primed Quiver (Unique)",
+            "unique": true,
+            "itemClass": "Quivers",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Hyrri's Ire",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+174 to maximum Life",
+              "100% increased Evasion Rating",
+              "+181 to Evasion Rating",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+149 to maximum Life",
+              "100% increased Evasion Rating",
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "+149 to maximum Life",
+              "100% increased Evasion Rating",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Absent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+149 to maximum Life",
+              "+40 to Spirit",
+              "50% increased Evasion Rating",
+              "+3 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Heavy Frost"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+174 to maximum Life",
+              "+124 to maximum Mana",
+              "33% increased Charm Effect Duration"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Phoenix Curio",
+            "mods": [
+              "Radius Notable Effect New",
+              "Radius Damage Vs Rare Or Unique",
+              "Radius Evasion",
+              "Radius Attack Critical Chance"
+            ]
+          },
+          {
+            "name": "Damnation Dew",
+            "mods": [
+              "Cold Penetration",
+              "Critical Chance",
+              "Critical Damage",
+              "Attack Damage"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

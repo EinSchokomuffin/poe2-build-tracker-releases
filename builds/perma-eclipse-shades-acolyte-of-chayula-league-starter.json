@@ -2740,5 +2740,1564 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mid-endgame",
+        "label": "Early-Mid Endgame",
+        "phase": "early",
+        "nodes": [
+          162,
+          722,
+          1506,
+          2024,
+          2802,
+          3251,
+          3419,
+          3463,
+          4059,
+          4157,
+          4328,
+          4346,
+          4423,
+          4519,
+          4552,
+          5207,
+          7207,
+          7576,
+          8908,
+          9782,
+          10131,
+          10364,
+          10382,
+          10451,
+          11604,
+          13711,
+          13724,
+          14715,
+          14725,
+          16013,
+          16140,
+          16387,
+          16705,
+          17088,
+          17215,
+          17668,
+          18314,
+          18744,
+          19206,
+          20677,
+          20782,
+          20820,
+          21336,
+          22613,
+          24165,
+          24958,
+          25226,
+          25557,
+          26885,
+          27910,
+          28021,
+          29306,
+          29408,
+          30562,
+          30973,
+          31286,
+          31765,
+          31840,
+          31888,
+          32399,
+          32671,
+          33463,
+          33866,
+          34168,
+          34233,
+          34300,
+          34473,
+          35755,
+          35965,
+          36931,
+          37691,
+          38676,
+          40166,
+          40171,
+          41811,
+          41877,
+          42379,
+          42750,
+          42857,
+          44628,
+          46442,
+          46554,
+          47569,
+          48736,
+          49220,
+          49320,
+          49819,
+          51741,
+          52191,
+          52215,
+          52533,
+          52971,
+          53938,
+          54058,
+          54883,
+          55088,
+          56045,
+          56366,
+          56453,
+          57724,
+          57821,
+          58593,
+          59451,
+          59775,
+          60184,
+          60324,
+          61196,
+          62984,
+          63084,
+          1347,
+          11771,
+          32771,
+          34567,
+          34817,
+          50098,
+          52395,
+          60251
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          3251,
+          3463,
+          4059,
+          4328,
+          10131,
+          10382,
+          11604,
+          16387,
+          16705,
+          17088,
+          24165,
+          24958,
+          25557,
+          31765,
+          33463,
+          41877,
+          42379,
+          46554,
+          48736,
+          51741,
+          56045,
+          57821,
+          61196
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 11,
+          "int": 11
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 45,
+          "int": 60
+        },
+        "gems": [
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Rapid Casting II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Blade of Night",
+            "supports": [
+              "Close Combat II",
+              "Chaos Attunement",
+              "Magnified Area II",
+              "Ancestral Call II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shadow Extraction",
+            "supports": [
+              "Heavy Swing",
+              "Close Combat II",
+              "Chaos Attunement",
+              "Ancestral Call II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Cooldown Recovery II",
+              "Efficiency II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shadow Assault",
+            "supports": [
+              "Crescendo II",
+              "Rapid Attacks II",
+              "Stun II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Abundant Remnants II",
+              "Remnant Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Chayula",
+            "supports": [
+              "Magnified Area II",
+              "Chaos Attunement",
+              "Chaos Mastery",
+              "Culling Strike II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Hexed Blade",
+            "itemClass": "Daggers",
+            "mods": [
+              "132% increased Physical Damage",
+              "Adds 5 to 118 Lightning Damage",
+              "+129 to Accuracy Rating",
+              "+2 to Level of all Melee Skills",
+              "Leeches 8.66% of Physical Damage as Mana",
+              "15% increased Light Radius"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ritual Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "93% increased Physical Damage",
+              "Adds 13 to 35 Physical Damage",
+              "Adds 59 to 87 Fire Damage",
+              "+27 to Dexterity",
+              "Causes 57% increased Stun Buildup",
+              "58% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Slim Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "+77 to Accuracy Rating",
+              "+10% to Critical Damage Bonus",
+              "5% increased Light Radius",
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Bandit Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Assassin Garb",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+130 to Evasion Rating",
+              "+38 to maximum Energy Shield",
+              "64% increased Evasion and Energy Shield",
+              "+40% to Cold Resistance",
+              "+40% to Lightning Resistance",
+              "16.3 Life Regeneration per second",
+              "+55 to Spirit"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Sorcerous Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+46 to maximum Energy Shield",
+              "+40 to maximum Life",
+              "26% increased Critical Hit Chance",
+              "+37% to Fire Resistance",
+              "+39% to Cold Resistance",
+              "66% increased Energy Shield"
+            ],
+            "runes": [
+              "Rune of Reach"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Engraved Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "100% increased Evasion Rating",
+              "Adds 10 to 13 Physical Damage to Attacks",
+              "Adds 1 to 30 Lightning damage to Attacks",
+              "13% increased Rarity of Items found",
+              "+1 to Level of all Melee Skills",
+              "22% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+16% to Fire Resistance",
+              "+25 to Dexterity",
+              "20% increased Movement Speed",
+              "15% increased Energy Shield",
+              "+305 to Stun Threshold"
+            ],
+            "runes": [
+              "Greater Resolve Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 16 Physical Damage to Attacks",
+              "Adds 1 to 24 Lightning damage to Attacks",
+              "+22 to Evasion Rating",
+              "+19 to Intelligence",
+              "+27% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 20 Physical Damage to Attacks",
+              "Adds 2 to 35 Lightning damage to Attacks",
+              "+16 to maximum Mana",
+              "+31% to Fire Resistance",
+              "4 Life Regeneration per second",
+              "+33% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+37 to maximum Life",
+              "+29 to maximum Mana",
+              "+33 to Spirit",
+              "+1 to Level of all Projectile Skills",
+              "+5 to all Attributes",
+              "+15% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+203 to Armour",
+              "+116 to maximum Life",
+              "+86 to maximum Mana",
+              "+12 to Strength",
+              "+16% to Fire Resistance",
+              "+40% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "50% increased Recovery rate",
+              "32% Chance to gain a Charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "29% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Melee Damage",
+              "Presence Radius",
+              "Sanddisk Area"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Shapeshift Damage",
+              "Spell Damage",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mid-late-endgame",
+        "label": "Mid-Late Endgame",
+        "phase": "mid",
+        "nodes": [
+          162,
+          722,
+          1506,
+          3251,
+          3419,
+          3463,
+          4059,
+          4157,
+          4328,
+          4346,
+          4423,
+          4519,
+          4552,
+          5207,
+          7207,
+          8908,
+          9782,
+          10131,
+          10364,
+          10382,
+          10451,
+          11604,
+          12249,
+          12761,
+          13711,
+          13724,
+          14715,
+          14725,
+          15343,
+          15775,
+          16013,
+          16140,
+          16387,
+          16705,
+          17088,
+          17215,
+          17367,
+          17668,
+          18314,
+          18744,
+          19156,
+          19206,
+          19355,
+          20024,
+          20677,
+          20782,
+          20820,
+          21336,
+          22613,
+          24165,
+          25226,
+          25557,
+          26034,
+          26556,
+          26885,
+          27910,
+          28021,
+          29306,
+          29408,
+          30562,
+          30973,
+          31286,
+          31765,
+          31840,
+          31888,
+          32399,
+          32671,
+          33463,
+          34168,
+          34233,
+          34300,
+          34324,
+          34473,
+          35755,
+          36931,
+          37691,
+          38676,
+          40166,
+          40171,
+          41811,
+          42078,
+          42379,
+          42750,
+          42805,
+          42857,
+          44223,
+          44628,
+          46442,
+          46554,
+          47569,
+          48736,
+          49220,
+          49320,
+          49356,
+          50587,
+          50755,
+          51741,
+          52191,
+          52215,
+          52533,
+          52971,
+          53938,
+          54058,
+          54883,
+          55088,
+          56045,
+          56366,
+          56453,
+          56838,
+          57724,
+          57821,
+          58593,
+          59451,
+          59657,
+          59775,
+          60184,
+          60239,
+          60324,
+          61196,
+          62230,
+          62984,
+          63084,
+          1347,
+          11771,
+          32771,
+          34567,
+          34817,
+          50098,
+          52395,
+          60251
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          3251,
+          3463,
+          4059,
+          4328,
+          10131,
+          10382,
+          11604,
+          15775,
+          16387,
+          16705,
+          17088,
+          24165,
+          25557,
+          31765,
+          33463,
+          42379,
+          46554,
+          48736,
+          51741,
+          56045,
+          57821,
+          61196
+        ],
+        "attributePicks": {
+          "str": 1,
+          "dex": 11,
+          "int": 10
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 60,
+          "int": 70
+        },
+        "gems": [
+          {
+            "skill": "Blade of Night",
+            "supports": [
+              "Close Combat II",
+              "Chaos Attunement",
+              "Magnified Area II",
+              "Ancestral Call II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Cooldown Recovery II",
+              "Efficiency II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shadow Extraction",
+            "supports": [
+              "Heavy Swing",
+              "Close Combat II",
+              "Chaos Attunement",
+              "Ancestral Call II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Rapid Casting II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Shadow Assault",
+            "supports": [
+              "Ancestral Crescendo",
+              "Rapid Attacks II",
+              "Stun II",
+              "Impale",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Jagged Edge",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Archon of Chayula",
+            "supports": [
+              "Stun II",
+              "Impale",
+              "Chaos Attunement",
+              "Prolonged Duration II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Chayula",
+            "supports": [
+              "Magnified Area II",
+              "Chaos Attunement",
+              "Close Combat II",
+              "Impale",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Ornate Knife",
+            "itemClass": "Daggers",
+            "mods": [
+              "Adds 62 to 101 Fire Damage",
+              "85% increased Physical Damage",
+              "+21 to Accuracy Rating",
+              "+2 to Level of all Attack Skills",
+              "57% increased Critical Hit Chance",
+              "Ambushing Hits inflict Corrupted Blood equal to 30% of Damage"
+            ],
+            "runes": [
+              "Fenumus' Rune of Agony"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ritual Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "Causes 51% increased Stun Buildup",
+              "+25 to Dexterity",
+              "Adds 47 to 74 Fire Damage",
+              "85% increased Physical Damage",
+              "Adds 13 to 23 Physical Damage",
+              "57% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Slim Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "+77 to Accuracy Rating",
+              "+10% to Critical Damage Bonus",
+              "5% increased Light Radius",
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Bandit Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Reckoner Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+115 to Evasion Rating",
+              "+35 to maximum Energy Shield",
+              "40% increased Evasion and Energy Shield",
+              "+46 to maximum Life",
+              "+35% to Cold Resistance",
+              "22.4 Life Regeneration per second",
+              "+24 to Evasion Rating",
+              "+10 to maximum Energy Shield",
+              "28% increased Evasion and Energy Shield",
+              "+34% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Sorcerous Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+46 to maximum Energy Shield",
+              "+40 to maximum Life",
+              "26% increased Critical Hit Chance",
+              "+37% to Fire Resistance",
+              "+39% to Cold Resistance",
+              "66% increased Energy Shield"
+            ],
+            "runes": [
+              "Rune of Reach"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Runeforged Engraved Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "11% increased Rarity of Items found",
+              "Adds 6 to 12 Physical Damage to Attacks",
+              "Adds 1 to 28 Lightning damage to Attacks",
+              "92% increased Evasion Rating",
+              "+2 to Level of all Melee Skills",
+              "17% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "+90 to maximum Mana",
+              "+33 to Intelligence",
+              "+37% to Lightning Resistance",
+              "71% increased Energy Shield",
+              "+31% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 16 Physical Damage to Attacks",
+              "Adds 1 to 24 Lightning damage to Attacks",
+              "+22 to Evasion Rating",
+              "+19 to Intelligence",
+              "+27% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 20 Physical Damage to Attacks",
+              "Adds 2 to 35 Lightning damage to Attacks",
+              "+16 to maximum Mana",
+              "+31% to Fire Resistance",
+              "4 Life Regeneration per second",
+              "+33% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+47 to Spirit",
+              "+36% to Fire Resistance",
+              "+26% to Lightning Resistance",
+              "+52 to maximum Energy Shield",
+              "20% increased Global Armour, Evasion and Energy Shield",
+              "+3 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+203 to Armour",
+              "+116 to maximum Life",
+              "+86 to maximum Mana",
+              "+12 to Strength",
+              "+16% to Fire Resistance",
+              "+40% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "30% of Recovery applied Instantly",
+              "27% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "50% increased Recovery rate",
+              "32% Chance to gain a charge when you kill an enemy"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Melee Damage",
+              "Presence Radius",
+              "Sanddisk Area"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Shapeshift Damage",
+              "Spell Damage",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "late-endgame",
+        "label": "Late Endgame",
+        "phase": "late",
+        "nodes": [
+          162,
+          722,
+          1506,
+          3251,
+          3419,
+          3463,
+          4059,
+          4157,
+          4328,
+          4346,
+          4423,
+          4519,
+          5207,
+          7207,
+          8908,
+          9782,
+          10131,
+          10364,
+          10382,
+          10451,
+          11604,
+          12249,
+          12761,
+          13711,
+          13724,
+          14715,
+          14725,
+          16387,
+          16705,
+          17088,
+          17367,
+          18314,
+          18744,
+          19156,
+          19206,
+          19355,
+          20024,
+          20677,
+          20820,
+          21336,
+          22613,
+          24165,
+          24958,
+          25226,
+          25557,
+          25809,
+          26556,
+          27910,
+          28021,
+          29306,
+          29408,
+          30562,
+          30973,
+          31765,
+          31840,
+          31888,
+          32399,
+          32671,
+          33463,
+          34168,
+          34233,
+          34300,
+          34324,
+          34473,
+          35755,
+          36130,
+          36479,
+          36778,
+          36931,
+          37691,
+          38296,
+          38676,
+          40166,
+          40171,
+          41877,
+          42078,
+          42379,
+          42747,
+          42750,
+          42857,
+          44223,
+          44628,
+          46442,
+          46554,
+          47569,
+          48736,
+          48974,
+          49220,
+          49320,
+          49356,
+          50587,
+          50755,
+          51741,
+          52191,
+          52215,
+          52533,
+          52971,
+          53938,
+          53941,
+          53958,
+          54058,
+          55088,
+          56045,
+          56349,
+          56366,
+          56453,
+          57821,
+          58593,
+          59451,
+          59657,
+          60184,
+          60239,
+          60324,
+          61196,
+          61403,
+          62230,
+          62984,
+          63084,
+          63517,
+          1347,
+          11771,
+          32771,
+          34567,
+          34817,
+          50098,
+          52395,
+          60251
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          3251,
+          3463,
+          4059,
+          4328,
+          10131,
+          10382,
+          11604,
+          16387,
+          16705,
+          17088,
+          24165,
+          24958,
+          25557,
+          31765,
+          33463,
+          41877,
+          42379,
+          46554,
+          48736,
+          51741,
+          56045,
+          57821,
+          61196,
+          61403
+        ],
+        "attributePicks": {
+          "str": 1,
+          "dex": 11,
+          "int": 10
+        },
+        "attributes": {
+          "str": 60,
+          "dex": 55,
+          "int": 75
+        },
+        "gems": [
+          {
+            "skill": "Blade of Night",
+            "supports": [
+              "Close Combat II",
+              "Execute III",
+              "Vorana's Siege",
+              "Esh's Radiance",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Grim Bargain",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shroud",
+            "supports": [
+              "Conceal",
+              "Cooldown Recovery II",
+              "Efficiency II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shadow Extraction",
+            "supports": [
+              "Heavy Swing",
+              "Close Combat II",
+              "Chaos Attunement",
+              "Ancestral Call II",
+              "Execute III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eclipse",
+            "supports": [
+              "Glorious Carnage",
+              "Rapid Casting II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Shadow Assault",
+            "supports": [
+              "Ancestral Crescendo",
+              "Rapid Attacks II",
+              "Stun II",
+              "Execute III",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Remnant Potency",
+              "Harmonic Remnants II",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Archon of Chayula",
+            "supports": [
+              "Stun II",
+              "Impale",
+              "Chaos Attunement",
+              "Prolonged Duration II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Chayula",
+            "supports": [
+              "Magnified Area II",
+              "Chaos Attunement",
+              "Impale",
+              "Chaos Mastery",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Into the Breach",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency",
+              "Abundant Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Ornate Knife",
+            "itemClass": "Daggers",
+            "mods": [
+              "Adds 62 to 101 Fire Damage",
+              "85% increased Physical Damage",
+              "+21 to Accuracy Rating",
+              "+2 to Level of all Attack Skills",
+              "57% increased Critical Hit Chance",
+              "Ambushing Hits inflict Corrupted Blood equal to 30% of Damage"
+            ],
+            "runes": [
+              "Fenumus' Rune of Agony"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ritual Dagger",
+            "itemClass": "Daggers",
+            "mods": [
+              "Causes 51% increased Stun Buildup",
+              "+25 to Dexterity",
+              "Adds 47 to 74 Fire Damage",
+              "85% increased Physical Damage",
+              "Adds 13 to 23 Physical Damage",
+              "57% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Farrul's Rune of the Hunt"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Slim Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "+77 to Accuracy Rating",
+              "+10% to Critical Damage Bonus",
+              "5% increased Light Radius",
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Bandit Mace",
+            "itemClass": "One Hand Maces",
+            "mods": [
+              "60% chance for Skills to retain 40% of Glory on use"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Reckoner Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+115 to Evasion Rating",
+              "+35 to maximum Energy Shield",
+              "40% increased Evasion and Energy Shield",
+              "+46 to maximum Life",
+              "+35% to Cold Resistance",
+              "22.4 Life Regeneration per second",
+              "+24 to Evasion Rating",
+              "+10 to maximum Energy Shield",
+              "28% increased Evasion and Energy Shield",
+              "+34% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Runeforged Sorcerous Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+46 to maximum Energy Shield",
+              "+40 to maximum Life",
+              "26% increased Critical Hit Chance",
+              "+37% to Fire Resistance",
+              "+39% to Cold Resistance",
+              "66% increased Energy Shield"
+            ],
+            "runes": [
+              "Rune of Reach"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Runeforged Engraved Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "11% increased Rarity of Items found",
+              "Adds 6 to 12 Physical Damage to Attacks",
+              "Adds 1 to 28 Lightning damage to Attacks",
+              "92% increased Evasion Rating",
+              "+2 to Level of all Melee Skills",
+              "17% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "20% increased Movement Speed",
+              "+90 to maximum Mana",
+              "+33 to Intelligence",
+              "+37% to Lightning Resistance",
+              "71% increased Energy Shield",
+              "+31% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 16 Physical Damage to Attacks",
+              "Adds 1 to 24 Lightning damage to Attacks",
+              "+22 to Evasion Rating",
+              "+19 to Intelligence",
+              "+27% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 20 Physical Damage to Attacks",
+              "Adds 2 to 35 Lightning damage to Attacks",
+              "+16 to maximum Mana",
+              "+31% to Fire Resistance",
+              "4 Life Regeneration per second",
+              "+33% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Amber Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+47 to Spirit",
+              "+36% to Fire Resistance",
+              "+26% to Lightning Resistance",
+              "+52 to maximum Energy Shield",
+              "20% increased Global Armour, Evasion and Energy Shield",
+              "+3 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Coward's Legacy",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "30% of Recovery applied Instantly",
+              "27% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 39 Life when Used"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Controlled Metamorphosis",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Shapeshift Damage",
+              "Spell Damage",
+              "14% increased Critical Damage Bonus",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Pale Sovereigns Demand",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "19% increased Critical Damage Bonus"
+            ]
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield",
+              "19% increased Critical Damage Bonus"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

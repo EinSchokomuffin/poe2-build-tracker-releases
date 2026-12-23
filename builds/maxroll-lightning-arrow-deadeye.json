@@ -2133,5 +2133,1796 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early",
+        "label": "Early",
+        "phase": "early",
+        "nodes": [
+          244,
+          2582,
+          3985,
+          4313,
+          5295,
+          5961,
+          6660,
+          6789,
+          7526,
+          7651,
+          9020,
+          11315,
+          11825,
+          12337,
+          12498,
+          12611,
+          16150,
+          17118,
+          17854,
+          18923,
+          18969,
+          21112,
+          21495,
+          21572,
+          21788,
+          22049,
+          22795,
+          23702,
+          25055,
+          25619,
+          25700,
+          26068,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28835,
+          28992,
+          30341,
+          31055,
+          31433,
+          31683,
+          32155,
+          34015,
+          34612,
+          35234,
+          35878,
+          35901,
+          36576,
+          36634,
+          37389,
+          37767,
+          39050,
+          39495,
+          39986,
+          41096,
+          41580,
+          42781,
+          42794,
+          43044,
+          43423,
+          43562,
+          44141,
+          44566,
+          46386,
+          48116,
+          48846,
+          50884,
+          51336,
+          53965,
+          54675,
+          54984,
+          55429,
+          55802,
+          56651,
+          56818,
+          56847,
+          57933,
+          58814,
+          60505,
+          60764,
+          61356,
+          61976,
+          62464,
+          62510,
+          63445,
+          63731,
+          63888,
+          64140,
+          30,
+          3987,
+          5817,
+          12033,
+          39723,
+          42416,
+          46854,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          7526,
+          11825,
+          17118,
+          18923,
+          27500,
+          27705,
+          28050,
+          34015,
+          35901,
+          43044,
+          48116,
+          54984,
+          55802,
+          58814,
+          60505,
+          61976,
+          63888
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 3,
+          "int": 3
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Arrow",
+            "supports": [
+              "Lightning Attunement",
+              "Elemental Armament II",
+              "Multishot II",
+              "Charged Shots II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Rod",
+            "supports": [
+              "Multishot I",
+              "Elemental Armament II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Electrocute"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Cooldown Recovery I",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Elemental Armament II",
+              "Prolonged Duration II",
+              "Overabundance II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Prolonged Duration I",
+              "Lightning Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tame Beast",
+            "supports": [
+              "Loyalty"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Electrocuting Arrow",
+            "supports": [
+              "Prolonged Duration II",
+              "Frantic Rapid Attacks"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Dualstring Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 28 to 41 Physical Damage",
+              "101% increased Physical Damage"
+            ],
+            "runes": [
+              "Greater Storm Rune",
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Volant Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 16 to 31 Cold damage to Attacks",
+              "Adds 12 to 18 Physical Damage to Attacks",
+              "+21 to Dexterity",
+              "15% increased Attack Speed",
+              "30% increased Projectile Speed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+27 to Dexterity",
+              "+41% to Cold Resistance",
+              "+41% to Fire Resistance",
+              "+141 to maximum Life"
+            ],
+            "runes": [
+              "Iron Rune",
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Wrapped Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+22 to Intelligence",
+              "+159 to maximum Life",
+              "18% increased Rarity of Items found",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Stalking Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 1 to 71 Lightning damage to Attacks",
+              "5% increased Attack Speed",
+              "+149 to maximum Life",
+              "+14% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sleek Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+139 to maximum Life",
+              "30% increased Movement Speed",
+              "+40% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+29% to Fire Resistance",
+              "+139 to maximum Life",
+              "25% increased Rarity of Items found",
+              "Adds 19 to 32 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 11 to 16 Physical Damage to Attacks",
+              "+7% to all Elemental Resistances",
+              "+22% to Fire Resistance",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lunar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+31% to Cold Resistance",
+              "+3 to Level of all Projectile Skills",
+              "+61 to maximum Life",
+              "8% increased Rarity of Items found",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life",
+              "+36 to Strength",
+              "+17% to Chaos Resistance",
+              "+30% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Mana on Kill",
+              "Elemental Damage"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Attack Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hybrid",
+        "label": "Hybrid",
+        "phase": "mid",
+        "nodes": [
+          244,
+          2582,
+          3209,
+          3985,
+          4157,
+          4313,
+          5295,
+          5961,
+          6660,
+          6789,
+          7526,
+          7651,
+          9020,
+          10944,
+          11315,
+          11825,
+          12337,
+          12498,
+          12611,
+          14539,
+          14725,
+          15975,
+          16150,
+          17118,
+          17854,
+          18923,
+          18969,
+          20916,
+          21112,
+          21336,
+          21495,
+          21572,
+          21746,
+          21788,
+          22049,
+          22795,
+          24647,
+          25055,
+          25700,
+          26068,
+          26598,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28835,
+          28992,
+          29517,
+          30341,
+          31055,
+          31433,
+          31683,
+          32155,
+          32683,
+          32701,
+          33366,
+          34015,
+          34168,
+          34233,
+          34612,
+          35234,
+          35878,
+          35901,
+          36479,
+          36576,
+          36634,
+          36778,
+          37389,
+          37767,
+          38728,
+          39050,
+          39495,
+          39986,
+          40068,
+          41096,
+          41580,
+          42781,
+          42794,
+          43044,
+          43423,
+          43691,
+          44141,
+          44566,
+          44776,
+          46386,
+          46782,
+          48116,
+          48198,
+          48773,
+          48846,
+          49220,
+          50884,
+          51336,
+          51707,
+          53149,
+          53698,
+          53965,
+          54675,
+          54984,
+          55193,
+          55429,
+          56651,
+          56818,
+          56847,
+          57933,
+          58814,
+          59720,
+          60505,
+          60764,
+          61356,
+          61976,
+          62464,
+          62510,
+          62984,
+          63731,
+          63888,
+          64140,
+          65009,
+          65091,
+          30,
+          3987,
+          5817,
+          12033,
+          39723,
+          42416,
+          46854,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          7526,
+          11825,
+          17118,
+          18923,
+          21746,
+          24647,
+          26598,
+          27500,
+          27705,
+          28050,
+          29517,
+          32701,
+          34015,
+          35901,
+          43044,
+          43691,
+          48116,
+          48773,
+          54984,
+          58814,
+          60505,
+          61976,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 4,
+          "int": 3
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Arrow",
+            "supports": [
+              "Lightning Attunement",
+              "Lightning Exposure",
+              "Elemental Armament II",
+              "Multishot II",
+              "Charged Shots II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Rod",
+            "supports": [
+              "Rapid Attacks II",
+              "Multishot II",
+              "Concentrated Area",
+              "Elemental Armament II",
+              "Deliberation"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Lightning Arrow",
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Electrocute"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Focus",
+              "Elemental Armament II",
+              "Electrocute"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Cooldown Recovery I",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Elemental Armament II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Lightning Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rhoa Mount",
+            "supports": [
+              "Minion Mastery",
+              "Blinding Potency"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Gemini Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 28 to 41 Physical Damage",
+              "101% increased Physical Damage",
+              "Gain 32 Mana per enemy killed",
+              "Adds 1 to 196 Lightning Damage"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Volant Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 16 to 31 Cold damage to Attacks",
+              "Adds 12 to 18 Physical Damage to Attacks",
+              "+21 to Dexterity",
+              "+2 to Level of all Projectile Skills",
+              "15% increased Attack Speed",
+              "30% increased Projectile Speed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Corsair Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+27 to Dexterity",
+              "+30% to Cold Resistance",
+              "+30% to Fire Resistance",
+              "+200 to Evasion Rating",
+              "80% increased Evasion Rating",
+              "+179 to maximum Life"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+22 to Intelligence",
+              "+41 to maximum Energy Shield",
+              "62% increased Energy Shield",
+              "+159 to maximum Life",
+              "18% increased Rarity of Items found",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 10 to 26 Physical Damage to Attacks",
+              "Adds 1 to 71 Lightning damage to Attacks",
+              "5% increased Attack Speed",
+              "+149 to maximum Life",
+              "+14% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Treerunner Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+78 to Evasion Rating",
+              "+24 to maximum Energy Shield",
+              "+139 to maximum Life",
+              "30% increased Movement Speed",
+              "+40% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+29% to Fire Resistance",
+              "+139 to maximum Life",
+              "25% increased Rarity of Items found",
+              "Adds 4 to 68 Lightning damage to Attacks",
+              "Adds 19 to 32 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 11 to 16 Physical Damage to Attacks",
+              "Adds 1 to 50 Lightning damage to Attacks",
+              "+22% to Fire Resistance",
+              "+139 to maximum Life",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+31% to Cold Resistance",
+              "+3 to Level of all Projectile Skills",
+              "+61 to maximum Life",
+              "+34% to Lightning Resistance",
+              "+40 to Spirit"
+            ],
+            "anoint": [
+              "Spectral Ward"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life",
+              "+36 to Strength",
+              "+17% to Chaos Resistance",
+              "+30% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Mana on Kill",
+              "Energy Shield",
+              "Elemental Damage"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Attack Damage",
+              "Projectile Speed",
+              "Attack Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hybrid-endgame",
+        "label": "Hybrid Endgame",
+        "phase": "late",
+        "nodes": [
+          244,
+          2582,
+          3209,
+          3985,
+          4157,
+          4313,
+          5295,
+          5802,
+          5961,
+          6660,
+          6789,
+          7526,
+          7651,
+          9020,
+          10944,
+          11315,
+          11526,
+          11825,
+          12337,
+          12498,
+          12611,
+          14539,
+          14725,
+          15975,
+          16150,
+          17118,
+          17854,
+          18049,
+          18923,
+          18969,
+          20916,
+          21112,
+          21336,
+          21495,
+          21572,
+          21746,
+          21788,
+          22049,
+          22795,
+          24647,
+          25055,
+          25700,
+          26068,
+          26598,
+          27500,
+          27705,
+          28044,
+          28050,
+          28061,
+          28835,
+          28992,
+          29517,
+          30341,
+          31055,
+          31433,
+          31683,
+          32155,
+          32683,
+          32701,
+          33366,
+          34015,
+          34168,
+          34233,
+          35234,
+          35878,
+          35901,
+          36479,
+          36576,
+          36634,
+          36778,
+          37389,
+          37767,
+          38728,
+          38993,
+          39050,
+          39495,
+          39986,
+          40068,
+          41096,
+          41580,
+          42781,
+          42794,
+          43044,
+          43423,
+          43691,
+          44141,
+          44566,
+          44776,
+          46386,
+          46782,
+          47374,
+          48116,
+          48198,
+          48773,
+          48846,
+          49220,
+          50884,
+          51336,
+          51707,
+          53149,
+          53698,
+          53965,
+          54675,
+          54984,
+          55193,
+          55429,
+          56651,
+          56818,
+          56847,
+          57933,
+          58814,
+          59720,
+          60505,
+          60764,
+          61356,
+          61976,
+          62464,
+          62510,
+          62984,
+          63731,
+          63888,
+          64140,
+          65009,
+          65091,
+          30,
+          3987,
+          5817,
+          12033,
+          39723,
+          42416,
+          46854,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          7526,
+          11825,
+          17118,
+          18923,
+          21746,
+          24647,
+          26598,
+          27500,
+          27705,
+          28050,
+          29517,
+          32701,
+          34015,
+          35901,
+          43044,
+          43691,
+          48116,
+          48773,
+          54984,
+          58814,
+          60505,
+          61976,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 4,
+          "int": 3
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Arrow",
+            "supports": [
+              "Fork",
+              "Elemental Armament II",
+              "Multishot II",
+              "Volt",
+              "Innervate"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Rod",
+            "supports": [
+              "Deliberation",
+              "Rapid Attacks II",
+              "Multishot II",
+              "Elemental Armament II",
+              "Rigwald's Ferocity"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Lightning Arrow",
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Elemental Armament II",
+              "Electrocute"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Lightning Attunement",
+              "Elemental Focus",
+              "Elemental Armament II",
+              "Eonyr's Thunder"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Uhtred's Omen"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Rapid Casting I",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Prolonged Duration II",
+              "Elemental Armament II",
+              "Overabundance II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Prolonged Duration I",
+              "Lightning Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rhoa Mount",
+            "supports": [
+              "Minion Mastery",
+              "Surprise Attack"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Gemini Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 28 to 41 Physical Damage",
+              "101% increased Physical Damage",
+              "Adds 8 to 196 Lightning Damage",
+              "19% increased Attack Speed",
+              "+2 to Level of all Projectile Skills"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Volant Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 12 to 18 Physical Damage to Attacks",
+              "15% increased Attack Speed",
+              "30% increased Projectile Speed",
+              "Adds 3 to 59 Lightning damage to Attacks",
+              "+1 to Level of all Projectile Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Corsair Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+27 to Dexterity",
+              "+41% to Cold Resistance",
+              "+41% to Fire Resistance",
+              "+300 to Evasion Rating",
+              "110% increased Evasion Rating",
+              "+250 to maximum Life"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+22 to Intelligence",
+              "+41 to maximum Energy Shield",
+              "62% increased Energy Shield",
+              "+159 to maximum Life",
+              "18% increased Rarity of Items found",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Hand of Wisdom and Action",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Treerunner Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+31 to Intelligence",
+              "+78 to Evasion Rating",
+              "+24 to maximum Energy Shield",
+              "+139 to maximum Life",
+              "30% increased Movement Speed",
+              "+40% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+29% to Fire Resistance",
+              "+139 to maximum Life",
+              "+30 to Intelligence",
+              "25% increased Rarity of Items found",
+              "Adds 4 to 68 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 11 to 16 Physical Damage to Attacks",
+              "Adds 1 to 50 Lightning damage to Attacks",
+              "+22% to Fire Resistance",
+              "+139 to maximum Life",
+              "+30 to Intelligence",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+31% to Cold Resistance",
+              "+3 to Level of all Projectile Skills",
+              "+61 to maximum Life",
+              "+40 to Spirit",
+              "+34% to Lightning Resistance"
+            ],
+            "anoint": [
+              "Spectral Ward"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life",
+              "+36 to Strength",
+              "+17% to Chaos Resistance",
+              "+30% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Mana on Kill",
+              "Elemental Damage",
+              "Energy Shield"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "mana-aspirational",
+        "label": "Mana Aspirational",
+        "phase": "late",
+        "nodes": [
+          2582,
+          3251,
+          3431,
+          3567,
+          4313,
+          5305,
+          6789,
+          7338,
+          7651,
+          8821,
+          10131,
+          10944,
+          11526,
+          11604,
+          11736,
+          11825,
+          12498,
+          12611,
+          14446,
+          14725,
+          15975,
+          16387,
+          17088,
+          17602,
+          17854,
+          18651,
+          18969,
+          19355,
+          20916,
+          21112,
+          21336,
+          21746,
+          21788,
+          22049,
+          22795,
+          24287,
+          24647,
+          25026,
+          25055,
+          25700,
+          25971,
+          26034,
+          26068,
+          26598,
+          26905,
+          27500,
+          28044,
+          28050,
+          28061,
+          28835,
+          28975,
+          28992,
+          29517,
+          30341,
+          31055,
+          31433,
+          31683,
+          31765,
+          32155,
+          32683,
+          32701,
+          33366,
+          34015,
+          34233,
+          34324,
+          34612,
+          35234,
+          35878,
+          35901,
+          36379,
+          36479,
+          36576,
+          36634,
+          36778,
+          37389,
+          37691,
+          37974,
+          39567,
+          40068,
+          41096,
+          41580,
+          42750,
+          42781,
+          42794,
+          42805,
+          43082,
+          43691,
+          44141,
+          46554,
+          46782,
+          47976,
+          48116,
+          48198,
+          48736,
+          49220,
+          50635,
+          50755,
+          50884,
+          51741,
+          53149,
+          53698,
+          54984,
+          55193,
+          55429,
+          56045,
+          56453,
+          56651,
+          56838,
+          56847,
+          57821,
+          59538,
+          59799,
+          60505,
+          60764,
+          61356,
+          61403,
+          61419,
+          62230,
+          62464,
+          62677,
+          62984,
+          63863,
+          63888,
+          65009,
+          30,
+          3987,
+          5817,
+          12033,
+          39723,
+          42416,
+          46854,
+          61461
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          3251,
+          10131,
+          11604,
+          11825,
+          14446,
+          16387,
+          17088,
+          21746,
+          24287,
+          24647,
+          26598,
+          27500,
+          28050,
+          29517,
+          31765,
+          32701,
+          34015,
+          35901,
+          43691,
+          46554,
+          47976,
+          48116,
+          48736,
+          51741,
+          54984,
+          56045,
+          57821,
+          59538,
+          60505,
+          61403,
+          62677,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 0,
+          "dex": 4,
+          "int": 2
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Arrow",
+            "supports": [
+              "Multishot II",
+              "Fork",
+              "Volt",
+              "Innervate",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Rod",
+            "supports": [
+              "Deliberation",
+              "Elemental Armament II",
+              "Multishot II",
+              "Rigwald's Ferocity",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Mirage Deadeye",
+            "supports": [
+              "Lightning Arrow",
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Elemental Armament II",
+              "Electrocute"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area I",
+              "Elemental Focus",
+              "Lightning Attunement",
+              "Elemental Armament II",
+              "Eonyr's Thunder"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Surprise Attack",
+              "Magnified Area I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Uhtred's Omen"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Barrage",
+            "supports": [
+              "Shifting Rapid Casting",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado Shot",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Attacks II",
+              "Overabundance II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Voltaic Mark",
+            "supports": [
+              "Prolonged Duration I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Rhoa Mount",
+            "supports": [
+              "Surprise Attack",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Archmage",
+            "supports": [
+              "Lightning Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mana Tempest",
+            "supports": [
+              "Cooldown Recovery II",
+              "Slow Potency",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Gemini Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 39 to 66 Physical Damage",
+              "179% increased Physical Damage",
+              "Adds 10 to 234 Lightning Damage",
+              "+4 to Level of all Projectile Skills",
+              "Bow Attacks have +200% Surpassing chance to fire an additional Projectile",
+              "19% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Volant Quiver (Unique)",
+            "unique": true,
+            "itemClass": "Quivers",
+            "mods": []
+          },
+          {
+            "place": "body",
+            "name": "Morior Invictus",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+22 to Intelligence",
+              "+73 to maximum Energy Shield",
+              "100% increased Energy Shield",
+              "18% increased Rarity of Items found",
+              "+27% to Chaos Resistance",
+              "+149 to maximum Mana"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Hand of Wisdom and Action",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": []
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+31 to Intelligence",
+              "30% increased Movement Speed",
+              "+23% to Chaos Resistance",
+              "100% increased Evasion and Energy Shield",
+              "+124 to maximum Mana"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+16% to all Elemental Resistances",
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "+30 to Intelligence",
+              "25% increased Rarity of Items found",
+              "+179 to maximum Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "+22% to Fire Resistance",
+              "+30 to Intelligence",
+              "+179 to maximum Mana",
+              "18% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+23% to Chaos Resistance",
+              "+3 to Level of all Projectile Skills",
+              "41% increased maximum Energy Shield",
+              "+40 to Spirit",
+              "+179 to maximum Mana",
+              "+33 to Intelligence"
+            ],
+            "anoint": [
+              "Stormcharged"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Headhunter",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Mana on Kill",
+              "Damagefrom Mana",
+              "Elemental Damage"
+            ]
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

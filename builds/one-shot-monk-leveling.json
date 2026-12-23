@@ -2245,5 +2245,927 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "low-budget-endgame",
+        "label": "Low Budget Endgame",
+        "phase": "early",
+        "source": {
+          "name": "SPIN TO WIN - Whirling Assault Invoker Monk",
+          "url": "https://mobalytics.gg/poe-2/builds/spin-to-win-whirling-assault-invoker-monk",
+          "author": "Scorpius"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          517,
+          535,
+          722,
+          1420,
+          2113,
+          2254,
+          2582,
+          2732,
+          3215,
+          3251,
+          3336,
+          4157,
+          4346,
+          4519,
+          4536,
+          7054,
+          8569,
+          9642,
+          10131,
+          10364,
+          11252,
+          11598,
+          11604,
+          11672,
+          13724,
+          14267,
+          14446,
+          14666,
+          15775,
+          15975,
+          16705,
+          16790,
+          17088,
+          17602,
+          19355,
+          20024,
+          20236,
+          20677,
+          21142,
+          21336,
+          21984,
+          25070,
+          26034,
+          27176,
+          27705,
+          27910,
+          28044,
+          28835,
+          29408,
+          29959,
+          30615,
+          30808,
+          31765,
+          31888,
+          31950,
+          32763,
+          34168,
+          34300,
+          34324,
+          34621,
+          36231,
+          36931,
+          37514,
+          37691,
+          38541,
+          38676,
+          39037,
+          39911,
+          42750,
+          42805,
+          42857,
+          44223,
+          44516,
+          47177,
+          47976,
+          48030,
+          48773,
+          49220,
+          50755,
+          51741,
+          53938,
+          55088,
+          55829,
+          56045,
+          56265,
+          56360,
+          56453,
+          56838,
+          56847,
+          57821,
+          58329,
+          59538,
+          60362,
+          61196,
+          61403,
+          61601,
+          61834,
+          62230,
+          62436,
+          62984,
+          64643,
+          65204,
+          65393,
+          8143,
+          9994,
+          12876,
+          13065,
+          23415,
+          27686,
+          44357,
+          63236,
+          63713
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          2582,
+          3251,
+          8569,
+          10131,
+          11604,
+          11672,
+          14267,
+          14446,
+          15775,
+          16705,
+          17088,
+          27705,
+          30808,
+          31765,
+          31950,
+          39037,
+          47177,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          58329,
+          59538,
+          61196,
+          61403
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 5,
+          "int": 12
+        },
+        "attributes": {
+          "str": 65,
+          "dex": 45,
+          "int": 60
+        },
+        "gems": [
+          {
+            "skill": "Whirling Assault",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Heavy Swing",
+              "Rage III",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Elemental Armament II",
+              "Pinpoint Critical",
+              "Prolonged Duration II",
+              "Freeze"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Falling Thunder",
+            "supports": [
+              "Fist of War II",
+              "Pinpoint Critical",
+              "Nova Projectiles",
+              "Ricochet II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Mantra of Destruction",
+            "supports": [
+              "Prolonged Duration II",
+              "Mobility",
+              "Charge Profusion II",
+              "Ailith's Chimes"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Armour Break III",
+              "Delayed Gratification"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Profane Ritual",
+              "Charge Profusion II",
+              "Boundless Energy II",
+              "Energy Retention"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area I",
+              "Uruk's Smelting",
+              "Armour Explosion",
+              "Cold Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Freeze",
+              "Pinpoint Critical",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Convalescence",
+            "supports": [
+              "Second Wind I",
+              "Cooldown Recovery I",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Bladed Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "Adds 9 to 16 Cold Damage",
+              "Adds 2 to 30 Lightning Damage",
+              "134% increased Physical Damage",
+              "16% increased Attack Speed",
+              "10% increased Attack Speed",
+              "+1.5% to Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Lizardscale Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "29 Life Regeneration per second",
+              "+35% to Cold Resistance",
+              "+30% to Lightning Resistance",
+              "+25 to maximum Life",
+              "+79 to Evasion Rating",
+              "123% increased Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+40% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "+30% to Lightning Resistance",
+              "+30 to maximum Energy Shield",
+              "84% increased Energy Shield",
+              "19% increased Rarity of Items found"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+25% to Fire Resistance",
+              "+39 to maximum Mana",
+              "97% increased Energy Shield",
+              "Adds 1 to 6 Lightning damage to Attacks",
+              "+2 to Level of all Melee Skills",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Flax Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+20% to Cold Resistance",
+              "+25% to Lightning Resistance",
+              "+30 to maximum Energy Shield",
+              "68% increased Energy Shield",
+              "20% increased Movement Speed",
+              "40% increased Energy Shield Recharge Rate"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 24 to 36 Fire damage to Attacks",
+              "+35% to Fire Resistance",
+              "Adds 4 to 8 Cold damage to Attacks",
+              "Leech 4.9% of Physical Attack Damage as Mana",
+              "Gain 53 Life per enemy killed",
+              "19% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 29 to 45 Fire damage to Attacks",
+              "+30 to Dexterity",
+              "+30 to Intelligence",
+              "+10% to Cold Resistance",
+              "Adds 3 to 6 Physical Damage to Attacks",
+              "Adds 10 to 17 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Crimson Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20 to Dexterity",
+              "+11% to all Elemental Resistances",
+              "+59 to maximum Life",
+              "+70 to maximum Energy Shield",
+              "38% increased maximum Energy Shield",
+              "+1 to Level of all Melee Skills"
+            ],
+            "anoint": [
+              "Subterfuge Mask"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "18 Life Regeneration per second",
+              "+35% to Fire Resistance",
+              "+40% to Lightning Resistance",
+              "+174 to maximum Life",
+              "+124 to maximum Mana",
+              "10% increased Flask Mana Recovery rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "46% increased Charges gained",
+              "70% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "18% reduced Charges per use",
+              "65% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "35% Chance to gain a Charges when you kill an enemy",
+              "Recover 50 Mana when Used"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Arakaali's Gift",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield Recharge",
+              "Plant Damage",
+              "14% increased Critical Hit Chance",
+              "Quarterstaff Freeze Buildup"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "min-maxed-endgame",
+        "label": "Min-Maxed Endgame",
+        "phase": "late",
+        "source": {
+          "name": "SPIN TO WIN - Whirling Assault Invoker Monk",
+          "url": "https://mobalytics.gg/poe-2/builds/spin-to-win-whirling-assault-invoker-monk",
+          "author": "Scorpius"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          535,
+          722,
+          2113,
+          2408,
+          2582,
+          3336,
+          3458,
+          4157,
+          4346,
+          4519,
+          6891,
+          8560,
+          10364,
+          10944,
+          11598,
+          11604,
+          11825,
+          12249,
+          12253,
+          12761,
+          13724,
+          14262,
+          14267,
+          14446,
+          14658,
+          15775,
+          15975,
+          16705,
+          17088,
+          17367,
+          17372,
+          17602,
+          19156,
+          20024,
+          20677,
+          21336,
+          21945,
+          21984,
+          26034,
+          26572,
+          26598,
+          27705,
+          27910,
+          28044,
+          28835,
+          29959,
+          30615,
+          30808,
+          31273,
+          31433,
+          31765,
+          32763,
+          33366,
+          34015,
+          34168,
+          34324,
+          34621,
+          35696,
+          35901,
+          36231,
+          36931,
+          37691,
+          38342,
+          38541,
+          38676,
+          39569,
+          41017,
+          42750,
+          42794,
+          42805,
+          42857,
+          44223,
+          44516,
+          45609,
+          47514,
+          47976,
+          48116,
+          48198,
+          48773,
+          49220,
+          51741,
+          53938,
+          54984,
+          55088,
+          55193,
+          56045,
+          56265,
+          56453,
+          56761,
+          56776,
+          56838,
+          56847,
+          57821,
+          59538,
+          59694,
+          59798,
+          60735,
+          61196,
+          61403,
+          61601,
+          61718,
+          61834,
+          62841,
+          62984,
+          65204,
+          7621,
+          8143,
+          9994,
+          13065,
+          17268,
+          23415,
+          23587,
+          25434,
+          63236
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          2408,
+          2582,
+          11604,
+          11825,
+          12253,
+          14262,
+          14267,
+          14446,
+          14658,
+          15775,
+          16705,
+          17088,
+          26598,
+          27705,
+          30808,
+          31765,
+          34015,
+          35696,
+          35901,
+          41017,
+          47976,
+          48116,
+          48773,
+          51741,
+          54984,
+          56045,
+          57821,
+          59538,
+          61196,
+          61403
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 9,
+          "int": 18
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 70,
+          "int": 85
+        },
+        "gems": [
+          {
+            "skill": "Whirling Assault",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Rigwald's Ferocity",
+              "Garukhan's Resolve",
+              "Rakiata's Flow"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Prolonged Duration II",
+              "Blazing Critical",
+              "Innervate",
+              "Esh's Radiance"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Mantra of Destruction",
+            "supports": [
+              "Prolonged Duration II",
+              "Mobility",
+              "Charge Profusion II",
+              "Chaos Mastery",
+              "Ailith's Chimes"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Flicker Strike",
+            "supports": [
+              "Hit and Run",
+              "Concentrated Area",
+              "Overextend",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Profane Ritual",
+              "Overabundance II",
+              "Charge Profusion II",
+              "Energy Retention",
+              "Boundless Energy II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Pinpoint Critical",
+              "Elemental Focus",
+              "Oisin's Oath"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Uruk's Smelting",
+              "Armour Explosion",
+              "Deadly Herald",
+              "Uul-Netol's Embrace"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Conflux",
+            "supports": [
+              "Fire Mastery",
+              "Uhtred's Augury",
+              "Dialla's Desire"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area II",
+              "Cool Headed",
+              "Cooldown Recovery II",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Bladed Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "Adds 13 to 231 Lightning Damage",
+              "179% increased Physical Damage",
+              "+6 to Level of all Melee Skills",
+              "+25% to Critical Damage Bonus",
+              "139% increased Elemental Damage with Attacks"
+            ],
+            "runes": [
+              "Soul Core of Citaqualotl",
+              "Saqawal's Rune of the Sky",
+              "Soul Core of Citaqualotl"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+35% to Cold Resistance",
+              "+35% to Lightning Resistance",
+              "+146 to Evasion Rating",
+              "+57 to maximum Energy Shield",
+              "152% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+40% to Fire Resistance",
+              "+45% to Lightning Resistance",
+              "+49 to maximum Life",
+              "+33 to maximum Energy Shield",
+              "+30 to maximum Energy Shield",
+              "84% increased Energy Shield",
+              "34% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 13 to 20 Fire damage to Attacks",
+              "Adds 3 to 59 Lightning damage to Attacks",
+              "+2 to Level of all Melee Skills",
+              "29% increased Critical Damage Bonus",
+              "60% increased effect of Socketed Items"
+            ],
+            "runes": [
+              "The Greatwolf's Rune of Claws",
+              "Idol of Sirrius"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+27% to Chaos Resistance",
+              "91% increased Energy Shield",
+              "35% increased Movement Speed",
+              "19% increased Rarity of Items found",
+              "60% increased effect of Socketed Items"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 29 to 45 Fire damage to Attacks",
+              "+40% to Cold Resistance",
+              "+14% to all Elemental Resistances",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "Adds 1 to 6 Lightning damage to Attacks",
+              "Leech 8.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 16 to 26 Fire damage to Attacks",
+              "+14% to all Elemental Resistances",
+              "+23% to Chaos Resistance",
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "19% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Pearlescent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+22 to all Attributes",
+              "+16% to all Elemental Resistances",
+              "70% increased maximum Energy Shield",
+              "30% increased Global Defences"
+            ],
+            "anoint": [
+              "Overwhelming Strike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ingenuity",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "46% increased Charges gained",
+              "70% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Megalomaniac",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

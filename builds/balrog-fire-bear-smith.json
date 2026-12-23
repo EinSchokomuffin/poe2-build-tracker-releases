@@ -2774,5 +2774,966 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "early",
+        "nodes": [
+          1200,
+          1865,
+          2864,
+          3446,
+          3608,
+          4527,
+          5663,
+          7716,
+          7972,
+          11275,
+          11786,
+          13241,
+          13279,
+          14205,
+          15494,
+          15522,
+          16845,
+          17348,
+          18157,
+          18684,
+          19598,
+          20749,
+          20874,
+          21387,
+          21390,
+          21762,
+          23570,
+          24630,
+          25753,
+          25990,
+          27082,
+          27296,
+          28304,
+          28982,
+          29447,
+          29611,
+          30141,
+          31805,
+          31903,
+          32474,
+          32564,
+          35265,
+          36629,
+          37258,
+          37484,
+          37519,
+          37612,
+          38646,
+          38876,
+          41031,
+          41768,
+          43461,
+          43584,
+          44461,
+          44659,
+          47931,
+          48670,
+          51299,
+          51561,
+          51749,
+          51921,
+          52298,
+          53719,
+          54232,
+          54934,
+          54998,
+          55131,
+          59777,
+          59785,
+          62498,
+          63114,
+          5386,
+          5852,
+          8525,
+          9988,
+          9997,
+          13772,
+          16276,
+          22541,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          6735,
+          9352,
+          19563,
+          27638,
+          31295,
+          32071,
+          34626,
+          36100,
+          38010,
+          38365,
+          41935,
+          43460,
+          46399,
+          46499,
+          50820,
+          54923,
+          61142,
+          63085,
+          65472
+        ],
+        "weaponSet2": [
+          3949,
+          3988,
+          9324,
+          11525,
+          12418,
+          13856,
+          18073,
+          18496,
+          28613,
+          30334,
+          31373,
+          39598,
+          43939,
+          49952,
+          50561,
+          53030,
+          53329,
+          56214,
+          64724
+        ],
+        "attributeNodes": [
+          1200,
+          2864,
+          3446,
+          4527,
+          13241,
+          13279,
+          16845,
+          20874,
+          21387,
+          21762,
+          23570,
+          27082,
+          27296,
+          28304,
+          28982,
+          29611,
+          30141,
+          31903,
+          32474,
+          35265,
+          36629,
+          37258,
+          37612,
+          38876,
+          41031,
+          41768,
+          44659,
+          47931,
+          48670,
+          51299,
+          51561,
+          51921,
+          52298,
+          53719,
+          54232,
+          59777,
+          59785,
+          62498,
+          63114
+        ],
+        "attributes": {
+          "str": 90,
+          "dex": 10,
+          "int": 25
+        },
+        "gems": [
+          {
+            "skill": "Maul",
+            "supports": [
+              "Rapid Attacks II",
+              "Rage III"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Fire Spell on Hit",
+            "supports": [
+              "Living Bomb",
+              "Overabundance I",
+              "Controlled Destruction",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Fury of the Mountain",
+            "supports": [
+              "Fist of War III",
+              "Elemental Armament II",
+              "Seismic Upheaval"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Fist of War III",
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Rageforged II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Prolonged Duration II",
+              "Rageforged I",
+              "Fiery Death",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Comet",
+              "Efficiency II",
+              "Spell Cascade"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Ancestral Cry",
+              "Prolonged Duration II",
+              "Jagged Ground",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Echoing Cry",
+              "Tireless"
+            ],
+            "weaponSet": 2
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Surge of the Tide",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": [],
+            "runes": [
+              "Guatelitzi's Soul Core of Endurance",
+              "Thane Myrk's Rune of Summer"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Massive Greathammer",
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "Gain 43% of Damage as Extra Fire Damage",
+              "135% increased Physical Damage",
+              "Adds 17 to 30 Physical Damage",
+              "+4 to Level of all Melee Skills"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Ornate Plate",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour"
+            ],
+            "mods": [],
+            "runes": [
+              "Craiceann's Rune of Warding",
+              "Greater Body Rune",
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Commander Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "68% increased Armour"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Mitts",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+100 to maximum Life",
+              "Adds 13 to 27 Fire damage to Attacks",
+              "+1 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Vaal Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+10 to maximum Life",
+              "+31 to Strength",
+              "30% increased Movement Speed",
+              "101% increased Armour"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+80 to maximum Life",
+              "Adds 11 to 21 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+80 to maximum Life",
+              "Adds 11 to 21 Fire damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+140 to maximum Life",
+              "+2 to Level of all Spell Skills"
+            ],
+            "anoint": [
+              "Tides of Change"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Plate Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+100 to maximum Life",
+              "+312 to Armour"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Ruby",
+            "mods": [
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Increased Duration"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uber-endgame",
+        "label": "Uber Endgame",
+        "phase": "late",
+        "nodes": [
+          52,
+          1200,
+          1865,
+          2864,
+          3446,
+          4527,
+          5642,
+          5663,
+          7716,
+          7721,
+          7972,
+          11275,
+          11392,
+          11433,
+          11786,
+          13241,
+          13279,
+          14205,
+          15494,
+          15522,
+          16845,
+          16878,
+          17348,
+          17885,
+          18157,
+          18684,
+          19598,
+          19794,
+          20874,
+          21387,
+          21390,
+          21762,
+          23570,
+          23630,
+          24630,
+          25753,
+          25990,
+          27082,
+          27296,
+          28304,
+          28982,
+          29447,
+          29611,
+          30141,
+          31805,
+          31903,
+          32474,
+          32845,
+          35265,
+          35921,
+          36629,
+          37258,
+          37484,
+          37612,
+          38646,
+          39131,
+          41031,
+          41768,
+          43461,
+          43584,
+          44017,
+          44461,
+          44659,
+          44753,
+          46674,
+          47753,
+          47931,
+          48670,
+          51299,
+          51561,
+          51749,
+          51868,
+          51921,
+          52298,
+          53719,
+          54232,
+          54934,
+          54998,
+          59777,
+          59785,
+          59945,
+          62498,
+          63114,
+          64807,
+          64819,
+          5386,
+          5852,
+          8525,
+          9988,
+          9997,
+          13772,
+          16276,
+          22541,
+          60913,
+          64962
+        ],
+        "weaponSet1": [
+          3608,
+          6735,
+          8171,
+          9352,
+          19563,
+          20749,
+          31295,
+          32071,
+          32564,
+          34305,
+          34626,
+          36100,
+          36250,
+          37519,
+          38365,
+          41935,
+          43460,
+          46499,
+          49214,
+          55131,
+          56368,
+          61142,
+          61393,
+          63085
+        ],
+        "weaponSet2": [
+          2575,
+          3949,
+          9324,
+          11292,
+          11525,
+          20350,
+          22626,
+          23307,
+          26437,
+          28542,
+          28613,
+          30334,
+          39598,
+          42111,
+          43174,
+          43939,
+          45227,
+          47006,
+          51129,
+          53030,
+          53329,
+          56214,
+          56757,
+          64724
+        ],
+        "attributeNodes": [
+          1200,
+          2864,
+          3446,
+          4527,
+          13241,
+          13279,
+          16845,
+          20874,
+          21387,
+          21762,
+          23570,
+          27082,
+          27296,
+          28304,
+          28982,
+          29611,
+          30141,
+          31903,
+          32474,
+          35265,
+          36629,
+          37258,
+          37612,
+          39131,
+          41031,
+          41768,
+          44659,
+          47931,
+          48670,
+          51299,
+          51561,
+          51921,
+          52298,
+          53719,
+          54232,
+          59777,
+          59785,
+          59945,
+          62498,
+          63114,
+          23307
+        ],
+        "attributes": {
+          "str": 110,
+          "dex": 25,
+          "int": 50
+        },
+        "gems": [
+          {
+            "skill": "Maul",
+            "supports": [
+              "Rage III",
+              "Rapid Attacks II",
+              "Helbrym's Hide"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Molten Crash",
+            "supports": [
+              "Fist of War III",
+              "Elemental Armament II",
+              "Momentum",
+              "Vorana's Siege",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Fire Spell on Hit",
+            "supports": [
+              "Living Bomb",
+              "Overabundance I",
+              "Controlled Destruction",
+              "Elemental Focus",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Walking Calamity",
+            "supports": [
+              "Prolonged Duration II",
+              "Rageforged I",
+              "Fiery Death",
+              "Elemental Armament II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ferocious Roar",
+            "supports": [
+              "Ancestral Cry",
+              "Prolonged Duration II",
+              "Jagged Ground",
+              "Elemental Armament II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Elemental Ailment",
+            "supports": [
+              "Comet",
+              "Efficiency II",
+              "Spell Cascade",
+              "Controlled Destruction",
+              "Elemental Focus"
+            ],
+            "weaponSet": 1
+          },
+          {
+            "skill": "Forge Hammer",
+            "supports": [
+              "Fist of War III",
+              "Elemental Armament II",
+              "Magnified Area II",
+              "Rageforged II",
+              "Eternal Flame II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Savage Fury",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Infernal Cry",
+            "supports": [
+              "Raging Cry",
+              "Echoing Cry",
+              "Tireless"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Ancestral Warrior Totem",
+            "supports": [
+              "Armour Breaker",
+              "Urgent Totems III",
+              "Armour Demolisher II",
+              "Elemental Focus"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Barkskin",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Fury of the King",
+            "unique": true,
+            "itemClass": "Talismans",
+            "mods": [],
+            "runes": [
+              "Guatelitzi's Soul Core of Endurance",
+              "Soul Core of Azcapa"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Shyaba",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [],
+            "runes": [
+              "Lesser Adept Rune",
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Conjurer Mantle",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Craiceann's Rune of Warding",
+              "Soul Core of Jiquani"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Cryptic Crown",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour",
+              "energyShield"
+            ],
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+24% to Chaos Resistance",
+              "+202 to maximum Life",
+              "+31 to Intelligence",
+              "140% increased Armour and Energy Shield"
+            ],
+            "runes": [
+              "Hayoxi's Soul Core of Heatproofing"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "+48 to maximum Energy Shield",
+              "92% increased Energy Shield",
+              "+2 to Level of all Melee Skills"
+            ],
+            "runes": [
+              "Topotante's Soul Core of Dampening",
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+140 to maximum Life",
+              "35% increased Movement Speed",
+              "101% increased Energy Shield",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Zalatl's Soul Core of Insulation",
+              "Citaqualotl's Thesis"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+120 to maximum Life",
+              "+168 to Accuracy Rating",
+              "35% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "8% increased Rarity of Items found",
+              "+120 to maximum Life",
+              "+31 to Dexterity",
+              "35% increased Fire Damage"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "19% increased Rarity of Items found",
+              "+140 to maximum Life",
+              "+54 to Spirit",
+              "+3 to Level of all Spell Skills",
+              "20% increased Global Armour, Evasion and Energy Shield"
+            ],
+            "anoint": [
+              "Tides of Change"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Goregirdle",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Undying Hate",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Energy Shield",
+              "Fire Damage And Pen",
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "prefix-heart-of-the-well-",
+              "Fire Penetration",
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Ruby",
+            "mods": [
+              "Fire Penetration",
+              "Attack Damage Energy Shield",
+              "Increased Duration"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2076,5 +2076,1354 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "midgame",
+        "label": "Midgame",
+        "phase": "early",
+        "nodes": [
+          144,
+          326,
+          722,
+          1420,
+          2113,
+          3336,
+          3640,
+          4157,
+          4536,
+          7054,
+          7344,
+          7576,
+          7809,
+          9444,
+          10364,
+          11252,
+          11598,
+          11604,
+          12249,
+          12611,
+          12761,
+          14262,
+          14267,
+          15343,
+          15356,
+          15671,
+          15775,
+          15975,
+          16387,
+          17088,
+          17101,
+          17367,
+          17420,
+          17724,
+          18314,
+          18717,
+          18815,
+          19156,
+          19461,
+          20916,
+          21336,
+          21746,
+          21945,
+          24647,
+          25070,
+          25362,
+          25565,
+          25971,
+          26556,
+          26598,
+          27910,
+          28963,
+          29408,
+          30615,
+          30808,
+          31683,
+          31765,
+          31888,
+          32683,
+          32701,
+          33866,
+          34168,
+          34300,
+          36231,
+          36931,
+          37250,
+          37514,
+          37691,
+          38342,
+          38676,
+          38944,
+          39911,
+          40990,
+          42078,
+          42750,
+          42857,
+          43338,
+          43691,
+          43877,
+          44516,
+          46782,
+          47009,
+          48198,
+          49220,
+          49356,
+          50635,
+          51396,
+          51522,
+          51741,
+          53149,
+          53698,
+          53779,
+          53938,
+          53941,
+          55088,
+          56045,
+          56453,
+          56493,
+          56767,
+          57821,
+          58182,
+          58593,
+          59538,
+          59657,
+          60239,
+          60483,
+          61196,
+          61246,
+          61718,
+          62984,
+          64213,
+          64415,
+          65204,
+          20437,
+          39552,
+          39595,
+          41751,
+          52295,
+          53280,
+          61586,
+          65228
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          11604,
+          14262,
+          14267,
+          15671,
+          15775,
+          16387,
+          17088,
+          21746,
+          24647,
+          26598,
+          30808,
+          31765,
+          32701,
+          43691,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196
+        ],
+        "attributePicks": {
+          "str": 4,
+          "dex": 4,
+          "int": 3
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Falling Thunder",
+            "supports": [
+              "Elemental Armament II",
+              "Perpetual Charge",
+              "Elemental Penetration",
+              "Nova Projectiles"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whirling Assault",
+            "supports": [
+              "Rage III",
+              "Magnified Area II",
+              "Ancestral Call II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Prolonged Duration II",
+              "Perpetual Charge",
+              "Innervate",
+              "Heightened Charges"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Ancestral Call II",
+              "Concentrated Area",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Killing Palm",
+            "supports": [
+              "Thrill of the Kill II",
+              "Blazing Critical",
+              "Charge Profusion II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphoning Strike",
+            "supports": [
+              "Charge Profusion II",
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Reaper's Invocation",
+            "supports": [
+              "Profane Ritual",
+              "Overabundance II",
+              "Compressed Duration II",
+              "Boundless Energy II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Skullcrusher Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "Adds 98 to 126 Cold Damage",
+              "Adds 2 to 212 Lightning Damage",
+              "100% increased Elemental Damage with Attacks",
+              "21% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Nettle Talisman",
+            "itemClass": "Talismans",
+            "mods": [
+              "10% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "110% increased Evasion and Energy Shield",
+              "+179 to maximum Life",
+              "+20% to Chaos Resistance",
+              "+30% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Soaring Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "70% increased Evasion and Energy Shield",
+              "+139 to maximum Life",
+              "+30% to Fire Resistance",
+              "+30% to Cold Resistance",
+              "+30% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Fists of Stone",
+            "itemClass": "Gloves",
+            "mods": [
+              "16% increased Attack Speed",
+              "+2 to Level of all Melee Skills",
+              "100% increased Evasion and Energy Shield",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "Adds 4 to 71 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+41 to Evasion Rating",
+              "+15 to maximum Energy Shield",
+              "70% increased Evasion and Energy Shield",
+              "+30% to Lightning Resistance",
+              "Gain Deflection Rating equal to 17% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 1 to 45 Lightning damage to Attacks",
+              "Adds 15 to 22 Cold damage to Attacks",
+              "+12% to all Elemental Resistances",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "+20% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 11 to 20 Cold damage to Attacks",
+              "Adds 2 to 35 Lightning damage to Attacks",
+              "15% increased Rarity of Items found",
+              "+12% to all Elemental Resistances",
+              "+30% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Stellar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+2 to Level of all Melee Skills",
+              "+24 to all Attributes",
+              "+30 to Spirit"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Shavronne's Satchel",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "For Utopia",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "endgame-crit-endgame-ci",
+        "label": "Endgame (Crit): Endgame (CI)",
+        "phase": "mid",
+        "nodes": [
+          326,
+          722,
+          1420,
+          2113,
+          3336,
+          3458,
+          3640,
+          4157,
+          4536,
+          5335,
+          6891,
+          7054,
+          7338,
+          7847,
+          9444,
+          10364,
+          10944,
+          11252,
+          11598,
+          11604,
+          12249,
+          12761,
+          12925,
+          13419,
+          14262,
+          14267,
+          14446,
+          14958,
+          15343,
+          15671,
+          15775,
+          16387,
+          17088,
+          17101,
+          17367,
+          17548,
+          17602,
+          17724,
+          18818,
+          19027,
+          19156,
+          20024,
+          20916,
+          21156,
+          21380,
+          21746,
+          23915,
+          24647,
+          25070,
+          25362,
+          25971,
+          26034,
+          26556,
+          26598,
+          28963,
+          29408,
+          29517,
+          29959,
+          30615,
+          30808,
+          31765,
+          31888,
+          32671,
+          32683,
+          32701,
+          33366,
+          34168,
+          34300,
+          34324,
+          34623,
+          36231,
+          36479,
+          37250,
+          37514,
+          37691,
+          39569,
+          39911,
+          41529,
+          42078,
+          42750,
+          42805,
+          42857,
+          43691,
+          43877,
+          44223,
+          44516,
+          45609,
+          46782,
+          47009,
+          47976,
+          48773,
+          49220,
+          49356,
+          49461,
+          50635,
+          50912,
+          51396,
+          51522,
+          51741,
+          53149,
+          53698,
+          53779,
+          53941,
+          55088,
+          55193,
+          56045,
+          56265,
+          56349,
+          56453,
+          56493,
+          56776,
+          56838,
+          57821,
+          58692,
+          59538,
+          59657,
+          59694,
+          59798,
+          59799,
+          60239,
+          61196,
+          61403,
+          65204,
+          20437,
+          39552,
+          39595,
+          41751,
+          52295,
+          53280,
+          61586,
+          65228
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          11604,
+          14262,
+          14267,
+          14446,
+          15671,
+          15775,
+          16387,
+          17088,
+          21746,
+          24647,
+          26598,
+          29517,
+          30808,
+          31765,
+          32701,
+          43691,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196,
+          61403
+        ],
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Falling Thunder",
+            "supports": [
+              "Nova Projectiles",
+              "Elemental Armament II",
+              "Garukhan's Resolve",
+              "Perpetual Charge",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whirling Assault",
+            "supports": [
+              "Culmination II",
+              "Ailith's Chimes",
+              "Charge Profusion II",
+              "Efficiency II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Blazing Critical",
+              "Oisin's Oath",
+              "Prolonged Duration II",
+              "Innervate",
+              "Heightened Charges"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Ancestral Call II",
+              "Heft",
+              "Close Combat II",
+              "Elemental Focus",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Uhtred's Exodus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Elemental Armament II",
+              "Longshot II",
+              "Cold Mastery",
+              "Overreach",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Profane Ritual",
+              "Overabundance I",
+              "Acute Affliction",
+              "Boundless Energy II",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Maim",
+              "Close Combat II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sinister Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "160% increased Physical Damage",
+              "Adds 29 to 60 Physical Damage",
+              "120% increased Elemental Damage with Attacks",
+              "+5% to Critical Hit Chance",
+              "28% increased Attack Speed",
+              "+25% to Critical Damage Bonus"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "100% increased Evasion and Energy Shield",
+              "+29 to Evasion Rating",
+              "+10 to maximum Energy Shield",
+              "32% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "+35% to Fire Resistance"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Soaring Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "34% increased Critical Hit Chance",
+              "19% increased Rarity of Items found",
+              "+94 to Evasion Rating",
+              "+29 to maximum Energy Shield",
+              "100% increased Evasion and Energy Shield",
+              "+35% to Fire Resistance",
+              "+35% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Secured Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+78 to Evasion Rating",
+              "+25 to maximum Energy Shield",
+              "+2 to Level of all Melee Skills",
+              "24% increased Critical Damage Bonus",
+              "16% increased Attack Speed"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+35% to Lightning Resistance",
+              "+35% to Cold Resistance",
+              "30% increased Movement Speed",
+              "100% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "19% increased Rarity of Items found",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "Adds 19 to 25 Physical Damage to Attacks",
+              "Adds 16 to 25 Cold damage to Attacks",
+              "+35% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 16 to 25 Cold damage to Attacks",
+              "Adds 1 to 45 Lightning damage to Attacks",
+              "19% increased Rarity of Items found",
+              "18% increased Rarity of Items found",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Absent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "35% increased Evasion Rating",
+              "35% increased maximum Energy Shield",
+              "+2 to Level of all Melee Skills",
+              "38% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "Thaumaturgic Generator"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Shavronne's Satchel",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Time-Lost Sapphire",
+            "mods": [
+              "Radius Critical Damage",
+              "Radius Energy Shield",
+              "Abyss Mod Radius Jewel Prefix Global Defences"
+            ]
+          },
+          {
+            "name": "Time-Lost Emerald",
+            "mods": [
+              "Radius Attack Critical Damage",
+              "Radius Attack Damage",
+              "Radius Attack Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "endgame-crit-best-in-slot",
+        "label": "Endgame (Crit): Best in Slot",
+        "phase": "late",
+        "nodes": [
+          326,
+          722,
+          1420,
+          2113,
+          3336,
+          3458,
+          3640,
+          4157,
+          4536,
+          5335,
+          6891,
+          7054,
+          7338,
+          7847,
+          9444,
+          10364,
+          10944,
+          11252,
+          11598,
+          11604,
+          12249,
+          12761,
+          12925,
+          13419,
+          14262,
+          14267,
+          14446,
+          14958,
+          15343,
+          15671,
+          15775,
+          16387,
+          17088,
+          17101,
+          17367,
+          17548,
+          17602,
+          17724,
+          18818,
+          19027,
+          19156,
+          20024,
+          20916,
+          21156,
+          21380,
+          21746,
+          23915,
+          24647,
+          25070,
+          25362,
+          25971,
+          26034,
+          26556,
+          26598,
+          28963,
+          29408,
+          29517,
+          29959,
+          30615,
+          30808,
+          31765,
+          31888,
+          32671,
+          32683,
+          32701,
+          33366,
+          34168,
+          34300,
+          34324,
+          34623,
+          36231,
+          36479,
+          37250,
+          37514,
+          37691,
+          39569,
+          39911,
+          41529,
+          42078,
+          42750,
+          42805,
+          42857,
+          43691,
+          43877,
+          44223,
+          44516,
+          45609,
+          46782,
+          47009,
+          47976,
+          48773,
+          49220,
+          49356,
+          49461,
+          50635,
+          50912,
+          51396,
+          51522,
+          51741,
+          53149,
+          53698,
+          53779,
+          53941,
+          55088,
+          55193,
+          56045,
+          56265,
+          56349,
+          56453,
+          56493,
+          56776,
+          56838,
+          57821,
+          58692,
+          59538,
+          59657,
+          59694,
+          59798,
+          59799,
+          60239,
+          61196,
+          61403,
+          65204,
+          20437,
+          39552,
+          39595,
+          41751,
+          52295,
+          53280,
+          61586,
+          65228
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          11604,
+          14262,
+          14267,
+          14446,
+          15671,
+          15775,
+          16387,
+          17088,
+          21746,
+          24647,
+          26598,
+          29517,
+          30808,
+          31765,
+          32701,
+          43691,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196,
+          61403
+        ],
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Falling Thunder",
+            "supports": [
+              "Nova Projectiles",
+              "Elemental Armament II",
+              "Garukhan's Resolve",
+              "Perpetual Charge",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whirling Assault",
+            "supports": [
+              "Culmination II",
+              "Ailith's Chimes",
+              "Charge Profusion II",
+              "Efficiency II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Blazing Critical",
+              "Oisin's Oath",
+              "Prolonged Duration II",
+              "Innervate",
+              "Heightened Charges"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Ancestral Call II",
+              "Heft",
+              "Close Combat II",
+              "Elemental Focus",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charge Regulation",
+            "supports": [
+              "Uhtred's Exodus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Elemental Armament II",
+              "Longshot II",
+              "Cold Mastery",
+              "Overreach",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Profane Ritual",
+              "Overabundance I",
+              "Acute Affliction",
+              "Boundless Energy II",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Maim",
+              "Close Combat II",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sinister Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "160% increased Physical Damage",
+              "Adds 29 to 60 Physical Damage",
+              "120% increased Elemental Damage with Attacks",
+              "+5% to Critical Hit Chance",
+              "28% increased Attack Speed",
+              "+25% to Critical Damage Bonus"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "100% increased Evasion and Energy Shield",
+              "+29 to Evasion Rating",
+              "+10 to maximum Energy Shield",
+              "32% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "+44% to Fire Resistance",
+              "+33 to Dexterity"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Grinning Mask",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "34% increased Critical Hit Chance",
+              "19% increased Rarity of Items found",
+              "+94 to Evasion Rating",
+              "+29 to maximum Energy Shield",
+              "100% increased Evasion and Energy Shield",
+              "+45% to Fire Resistance",
+              "+45% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Fists of Stone",
+            "itemClass": "Gloves",
+            "mods": [
+              "20% more Global Evasion Rating and Energy Shield",
+              "Attacks Gain 23% of Damage as Extra Cold Damage",
+              "+1.4% to Critical Hit Chance",
+              "+1 to Level of all Melee Skills",
+              "+12% to Quality of all Skills",
+              "Has +4 to Evasion Rating per 2 player levels",
+              "Has +1 to maximum Energy Shield per 2 player levels",
+              "10% chance to gain a Power Charge on Critical Hit"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Daggerfoot Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+45% to Lightning Resistance",
+              "+45% to Cold Resistance",
+              "35% increased Movement Speed",
+              "100% increased Evasion and Energy Shield",
+              "Gain Deflection Rating equal to 23% of Evasion Rating",
+              "+78 to Evasion Rating",
+              "+25 to maximum Energy Shield"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "19% increased Rarity of Items found",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "Adds 19 to 25 Physical Damage to Attacks",
+              "Adds 16 to 25 Cold damage to Attacks",
+              "+45% to Lightning Resistance",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 16 to 25 Cold damage to Attacks",
+              "Adds 1 to 45 Lightning damage to Attacks",
+              "19% increased Rarity of Items found",
+              "18% increased Rarity of Items found",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Absent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+50 to Spirit",
+              "50% increased maximum Energy Shield",
+              "+3 to Level of all Melee Skills",
+              "+18 to all Attributes"
+            ],
+            "anoint": [
+              "Thaumaturgic Generator"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Time-Lost Sapphire",
+            "mods": [
+              "Radius Critical Damage",
+              "Radius Energy Shield",
+              "Abyss Mod Radius Jewel Prefix Global Defences"
+            ]
+          },
+          {
+            "name": "Time-Lost Emerald",
+            "mods": [
+              "Radius Attack Critical Damage",
+              "Radius Attack Damage",
+              "Radius Attack Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": []
+          },
+          {
+            "name": "Diamond",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

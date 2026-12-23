@@ -2927,5 +2927,1761 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "t15-maps-2div",
+        "label": "T15 Maps (2Div)",
+        "phase": "early",
+        "nodes": [
+          1755,
+          2653,
+          3025,
+          3251,
+          3492,
+          4739,
+          5186,
+          5314,
+          6800,
+          8483,
+          8616,
+          10131,
+          11672,
+          11741,
+          11788,
+          12367,
+          13537,
+          14355,
+          14446,
+          14543,
+          15885,
+          17107,
+          18845,
+          19112,
+          22141,
+          23939,
+          25970,
+          26762,
+          28002,
+          28544,
+          29009,
+          30494,
+          30896,
+          30979,
+          31326,
+          32194,
+          32438,
+          33730,
+          34058,
+          35380,
+          36358,
+          37974,
+          38300,
+          38732,
+          38856,
+          39131,
+          39716,
+          39886,
+          40783,
+          41965,
+          42680,
+          44299,
+          44373,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47055,
+          47177,
+          47555,
+          47759,
+          47931,
+          48030,
+          48736,
+          49172,
+          49357,
+          49455,
+          49512,
+          49938,
+          50423,
+          50816,
+          51184,
+          51797,
+          54521,
+          54911,
+          55149,
+          56935,
+          57373,
+          57710,
+          58022,
+          59362,
+          59376,
+          61403,
+          62230,
+          62677,
+          1579,
+          3605,
+          10731,
+          18678,
+          28153,
+          32856,
+          43128,
+          58747
+        ],
+        "weaponSet1": [
+          5936,
+          9324,
+          11525,
+          15969,
+          19125,
+          23091,
+          24338,
+          30334,
+          33254,
+          34290,
+          35324,
+          39752,
+          41129,
+          45885,
+          46300,
+          47931,
+          48581,
+          49512,
+          53030,
+          53329,
+          53975,
+          55104,
+          56214,
+          57710,
+          57832,
+          59376,
+          63021,
+          64724,
+          65248
+        ],
+        "weaponSet2": [
+          8540,
+          8569,
+          10131,
+          15180,
+          16499,
+          17711,
+          20718,
+          28229,
+          29652,
+          30979,
+          32009,
+          32194,
+          32951,
+          33180,
+          36639,
+          36814,
+          37991,
+          38732,
+          39280,
+          40345,
+          40783,
+          42290,
+          44669,
+          45230,
+          46989,
+          47177,
+          50485,
+          52254,
+          60269,
+          61444,
+          62677
+        ],
+        "attributeNodes": [
+          3025,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11741,
+          14446,
+          14543,
+          15885,
+          28002,
+          29009,
+          30494,
+          30979,
+          32194,
+          34058,
+          38732,
+          38856,
+          39131,
+          39886,
+          40783,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47177,
+          47555,
+          47931,
+          48736,
+          49357,
+          49512,
+          49938,
+          50423,
+          54521,
+          56935,
+          57710,
+          59362,
+          59376,
+          61403,
+          62677,
+          8569
+        ],
+        "attributePicks": {
+          "str": 12,
+          "dex": 5,
+          "int": 25
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 15,
+          "int": 105
+        },
+        "gems": [
+          {
+            "skill": "Time Snap",
+            "supports": [
+              "Rapid Casting II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time Freeze",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Second Wind I",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Efficiency I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Magnified Area II",
+              "Heightened Curse",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Slow Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Powered by Verisium",
+            "supports": [
+              "Efficiency II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Stormfire",
+              "Prolonged Duration I",
+              "Withering Touch"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado",
+            "supports": [
+              "Morgana's Tempest",
+              "Acrimony",
+              "Magnified Area II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Incinerate",
+            "supports": [
+              "Scouring Flame",
+              "Considered Casting",
+              "Fire Mastery",
+              "Concentrated Area",
+              "Burgeon II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frostflame Nova",
+            "supports": [
+              "Rapid Casting I",
+              "Freeze"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphon Elements",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "35% reduced Attribute Requirements",
+              "+5 to Level of all Fire Spell Skills",
+              "67% increased Mana Regeneration Rate",
+              "Gain 49% of Damage as Extra Chaos Damage",
+              "Gain 13% of Elemental Damage as Extra Cold Damage",
+              "+176 to maximum Mana",
+              "+1 to Level of all Spell Skills",
+              "41% increased Cast Speed"
+            ],
+            "runes": [
+              "Astrid's Creativity",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Dueling Wand",
+            "itemClass": "Wands",
+            "mods": [
+              "+85 to maximum Mana",
+              "+3 to Level of all Spell Skills",
+              "23% increased Cast Speed",
+              "Gain 12 Life per enemy killed",
+              "77% increased chance to Shock"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Arvil's Wheel",
+            "unique": true,
+            "itemClass": "Shields",
+            "mods": [
+              "62% increased Armour and Evasion",
+              "+48 to maximum Life",
+              "+45 to maximum Mana",
+              "Lose 1% of maximum Life on Kill",
+              "Lose 1% of maximum Mana on Kill",
+              "48% increased Skill Effect Duration"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacrosanctum",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [
+              "94% increased Armour and Energy Shield",
+              "+24 to Strength",
+              "+27 to Intelligence",
+              "+19% to Chaos Resistance",
+              "16% of Damage taken Recouped as Life",
+              "Damage taken Recouped as Life is also Recouped as Energy Shield"
+            ],
+            "runes": [
+              "Rune of the Blossom",
+              "Warding Rune of Reinforcement"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "54% increased Energy Shield",
+              "+175 to maximum Life",
+              "+24% to Fire Resistance",
+              "+39% to Cold Resistance",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Estazunti's Soul Core of Convalescence"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Runeforged Elegant Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "88% increased Evasion and Energy Shield",
+              "+31 to maximum Life",
+              "+69 to maximum Mana",
+              "+40% to Cold Resistance",
+              "Gain 14 Mana per enemy killed",
+              "20% increased Duration of Damaging Ailments on Enemies"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Runeforged Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "54% increased Evasion and Energy Shield",
+              "+118 to maximum Mana",
+              "+21% to Fire Resistance",
+              "+40% to Lightning Resistance",
+              "47% reduced Freeze Duration on you"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "18% increased Lightning Damage",
+              "38% increased Chaos Damage",
+              "+136 to maximum Mana",
+              "+32 to Dexterity",
+              "+42% to Fire Resistance",
+              "Gain 15 Mana per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Blackflame",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Mana Regeneration Rate",
+              "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+              "91% increased Ignite Magnitude",
+              "74% reduced Ignite Duration on Enemies",
+              "Withered you inflict also increases Fire Hit Damage Taken",
+              "Withered does not expire on Enemies Ignited by you"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Fireflower",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "11% increased Rarity of Items found",
+              "+3 to Level of all Fire Skills",
+              "36% increased Mana Regeneration Rate",
+              "Take 100 Fire Damage when you Ignite an Enemy"
+            ],
+            "anoint": [
+              "Flamekeeper"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Rawhide Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+213 to Armour",
+              "+35% to Fire Resistance",
+              "19.9 Life Regeneration per second",
+              "Flasks gain 0.43 charges per Second",
+              "53 to 68 Physical Thorns damage",
+              "30% of Fire Damage taken Recouped as Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Blood of the Warrior",
+            "unique": true,
+            "itemClass": "Life Flasks",
+            "mods": [
+              "90% less Life Recovered",
+              "Effect is not removed when Unreserved Life is Filled",
+              "30% of Damage taken during effect Recouped as Life",
+              "Gain 4 Rage when Hit by an Enemy during effect",
+              "No Inherent loss of Rage during effect",
+              "47% increased Duration"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "70% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 226 Guard",
+              "29% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 108 Mana when Used",
+              "23% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ignite Effect",
+              "Life on Kill"
+            ]
+          },
+          {
+            "name": "Prism of Belief",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ailment Effect",
+              "Life Recoup",
+              "Shade Life"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "t15-20div",
+        "label": "T15 (20Div)",
+        "phase": "mid",
+        "nodes": [
+          1755,
+          2653,
+          3025,
+          3251,
+          3492,
+          4061,
+          4739,
+          5186,
+          5314,
+          6800,
+          8483,
+          8616,
+          9324,
+          10131,
+          11672,
+          11741,
+          11788,
+          12367,
+          13500,
+          13537,
+          14355,
+          14446,
+          14543,
+          15885,
+          17107,
+          18845,
+          19112,
+          22141,
+          23939,
+          25970,
+          26762,
+          27491,
+          28002,
+          28544,
+          29009,
+          29432,
+          30334,
+          30494,
+          30896,
+          30979,
+          31326,
+          32194,
+          32438,
+          34058,
+          35380,
+          36358,
+          37974,
+          38300,
+          38732,
+          38856,
+          39131,
+          39716,
+          39886,
+          40783,
+          41965,
+          42680,
+          44299,
+          44373,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47055,
+          47177,
+          47555,
+          47759,
+          47931,
+          48736,
+          49172,
+          49357,
+          49455,
+          49512,
+          49938,
+          50423,
+          50816,
+          51184,
+          51797,
+          54521,
+          54911,
+          55149,
+          55180,
+          56214,
+          56935,
+          57373,
+          57710,
+          58022,
+          59362,
+          59376,
+          61403,
+          62230,
+          62677,
+          1579,
+          3605,
+          10731,
+          18678,
+          28153,
+          32856,
+          43128,
+          58747
+        ],
+        "weaponSet1": [
+          5936,
+          11525,
+          15969,
+          19125,
+          23091,
+          24338,
+          33254,
+          33730,
+          34290,
+          35324,
+          39752,
+          41129,
+          43939,
+          45885,
+          46300,
+          47931,
+          48581,
+          49172,
+          49512,
+          53030,
+          53329,
+          53975,
+          55104,
+          56214,
+          57710,
+          57832,
+          59376,
+          63021,
+          64724,
+          65248
+        ],
+        "weaponSet2": [
+          8540,
+          8569,
+          13294,
+          15180,
+          16499,
+          17711,
+          20718,
+          28229,
+          29652,
+          30979,
+          32009,
+          32194,
+          33180,
+          36639,
+          36814,
+          37991,
+          38732,
+          39990,
+          40345,
+          40783,
+          42290,
+          45230,
+          46989,
+          47177,
+          50485,
+          52254,
+          60269,
+          61444,
+          62677
+        ],
+        "attributeNodes": [
+          3025,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11741,
+          14446,
+          14543,
+          15885,
+          28002,
+          29009,
+          30494,
+          30979,
+          32194,
+          34058,
+          38732,
+          38856,
+          39131,
+          39886,
+          40783,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47177,
+          47555,
+          47931,
+          48736,
+          49357,
+          49512,
+          49938,
+          50423,
+          54521,
+          56935,
+          57710,
+          59362,
+          59376,
+          61403,
+          62677,
+          8569
+        ],
+        "attributePicks": {
+          "str": 12,
+          "dex": 5,
+          "int": 25
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 25,
+          "int": 140
+        },
+        "gems": [
+          {
+            "skill": "Time Snap",
+            "supports": [
+              "Rapid Casting II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time Freeze",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Second Wind I",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Fire",
+            "supports": [
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spellslinger",
+            "supports": [
+              "Tornado",
+              "Growing Storm",
+              "Acrimony"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Slow Potency",
+              "Heightened Curse",
+              "Ritualistic Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tornado",
+            "supports": [
+              "Morgana's Tempest",
+              "Acrimony",
+              "Magnified Area II",
+              "Rapid Casting II",
+              "Swift Affliction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Siphon Elements",
+            "supports": [
+              "Abundant Remnants II",
+              "Harmonic Remnants II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Powered by Verisium",
+            "supports": [
+              "Efficiency II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Incinerate",
+            "supports": [
+              "Scouring Flame",
+              "Considered Casting",
+              "Fire Mastery",
+              "Concentrated Area",
+              "Burgeon II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Stormfire",
+              "Prolonged Duration II",
+              "Withering Touch",
+              "Amplification"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Magnified Area II",
+              "Heightened Curse",
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Frostflame Nova",
+            "supports": [
+              "Rapid Casting II",
+              "Freeze"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "35% reduced Attribute Requirements",
+              "+5 to Level of all Fire Spell Skills",
+              "67% increased Mana Regeneration Rate",
+              "Gain 49% of Damage as Extra Chaos Damage",
+              "Gain 13% of Elemental Damage as Extra Cold Damage",
+              "+176 to maximum Mana",
+              "+1 to Level of all Spell Skills",
+              "41% increased Cast Speed"
+            ],
+            "runes": [
+              "Astrid's Creativity",
+              "Hedgewitch Assandra's Rune of Wisdom"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Dueling Wand",
+            "itemClass": "Wands",
+            "mods": [
+              "+85 to maximum Mana",
+              "+3 to Level of all Spell Skills",
+              "23% increased Cast Speed",
+              "Gain 12 Life per enemy killed",
+              "77% increased chance to Shock"
+            ],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "off2",
+            "name": "Arvil's Wheel",
+            "unique": true,
+            "itemClass": "Shields",
+            "mods": [
+              "62% increased Armour and Evasion",
+              "+48 to maximum Life",
+              "+45 to maximum Mana",
+              "Lose 1% of maximum Life on Kill",
+              "Lose 1% of maximum Mana on Kill",
+              "48% increased Skill Effect Duration"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sacrosanctum",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [
+              "85% increased Armour and Energy Shield",
+              "+20 to Strength",
+              "+20 to Intelligence",
+              "+23% to Chaos Resistance",
+              "20% of Damage taken Recouped as Life",
+              "Damage taken Recouped as Life is also Recouped as Energy Shield"
+            ],
+            "runes": [
+              "Craiceann's Rune of Warding",
+              "Stoat Idol"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Sorcerous Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "88% increased Energy Shield",
+              "+172 to maximum Life",
+              "+44% to Cold Resistance",
+              "+40% to Lightning Resistance",
+              "+20% to Chaos Resistance",
+              "+71 to maximum Mana"
+            ],
+            "runes": [
+              "Estazunti's Soul Core of Convalescence"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+134 to maximum Life",
+              "+51 to maximum Energy Shield",
+              "Adds 11 to 16 Physical Damage to Attacks",
+              "+41% to Fire Resistance",
+              "17% increased Magnitude of Ailments you inflict",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "Snake Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sandsworn Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+133 to maximum Life",
+              "30% increased Energy Shield",
+              "+45% to Fire Resistance",
+              "+41% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "+55 to Stun Threshold",
+              "35% increased Movement Speed"
+            ],
+            "runes": [
+              "Farrul's Rune of the Chase"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 9 Physical Damage to Attacks",
+              "26% increased Fire Damage",
+              "46% increased Chaos Damage",
+              "20% increased Cast Speed",
+              "+35% to Fire Resistance",
+              "+44% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Blackflame",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": [
+              "18% increased Mana Regeneration Rate",
+              "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+              "99% increased Ignite Magnitude",
+              "60% reduced Ignite Duration on Enemies",
+              "Withered you inflict also increases Fire Hit Damage Taken",
+              "Withered does not expire on Enemies Ignited by you"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Fireflower",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [
+              "13% increased Rarity of Items found",
+              "+4 to Level of all Fire Skills",
+              "33% increased Mana Regeneration Rate",
+              "Take 120 Fire Damage when you Ignite an Enemy"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Utility Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+41% to Cold Resistance",
+              "Grants Skill: Purity of Fire",
+              "46 to 79 Physical Thorns damage",
+              "+157 to maximum Life",
+              "34% increased Flask Life Recovery rate",
+              "30% of Fire Damage taken Recouped as Life"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Blood of the Warrior",
+            "unique": true,
+            "itemClass": "Life Flasks",
+            "mods": [
+              "90% less Life Recovered",
+              "Effect is not removed when Unreserved Life is Filled",
+              "30% of Damage taken during effect Recouped as Life",
+              "Gain 4 Rage when Hit by an Enemy during effect",
+              "No Inherent loss of Rage during effect",
+              "47% increased Duration"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "70% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration",
+              "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 226 Guard",
+              "29% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 108 Mana when Used",
+              "23% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ignite Effect",
+              "Life on Kill"
+            ]
+          },
+          {
+            "name": "Prism of Belief",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ailment Effect",
+              "Life Recoup",
+              "Shade Life"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "giga-100-div",
+        "label": "Giga (100+ Div)",
+        "phase": "late",
+        "nodes": [
+          94,
+          858,
+          2138,
+          2732,
+          3025,
+          3041,
+          3251,
+          3492,
+          4059,
+          4739,
+          5186,
+          5314,
+          6800,
+          8483,
+          8616,
+          10131,
+          10382,
+          11672,
+          11788,
+          12367,
+          12419,
+          13537,
+          14355,
+          14446,
+          14543,
+          15885,
+          16790,
+          17107,
+          18407,
+          18913,
+          19112,
+          19125,
+          22419,
+          25557,
+          25970,
+          26762,
+          28544,
+          29009,
+          30979,
+          31326,
+          32194,
+          32438,
+          33254,
+          34058,
+          35380,
+          36358,
+          38300,
+          38732,
+          38856,
+          39037,
+          39716,
+          39886,
+          39987,
+          42680,
+          44299,
+          44373,
+          44733,
+          45885,
+          46358,
+          46554,
+          46604,
+          46819,
+          47055,
+          47177,
+          47555,
+          48736,
+          49357,
+          49455,
+          49512,
+          50423,
+          51184,
+          52241,
+          52454,
+          53697,
+          53975,
+          54521,
+          54911,
+          55104,
+          55149,
+          55180,
+          56063,
+          56935,
+          57373,
+          57710,
+          58022,
+          58115,
+          58387,
+          59362,
+          59376,
+          61403,
+          62677,
+          65393,
+          1579,
+          3605,
+          10731,
+          18678,
+          28153,
+          32856,
+          43128,
+          58747
+        ],
+        "weaponSet1": [
+          3463,
+          4328,
+          4925,
+          15969,
+          19779,
+          20782,
+          23091,
+          24165,
+          24338,
+          25557,
+          26885,
+          34290,
+          34473,
+          35324,
+          41129,
+          42999,
+          45885,
+          46300,
+          46554,
+          48581,
+          52191,
+          54883,
+          57724,
+          57832,
+          59376,
+          59775,
+          63021,
+          63891
+        ],
+        "weaponSet2": [
+          3041,
+          5594,
+          6008,
+          10131,
+          10156,
+          13294,
+          20718,
+          25429,
+          25557,
+          28950,
+          29652,
+          30061,
+          30979,
+          31908,
+          32194,
+          32951,
+          37991,
+          38103,
+          38732,
+          39280,
+          39990,
+          40345,
+          41838,
+          42290,
+          44669,
+          52254,
+          55420,
+          55668,
+          58096,
+          59795
+        ],
+        "attributeNodes": [
+          3025,
+          3041,
+          3251,
+          4059,
+          5314,
+          8616,
+          10131,
+          10382,
+          11672,
+          14446,
+          14543,
+          15885,
+          18407,
+          22419,
+          25557,
+          29009,
+          30979,
+          32194,
+          34058,
+          38732,
+          38856,
+          39037,
+          39886,
+          44733,
+          45885,
+          46358,
+          46554,
+          46819,
+          47177,
+          47555,
+          48736,
+          49357,
+          49512,
+          50423,
+          53697,
+          54521,
+          56935,
+          57710,
+          59362,
+          59376,
+          61403,
+          62677,
+          3463,
+          4328,
+          24165,
+          10156,
+          55668,
+          59795
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 13,
+          "int": 29
+        },
+        "attributes": {
+          "str": 35,
+          "dex": 30,
+          "int": 105
+        },
+        "gems": [
+          {
+            "skill": "Time Snap",
+            "supports": [
+              "Rapid Casting II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Time Freeze",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Second Wind I",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sigil of Power",
+            "supports": [
+              "Magnified Area II",
+              "Efficiency II",
+              "Prolonged Duration II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blink",
+            "supports": [
+              "Cooldown Recovery II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Prolonged Duration II",
+              "Magnified Area II",
+              "Wasting Hex",
+              "Chaos Mastery",
+              "Heightened Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Weakness",
+            "supports": [
+              "Doedre's Undoing",
+              "Spell Cascade",
+              "Imminent Doom",
+              "Efficiency II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Dark Effigy",
+            "supports": [
+              "Esh's Radiance",
+              "Overabundance II",
+              "Chaos Mastery",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Incinerate",
+            "supports": [
+              "Scouring Flame",
+              "Considered Casting",
+              "Extraction",
+              "Concentrated Area",
+              "Burgeon II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blasphemy",
+            "supports": [
+              "Temporal Chains",
+              "Slow Potency",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Dueling Wand",
+            "itemClass": "Wands",
+            "mods": [
+              "+111 to maximum Mana",
+              "+4 to Level of all Fire Spell Skills",
+              "84% increased Flammability Magnitude",
+              "36% increased Decay inflicted",
+              "+2 to maximum number of Elemental Infusions",
+              "38% more Spell Damage"
+            ],
+            "runes": [
+              "Hedgewitch Assandra's Rune of Wisdom",
+              "Jiquani's Soul Core of Malediction"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sunsplinter",
+            "unique": true,
+            "itemClass": "Bucklers",
+            "mods": [
+              "231% increased Evasion Rating",
+              "+2 to Level of all Fire Skills",
+              "+1 to Level of all Cold Skills",
+              "+1 to Level of all Lightning Skills",
+              "+2% to Maximum Fire Resistance",
+              "+3% to Maximum Cold Resistance"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "Chiming Staff",
+            "itemClass": "Staves",
+            "mods": [
+              "+226 to maximum Mana",
+              "35% reduced Attribute Requirements",
+              "+5 to Level of all Chaos Spell Skills",
+              "35% increased Cast Speed",
+              "Gain 26 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Corsair Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "105% increased Evasion Rating",
+              "+34 to maximum Life",
+              "+41% to Fire Resistance",
+              "+42% to Cold Resistance",
+              "+30% to Lightning Resistance",
+              "+58 to Spirit"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "The Vertex",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [
+              "Has no Attribute Requirements",
+              "114% increased Evasion and Energy Shield",
+              "+13% to Chaos Resistance",
+              "Equipment has no Attribute Requirements",
+              "+4 to Level of all Curse Skills"
+            ],
+            "runes": [
+              "Idol of Eeshta"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+134 to maximum Life",
+              "+51 to maximum Energy Shield",
+              "Adds 11 to 16 Physical Damage to Attacks",
+              "+41% to Fire Resistance",
+              "17% increased Magnitude of Ailments you inflict",
+              "60% increased effect of Socketed Augment Items"
+            ],
+            "runes": [
+              "Courtesan Mannan's Rune of Cruelty",
+              "Snake Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Windscream",
+            "unique": true,
+            "itemClass": "Boots",
+            "mods": [
+              "20% increased Movement Speed",
+              "51% increased Energy Shield",
+              "+12 to Intelligence",
+              "Curse Skills have 16% increased Cast Speed",
+              "Curses have no Activation Delay",
+              "Whispers of Doom"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "34% increased Chaos Damage",
+              "+214 to Evasion Rating",
+              "16% increased Rarity of Items found",
+              "20% increased Cast Speed",
+              "+38% to Lightning Resistance",
+              "+33% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 5 to 9 Physical Damage to Attacks",
+              "26% increased Fire Damage",
+              "46% increased Chaos Damage",
+              "20% increased Cast Speed",
+              "+35% to Fire Resistance",
+              "+44% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Azure Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "49% increased Armour",
+              "+20% to Maximum Quality",
+              "+4 to Level of all Spell Skills",
+              "+22% to Fire Resistance",
+              "+21% to Cold Resistance",
+              "50% increased Energy Shield from Equipped Body Armour"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Darkness Enthroned",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "65% more Recovery if used while on Low Life",
+              "25% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "70% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": [
+              "21% increased Duration",
+              "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Also grants 226 Guard",
+              "29% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 108 Mana when Used",
+              "23% reduced Charges per use"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ignite Effect",
+              "Life on Kill"
+            ]
+          },
+          {
+            "name": "Prism of Belief",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "12% increased Chaos Damage",
+              "Ailment Effect",
+              "Life Recoup",
+              "Shade Life"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

@@ -2110,5 +2110,843 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "endgame-mapping-t5",
+        "label": "Endgame Mapping T5+",
+        "phase": "early",
+        "nodes": [
+          712,
+          1448,
+          2582,
+          3665,
+          5191,
+          5802,
+          6530,
+          8789,
+          8791,
+          10041,
+          10315,
+          11825,
+          12893,
+          16150,
+          16484,
+          16568,
+          16938,
+          17118,
+          17600,
+          17702,
+          18049,
+          18519,
+          18548,
+          18923,
+          22049,
+          22368,
+          22795,
+          23961,
+          24269,
+          24287,
+          24786,
+          24922,
+          27048,
+          27705,
+          28050,
+          28142,
+          28414,
+          28992,
+          29930,
+          30657,
+          30910,
+          31129,
+          31826,
+          32185,
+          32763,
+          32799,
+          32943,
+          33585,
+          34015,
+          34201,
+          34478,
+          34702,
+          35234,
+          35660,
+          35901,
+          37266,
+          38463,
+          39495,
+          39986,
+          41861,
+          42781,
+          43064,
+          44684,
+          44699,
+          46386,
+          46882,
+          47088,
+          47374,
+          47375,
+          47853,
+          48116,
+          48773,
+          51048,
+          52568,
+          54984,
+          55429,
+          55664,
+          56651,
+          57933,
+          59647,
+          60505,
+          60735,
+          60992,
+          62096,
+          63182,
+          63192,
+          63246,
+          63618,
+          63888,
+          65167,
+          765,
+          21519,
+          37769,
+          39887,
+          45228,
+          62743,
+          63493
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          16484,
+          17118,
+          17702,
+          18923,
+          24287,
+          24786,
+          24922,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          51048,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 6,
+          "dex": 5,
+          "int": 10
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 10,
+          "int": 35
+        },
+        "gems": [
+          {
+            "skill": "Tame Beast",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Whirling Slash",
+            "supports": [
+              "Brutality II",
+              "Cadence",
+              "Heavy Swing"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Twister",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Brutality II",
+              "Feeding Frenzy II",
+              "Hulking Minions",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Azmerian Wolf",
+            "supports": [
+              "Hulking Minions",
+              "Feeding Frenzy II",
+              "Minion Mastery",
+              "Pure Brutality"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Upheaval",
+              "Rapid Casting II",
+              "Prolonged Duration II",
+              "Slow Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Alchemist's Boon",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Prolonged Duration II",
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Marohi Erqi",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sylvan's Effigy",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Enfolding Dawn",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Storm Rune",
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Commander Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+6% to Lightning Resistance",
+              "1 Life Regeneration per second",
+              "3% increased maximum Life",
+              "+12 to Armour",
+              "+2 to Level of all Minion Skills",
+              "10% increased Armour"
+            ],
+            "runes": [
+              "Idol of Ralakesh"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Treefingers",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [],
+            "runes": [
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Totemic Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+11% to Cold Resistance",
+              "30% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Ward Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+4% to Chaos Resistance",
+              "+10 to maximum Life",
+              "+10 to maximum Mana",
+              "+8 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+10% to Critical Damage Bonus",
+              "+30 to Spirit",
+              "+6% to Fire Resistance",
+              "+10 to maximum Mana",
+              "+12 to Armour",
+              "+2 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Valako's Roar",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Ruby Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "16% increased Duration"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Sapphire Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "23% increased maximum Charges",
+              "16% increased Duration"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Sapphire",
+            "mods": [
+              "Minions deal 18% increased Damage",
+              "20% increased maximum Energy Shield",
+              "15% increased Critical Hit Chance for Spells",
+              "Minion Attackand Cast Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "current-in-game-character",
+        "label": "Current In-Game Character",
+        "phase": "mid",
+        "nodes": [
+          712,
+          1019,
+          1448,
+          2582,
+          3665,
+          4313,
+          5191,
+          6530,
+          6789,
+          8789,
+          8791,
+          9535,
+          10041,
+          10315,
+          10998,
+          11825,
+          12893,
+          16150,
+          16568,
+          16938,
+          17118,
+          17600,
+          17702,
+          18519,
+          18923,
+          20766,
+          20779,
+          20952,
+          21274,
+          21438,
+          22049,
+          22368,
+          22795,
+          23961,
+          24269,
+          24287,
+          24786,
+          24922,
+          24963,
+          26432,
+          27048,
+          27500,
+          27705,
+          28050,
+          28142,
+          28475,
+          28992,
+          29930,
+          30657,
+          30910,
+          31129,
+          31826,
+          32185,
+          32555,
+          32799,
+          32943,
+          33255,
+          33585,
+          34015,
+          34201,
+          34702,
+          35234,
+          35901,
+          37266,
+          38463,
+          38814,
+          39298,
+          39495,
+          39986,
+          41861,
+          42169,
+          42781,
+          43431,
+          44684,
+          44699,
+          46386,
+          47088,
+          47375,
+          48116,
+          50239,
+          51048,
+          51850,
+          52568,
+          54984,
+          55429,
+          55664,
+          56651,
+          57933,
+          59647,
+          60505,
+          60992,
+          61309,
+          61396,
+          63182,
+          63246,
+          63618,
+          63888,
+          65167,
+          765,
+          21519,
+          37769,
+          39887,
+          45228,
+          62743,
+          63493
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          17118,
+          17702,
+          18923,
+          20952,
+          21274,
+          24287,
+          24786,
+          24922,
+          26432,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          38814,
+          39298,
+          48116,
+          51048,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 7,
+          "dex": 9,
+          "int": 10
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 15,
+          "int": 85
+        },
+        "gems": [
+          {
+            "skill": "Mace Strike",
+            "supports": [
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wild Protector",
+            "supports": [
+              "Brutality II",
+              "Feeding Frenzy II",
+              "Hulking Minions",
+              "Minion Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Azmerian Wolf",
+            "supports": [
+              "Feeding Frenzy II",
+              "Minion Mastery",
+              "Hulking Minions",
+              "Pure Brutality"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Discipline",
+            "supports": [
+              "Herbalism I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy II",
+              "Elemental Armament II",
+              "Minion Mastery",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Minion Mastery",
+              "Feeding Frenzy II",
+              "Magnified Area II",
+              "Hulking Minions"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Prolonged Duration II",
+              "Efficiency II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Feeding Frenzy II",
+              "Minion Mastery",
+              "Rapid Attacks II",
+              "Hulking Minions"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Entangle",
+            "supports": [
+              "Upheaval",
+              "Rapid Casting II",
+              "Prolonged Duration II",
+              "Slow Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Alchemist's Boon",
+            "supports": [],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Marohi Erqi",
+            "unique": true,
+            "itemClass": "Two Hand Maces",
+            "mods": [
+              "+176 Strength Requirement",
+              "499% increased Physical Damage",
+              "-301 to Accuracy Rating",
+              "41% reduced Attack Speed",
+              "Causes 41% increased Stun Buildup",
+              "Heavy Stuns targets with Opening Blows"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sylvan's Effigy",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [
+              "55% increased Spirit",
+              "Allies in your Presence Regenerate 49.4 Life per second",
+              "+12 to all Attributes",
+              "Companions deal 73% increased damage to your Marked targets",
+              "You can have any number of Companions of different types"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Enfolding Dawn",
+            "unique": true,
+            "itemClass": "Body Armours",
+            "mods": [
+              "84% increased Armour and Energy Shield",
+              "+100 to Spirit",
+              "+11% to all Elemental Resistances",
+              "Gain no inherent bonus from Intelligence"
+            ],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Commander Greathelm",
+            "itemClass": "Helmets",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+132 to Armour",
+              "74% increased Armour",
+              "+24 to maximum Life",
+              "+2 to Level of all Minion Skills",
+              "+18% to Lightning Resistance",
+              "12.2 Life Regeneration per second"
+            ],
+            "runes": [
+              "Greater Resolve Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Treefingers",
+            "unique": true,
+            "itemClass": "Gloves",
+            "mods": [
+              "30% increased Armour",
+              "Adds 7 to 12 Physical Damage to Attacks",
+              "5% reduced Attack Speed",
+              "+20 to Strength",
+              "20% increased Stun Buildup",
+              "Ignore Strength Requirements of main hand Weapon"
+            ],
+            "runes": [
+              "Greater Adept Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Totemic Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "23% increased Armour",
+              "+83 to maximum Life",
+              "+11 to Strength",
+              "+24% to Lightning Resistance",
+              "+31 to Stun Threshold",
+              "48% reduced Freeze Duration on you"
+            ],
+            "runes": [
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+46 to Evasion Rating",
+              "+16 to maximum Life",
+              "+16 to maximum Mana",
+              "+14% to Cold Resistance",
+              "+18% to Chaos Resistance",
+              "Gain 26 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 2 to 3 Fire damage to Attacks",
+              "+129 to Evasion Rating",
+              "+22 to maximum Mana",
+              "+27% to Fire Resistance",
+              "Leech 7.75% of Physical Attack Damage as Life",
+              "+21% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "31% increased Armour",
+              "+57 to maximum Mana",
+              "+41 to Spirit",
+              "+2 to Level of all Minion Skills",
+              "16% increased Critical Damage Bonus",
+              "+22% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "4% increased Charm Effect Duration",
+              "+8 to Strength",
+              "+9% to Cold Resistance",
+              "+31% to Lightning Resistance",
+              "Flasks gain 0.33 charges per Second",
+              "14 to 17 Physical Thorns damage"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Grants 70% of Life Recovery to Minions",
+              "58% increased maximum Charges"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "51% increased Amount Recovered",
+              "33% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Topaz Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.15 Charges per Second",
+              "Recover 8 Life when Used"
+            ]
+          },
+          {
+            "place": "charm2",
+            "name": "Ruby Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 24 Mana when Used",
+              "33% increased Charges gained"
+            ]
+          },
+          {
+            "place": "charm3",
+            "name": "Sapphire Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Recover 72 Mana when Used",
+              "46% increased maximum Charges"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Companion Damage",
+              "Companion Life",
+              "Pin Buildup"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

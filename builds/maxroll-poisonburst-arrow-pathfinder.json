@@ -2099,5 +2099,1427 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "maps",
+        "label": "Maps",
+        "phase": "early",
+        "nodes": [
+          1723,
+          1841,
+          2134,
+          2500,
+          3458,
+          3640,
+          4083,
+          4157,
+          4313,
+          6030,
+          6789,
+          6951,
+          7294,
+          9405,
+          11604,
+          12253,
+          13419,
+          13783,
+          14262,
+          14267,
+          14539,
+          14658,
+          14958,
+          15671,
+          15975,
+          15986,
+          17088,
+          17101,
+          17548,
+          17724,
+          17854,
+          20916,
+          21336,
+          21380,
+          21746,
+          22049,
+          22517,
+          22795,
+          23374,
+          23608,
+          23915,
+          24401,
+          24647,
+          25362,
+          25971,
+          26068,
+          26598,
+          27513,
+          28050,
+          28976,
+          28992,
+          29458,
+          29517,
+          30695,
+          32183,
+          32701,
+          33463,
+          33989,
+          34168,
+          35234,
+          35644,
+          35901,
+          37026,
+          37389,
+          37644,
+          37691,
+          38628,
+          38728,
+          39307,
+          39569,
+          41017,
+          41529,
+          42750,
+          42781,
+          42959,
+          43677,
+          43691,
+          44776,
+          45012,
+          45193,
+          45304,
+          45609,
+          46782,
+          46874,
+          48198,
+          48773,
+          49220,
+          49996,
+          50635,
+          51707,
+          53150,
+          53595,
+          53698,
+          53779,
+          55088,
+          55429,
+          56045,
+          56453,
+          56651,
+          56776,
+          59644,
+          59720,
+          60505,
+          61119,
+          61196,
+          61741,
+          62464,
+          62984,
+          63431,
+          63759,
+          63888,
+          64325,
+          64462,
+          65009,
+          9798,
+          14508,
+          24868,
+          29074,
+          33736,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          11604,
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          17088,
+          21746,
+          24647,
+          26598,
+          28050,
+          29517,
+          32183,
+          32701,
+          33463,
+          35901,
+          41017,
+          43691,
+          48773,
+          49996,
+          56045,
+          60505,
+          61196,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 14,
+          "int": 5
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Poisonburst Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Multishot II",
+              "Volt"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Toxic Growth",
+            "supports": [
+              "Arakaali's Lust",
+              "Long Fuse II",
+              "Deadly Poison II",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vine Arrow",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Magnified Area II",
+              "Swift Affliction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Arrow",
+            "supports": [
+              "Persistent Ground III",
+              "Encroaching Ground",
+              "Deadly Poison II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Chaos Mastery",
+              "Ritualistic Curse",
+              "Focused Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Uhtred's Omen",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Maim",
+              "Life Leech III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Acidic Concoction",
+            "supports": [
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Deadly Poison II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Slivertongue",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": [],
+            "runes": [
+              "Lesser Iron Rune",
+              "Lesser Iron Rune"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "45% increased Damage with Bow Skills",
+              "39% increased Critical Damage Bonus for Attack Damage"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Hardleather Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+207 to Evasion Rating",
+              "+60 to maximum Life",
+              "110% increased Evasion Rating"
+            ],
+            "runes": [
+              "Desert Rune",
+              "Glacial Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Freebooter Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+116 to Evasion Rating",
+              "50% increased Evasion Rating",
+              "+119 to maximum Life"
+            ],
+            "runes": [
+              "Desert Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Plaguefinger",
+            "unique": true,
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Embroidered Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "60% increased Evasion Rating",
+              "+139 to maximum Life"
+            ],
+            "runes": [
+              "Lesser Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 13 to 19 Fire damage to Attacks",
+              "Adds 1 to 32 Lightning damage to Attacks",
+              "+40 to maximum Life",
+              "+10% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 13 to 19 Fire damage to Attacks",
+              "Adds 1 to 32 Lightning damage to Attacks",
+              "+40 to maximum Life",
+              "+10% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+65 to maximum Life",
+              "+40 to Spirit",
+              "+20 to Dexterity"
+            ],
+            "anoint": [
+              "Heavy Ammunition"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+159 to maximum Life",
+              "30% increased Flask Mana Recovery rate",
+              "+20 to Strength"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Phoenix Dream",
+            "mods": [
+              "Critical Ailment Effect",
+              "Attack Critical Chance",
+              "Charm Duration",
+              "Evasion",
+              "Poison Damage"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Energy Shield",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hybrid-voltaxic",
+        "label": "Hybrid Voltaxic",
+        "phase": "mid",
+        "nodes": [
+          55,
+          1723,
+          1773,
+          1841,
+          2134,
+          2500,
+          3458,
+          3640,
+          4083,
+          4157,
+          4313,
+          6030,
+          6789,
+          6951,
+          7294,
+          8510,
+          9405,
+          10944,
+          11882,
+          12253,
+          13030,
+          13419,
+          13783,
+          14262,
+          14267,
+          14539,
+          14658,
+          14958,
+          15671,
+          15975,
+          15986,
+          17101,
+          17548,
+          17724,
+          17854,
+          20916,
+          21336,
+          21380,
+          21746,
+          22049,
+          22517,
+          22795,
+          23374,
+          23608,
+          23915,
+          24401,
+          24647,
+          25362,
+          26598,
+          27513,
+          28050,
+          28976,
+          28992,
+          29458,
+          29517,
+          30695,
+          32183,
+          32701,
+          33366,
+          33463,
+          33838,
+          33989,
+          34168,
+          35234,
+          35644,
+          35901,
+          36298,
+          37026,
+          38628,
+          38728,
+          39307,
+          39569,
+          40918,
+          41017,
+          41529,
+          42460,
+          42781,
+          42959,
+          43677,
+          43691,
+          44776,
+          45012,
+          45193,
+          45304,
+          45609,
+          46182,
+          46782,
+          48198,
+          48773,
+          49220,
+          49996,
+          51213,
+          51707,
+          53150,
+          53595,
+          53698,
+          53779,
+          55088,
+          55193,
+          55429,
+          56045,
+          56651,
+          56776,
+          59644,
+          59720,
+          60505,
+          61119,
+          61196,
+          61741,
+          62464,
+          62984,
+          63431,
+          63759,
+          63888,
+          64325,
+          64462,
+          64747,
+          65009,
+          9798,
+          14508,
+          24868,
+          29074,
+          33736,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          21746,
+          24647,
+          26598,
+          28050,
+          29517,
+          32183,
+          32701,
+          33463,
+          35901,
+          41017,
+          43691,
+          48773,
+          49996,
+          56045,
+          60505,
+          61196,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 12,
+          "int": 5
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Poisonburst Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Multishot II",
+              "Volt",
+              "Escalating Poison"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Toxic Growth",
+            "supports": [
+              "Arakaali's Lust",
+              "Long Fuse II",
+              "Deadly Poison II",
+              "Concentrated Area",
+              "Uul-Netol's Embrace"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vine Arrow",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Magnified Area II",
+              "Swift Affliction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Acidic Concoction",
+            "supports": [
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Prolonged Duration II",
+              "Deadly Poison II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Chaos Mastery",
+              "Ritualistic Curse",
+              "Focused Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Uhtred's Omen",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Maim",
+              "Life Leech III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Arrow",
+            "supports": [
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Prolonged Duration II",
+              "Deadly Poison II",
+              "Multishot II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Voltaxic Rift",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off1",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "39% increased Critical Damage Bonus for Attack Damage",
+              "45% increased Damage with Bow Skills",
+              "+2 to Level of all Projectile Skills",
+              "38% increased Critical Hit Chance for Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "+45% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "110% increased Evasion and Energy Shield",
+              "+250 to maximum Life"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+73 to maximum Energy Shield",
+              "+174 to maximum Life",
+              "34% increased Critical Hit Chance",
+              "+45% to Fire Resistance",
+              "+45% to Lightning Resistance",
+              "100% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "+33 to Dexterity",
+              "28% increased Critical Damage Bonus",
+              "100% increased Energy Shield",
+              "+149 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+78 to Evasion Rating",
+              "+24 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "100% increased Evasion and Energy Shield",
+              "+40% to Fire Resistance",
+              "+40% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "+139 to maximum Life",
+              "+33 to Dexterity",
+              "+16% to all Elemental Resistances",
+              "+27% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "+139 to maximum Life",
+              "+33 to Dexterity",
+              "+16% to all Elemental Resistances",
+              "+27% to Chaos Resistance"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+40% to Cold Resistance",
+              "26% increased Critical Damage Bonus",
+              "45% increased maximum Energy Shield",
+              "+40 to Spirit",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Darkness Enthroned",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Blood of the Warrior",
+            "unique": true,
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Forsaken Bangle",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Phoenix Dream",
+            "mods": [
+              "Critical Ailment Effect",
+              "Attack Critical Chance",
+              "Charm Duration",
+              "Evasion",
+              "Poison Damage"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Energy Shield",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hybrid-phys",
+        "label": "Hybrid Phys",
+        "phase": "late",
+        "nodes": [
+          55,
+          1599,
+          1723,
+          1773,
+          1841,
+          2134,
+          2500,
+          3458,
+          3640,
+          4083,
+          4157,
+          4313,
+          6030,
+          6789,
+          6951,
+          7294,
+          8510,
+          9405,
+          10944,
+          11882,
+          12253,
+          13030,
+          13419,
+          13783,
+          14262,
+          14267,
+          14539,
+          14658,
+          14958,
+          15671,
+          15975,
+          15986,
+          17101,
+          17548,
+          17724,
+          17854,
+          20916,
+          21336,
+          21380,
+          21746,
+          22049,
+          22517,
+          22795,
+          23374,
+          23608,
+          23915,
+          24401,
+          24647,
+          25362,
+          26598,
+          27513,
+          28050,
+          28976,
+          28992,
+          29458,
+          29517,
+          30695,
+          31286,
+          32183,
+          32701,
+          33366,
+          33463,
+          33838,
+          33989,
+          34168,
+          35173,
+          35234,
+          35644,
+          35901,
+          36298,
+          37026,
+          38628,
+          38728,
+          39307,
+          39569,
+          39881,
+          40918,
+          41017,
+          41529,
+          41811,
+          42460,
+          42781,
+          42959,
+          43677,
+          43691,
+          44776,
+          45012,
+          45193,
+          45304,
+          45609,
+          46182,
+          46782,
+          48198,
+          48773,
+          49220,
+          49996,
+          51213,
+          51707,
+          53150,
+          53595,
+          53698,
+          53779,
+          55088,
+          55193,
+          55429,
+          56045,
+          56651,
+          56776,
+          59644,
+          59720,
+          60505,
+          61119,
+          61196,
+          61741,
+          62464,
+          62984,
+          63431,
+          63759,
+          63888,
+          64325,
+          64462,
+          64747,
+          65009,
+          9798,
+          14508,
+          24868,
+          29074,
+          33736,
+          49503,
+          57141,
+          61991
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          12253,
+          14262,
+          14267,
+          14658,
+          15671,
+          21746,
+          24647,
+          26598,
+          28050,
+          29517,
+          32183,
+          32701,
+          33463,
+          35901,
+          41017,
+          43691,
+          48773,
+          49996,
+          56045,
+          60505,
+          61196,
+          63888,
+          65009
+        ],
+        "attributePicks": {
+          "str": 2,
+          "dex": 12,
+          "int": 5
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Poisonburst Arrow",
+            "supports": [
+              "Deadly Poison II",
+              "Bursting Plague",
+              "Multishot II",
+              "Escalating Poison",
+              "Heft"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Toxic Growth",
+            "supports": [
+              "Arakaali's Lust",
+              "Long Fuse II",
+              "Deadly Poison II",
+              "Concentrated Area",
+              "Uul-Netol's Embrace"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Vine Arrow",
+            "supports": [
+              "Prolonged Duration II",
+              "Overabundance II",
+              "Magnified Area II",
+              "Swift Affliction II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Uhtred's Omen",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Gas Arrow",
+            "supports": [
+              "Persistent Ground III",
+              "Encroaching Ground",
+              "Deadly Poison II",
+              "Multishot II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Despair",
+            "supports": [
+              "Heightened Curse",
+              "Chaos Mastery",
+              "Ritualistic Curse",
+              "Focused Curse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Blinding Potency",
+              "Maim",
+              "Life Leech III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Plague",
+            "supports": [
+              "Chaos Mastery",
+              "Clarity II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Withering Presence",
+            "supports": [
+              "Prolonged Duration II",
+              "Chaos Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Acidic Concoction",
+            "supports": [
+              "Persistent Ground II",
+              "Encroaching Ground",
+              "Deadly Poison II",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Fanatic Bow",
+            "itemClass": "Bows",
+            "mods": [
+              "Adds 39 to 66 Physical Damage",
+              "+3.8% to Critical Hit Chance",
+              "Gain 20% of Damage as Extra Physical Damage",
+              "25% increased Attack Speed",
+              "179% increased Physical Damage",
+              "Bow Attacks have +200% Surpassing chance to fire an additional Projectile"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Visceral Quiver",
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "39% increased Critical Damage Bonus for Attack Damage",
+              "45% increased Damage with Bow Skills",
+              "+2 to Level of all Projectile Skills",
+              "38% increased Critical Hit Chance for Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Falconer's Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+161 to Evasion Rating",
+              "+48 to maximum Energy Shield",
+              "+45% to Cold Resistance",
+              "+45% to Lightning Resistance",
+              "110% increased Evasion and Energy Shield",
+              "+250 to maximum Life"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+73 to maximum Energy Shield",
+              "+174 to maximum Life",
+              "34% increased Critical Hit Chance",
+              "+45% to Fire Resistance",
+              "+45% to Lightning Resistance",
+              "100% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Vaal Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 19 to 25 Physical Damage to Attacks",
+              "+33 to Dexterity",
+              "28% increased Critical Damage Bonus",
+              "100% increased Energy Shield",
+              "+149 to maximum Life"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Quickslip Shoes",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+78 to Evasion Rating",
+              "+24 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "100% increased Evasion and Energy Shield",
+              "+40% to Fire Resistance",
+              "+40% to Cold Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "+139 to maximum Life",
+              "25% increased Rarity of Items found",
+              "+33 to Dexterity",
+              "+27% to Chaos Resistance",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 19 to 32 Physical Damage to Attacks",
+              "+139 to maximum Life",
+              "25% increased Rarity of Items found",
+              "+33 to Dexterity",
+              "+27% to Chaos Resistance",
+              "+16% to all Elemental Resistances"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Lapis Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+40% to Cold Resistance",
+              "26% increased Critical Damage Bonus",
+              "45% increased maximum Energy Shield",
+              "+40 to Spirit",
+              "+2 to Level of all Projectile Skills"
+            ],
+            "anoint": [
+              "Lasting Trauma"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ryslatha's Coil",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Blood of the Warrior",
+            "unique": true,
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Phoenix Dream",
+            "mods": [
+              "Critical Ailment Effect",
+              "Attack Critical Chance",
+              "Charm Duration",
+              "Evasion",
+              "Poison Damage"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Energy Shield",
+              "Mana on Kill"
+            ]
+          },
+          {
+            "name": "New Item",
+            "mods": [
+              "Ailment Effect",
+              "Critical Ailment Effect"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

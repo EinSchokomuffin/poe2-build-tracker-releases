@@ -2330,5 +2330,1434 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "maps",
+        "label": "Maps",
+        "phase": "early",
+        "nodes": [
+          331,
+          2582,
+          3209,
+          3431,
+          3458,
+          3985,
+          4238,
+          4313,
+          5295,
+          5305,
+          5704,
+          5961,
+          6789,
+          9227,
+          9240,
+          9275,
+          9745,
+          10265,
+          11315,
+          11774,
+          11825,
+          12337,
+          13783,
+          13895,
+          14539,
+          17077,
+          17316,
+          17854,
+          18897,
+          18910,
+          19337,
+          19767,
+          19808,
+          20952,
+          21225,
+          21409,
+          23162,
+          23209,
+          23360,
+          24287,
+          24344,
+          24786,
+          24922,
+          25055,
+          26068,
+          27500,
+          27705,
+          28050,
+          28061,
+          28992,
+          29285,
+          29530,
+          30657,
+          30695,
+          30905,
+          31433,
+          32891,
+          34015,
+          34201,
+          35223,
+          35234,
+          35878,
+          35901,
+          36114,
+          36576,
+          36677,
+          37389,
+          38369,
+          38463,
+          38728,
+          39569,
+          40244,
+          41263,
+          41580,
+          42103,
+          42794,
+          43082,
+          43263,
+          43423,
+          44566,
+          44776,
+          45609,
+          46688,
+          46882,
+          47157,
+          47939,
+          47957,
+          48116,
+          48215,
+          48549,
+          48773,
+          48846,
+          50673,
+          50884,
+          51336,
+          51707,
+          53185,
+          53566,
+          53835,
+          53965,
+          54984,
+          55680,
+          56651,
+          56776,
+          56818,
+          58513,
+          59720,
+          60505,
+          61112,
+          61347,
+          62166,
+          62427,
+          62464,
+          63888,
+          64140,
+          64488,
+          64492,
+          64990,
+          65091,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          20952,
+          24287,
+          24786,
+          24922,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 3,
+          "dex": 3,
+          "int": 6
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Storm Lance",
+            "supports": [
+              "Multishot II",
+              "Innervate",
+              "Volt",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Lightning Spear",
+            "supports": [
+              "Elemental Armament II",
+              "Longshot II",
+              "Volt",
+              "Innervate",
+              "Fork"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Explosive Spear",
+            "supports": [
+              "Elemental Armament II",
+              "Deliberation",
+              "Short Fuse I",
+              "Magnified Area II",
+              "Overabundance I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Lightning",
+            "supports": [
+              "Precision II",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Charge Profusion II",
+              "Charged Mark",
+              "Mark of Siphoning II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area I",
+              "Maim"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Elemental Armament II",
+              "Eonyr's Thunder",
+              "Oisin's Oath",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Lightning Spear",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Elemental Armament II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blazing Vortex",
+            "supports": [
+              "Durability II",
+              "Multishot II",
+              "Cooldown Recovery II",
+              "Concentrated Area",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "Adds 6 to 190 Lightning Damage",
+              "15% increased Attack Speed",
+              "+470 to Accuracy Rating",
+              "81% increased Elemental Damage with Attacks",
+              "35% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Shrine Sceptre (Unique)",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "The Flame of Hope",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Rearguard",
+            "unique": true,
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 11 to 20 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+33% to Fire Resistance",
+              "+24% to Cold Resistance",
+              "+221 to Evasion Rating",
+              "65% increased Evasion Rating",
+              "Gain Deflection Rating equal to 21% of Evasion Rating",
+              "+50 to Spirit"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Woven Cap",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+24% to Fire Resistance",
+              "83% increased Evasion Rating",
+              "23% increased Critical Hit Chance",
+              "Gain Deflection Rating equal to 20% of Evasion Rating",
+              "+207 to Evasion Rating",
+              "+300 to Accuracy Rating"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+33% to Cold Resistance",
+              "+146 to maximum Life",
+              "98% increased Evasion Rating",
+              "Adds 1 to 33 Lightning damage to Attacks",
+              "Gain Deflection Rating equal to 23% of Evasion Rating",
+              "34% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Cat Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Dragonscale Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+29 to Dexterity",
+              "+151 to Evasion Rating",
+              "51% increased Evasion Rating",
+              "25% increased Movement Speed",
+              "18% increased Rarity of Items found",
+              "Gain Deflection Rating equal to 19% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+36% to Fire Resistance",
+              "+34% to Lightning Resistance",
+              "+16% to all Elemental Resistances",
+              "+139 to maximum Life",
+              "Adds 2 to 44 Lightning damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+25% to Lightning Resistance",
+              "Adds 4 to 62 Lightning damage to Attacks",
+              "Leech 7.9% of Physical Attack Damage as Life",
+              "Leech 5.9% of Physical Attack Damage as Mana",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "+139 to maximum Life"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Beacon of Azis",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Barbaric Strength"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+32 to Strength",
+              "+179 to maximum Life",
+              "40% increased Flask Mana Recovery rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endgame",
+        "label": "Endgame",
+        "phase": "mid",
+        "nodes": [
+          331,
+          2582,
+          3209,
+          3431,
+          3458,
+          3985,
+          4238,
+          4313,
+          5295,
+          5305,
+          5704,
+          5961,
+          6789,
+          9227,
+          9240,
+          9275,
+          9745,
+          10265,
+          11315,
+          11774,
+          11825,
+          12337,
+          13783,
+          13895,
+          14539,
+          17077,
+          17316,
+          17854,
+          18897,
+          18910,
+          19337,
+          19767,
+          19808,
+          20952,
+          21225,
+          21409,
+          23162,
+          23209,
+          23360,
+          24287,
+          24344,
+          24786,
+          24922,
+          25055,
+          26068,
+          27500,
+          27705,
+          28050,
+          28061,
+          28992,
+          29285,
+          29530,
+          30657,
+          30695,
+          30905,
+          31433,
+          32891,
+          34015,
+          34201,
+          35223,
+          35234,
+          35878,
+          35901,
+          36114,
+          36576,
+          36677,
+          37389,
+          38369,
+          38463,
+          38728,
+          39569,
+          40244,
+          41263,
+          41580,
+          42103,
+          42794,
+          43082,
+          43263,
+          43423,
+          44566,
+          44776,
+          45609,
+          46688,
+          46882,
+          47157,
+          47939,
+          47957,
+          48116,
+          48215,
+          48549,
+          48773,
+          48846,
+          50673,
+          50884,
+          51336,
+          51707,
+          53185,
+          53566,
+          53835,
+          53965,
+          54984,
+          55680,
+          56651,
+          56776,
+          56818,
+          58513,
+          59720,
+          60505,
+          61112,
+          61347,
+          62166,
+          62427,
+          62464,
+          63888,
+          64140,
+          64488,
+          64492,
+          64990,
+          65091,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          20952,
+          24287,
+          24786,
+          24922,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 3,
+          "dex": 3,
+          "int": 6
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Spear",
+            "supports": [
+              "Fork",
+              "Elemental Armament II",
+              "Longshot II",
+              "Volt",
+              "Innervate"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Storm Lance",
+            "supports": [
+              "Multishot II",
+              "Lightning Attunement",
+              "Deliberation",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Explosive Spear",
+            "supports": [
+              "Elemental Armament II",
+              "Deliberation",
+              "Short Fuse II",
+              "Overabundance I",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Cooldown Recovery II",
+              "Mark of Siphoning II",
+              "Charged Mark",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area I",
+              "Maim",
+              "Blinding Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Conflux",
+            "supports": [
+              "Prolonged Duration II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Eonyr's Thunder",
+              "Lightning Attunement",
+              "Elemental Armament II",
+              "Oisin's Oath",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Lightning Spear",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Fire",
+            "supports": [
+              "Clarity II",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blazing Vortex",
+            "supports": [
+              "Durability II",
+              "Cooldown Recovery II",
+              "Multishot II",
+              "Concentrated Area",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "140% increased Physical Damage",
+              "+550 to Accuracy Rating",
+              "28% increased Attack Speed",
+              "Adds 21 to 48 Physical Damage",
+              "40% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Flame",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Rabbit Idol",
+              "Perfect Adept Rune"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "The Flame of Hope",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Rearguard",
+            "unique": true,
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 11 to 20 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+300 to Evasion Rating",
+              "110% increased Evasion Rating",
+              "Gain Deflection Rating equal to 25% of Evasion Rating",
+              "+50 to Spirit"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+68 to maximum Energy Shield",
+              "84% increased Energy Shield",
+              "+550 to Accuracy Rating",
+              "27% increased Critical Hit Chance"
+            ],
+            "runes": [
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 4 to 71 Lightning damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "100% increased Evasion Rating",
+              "16% increased Attack Speed",
+              "34% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Dragonscale Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+32 to Dexterity",
+              "+171 to Evasion Rating",
+              "35% increased Movement Speed",
+              "Gain Deflection Rating equal to 22% of Evasion Rating",
+              "100% increased Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+15% to all Elemental Resistances",
+              "Adds 18 to 28 Physical Damage to Attacks",
+              "Adds 29 to 44 Fire damage to Attacks",
+              "Adds 2 to 71 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+16% to all Elemental Resistances",
+              "Adds 3 to 68 Lightning damage to Attacks",
+              "Leech 6.9% of Physical Attack Damage as Mana",
+              "Adds 15 to 22 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Pearlescent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3 to Level of all Projectile Skills",
+              "50% increased maximum Energy Shield",
+              "+50 to Spirit",
+              "40% increased Critical Hit Chance"
+            ],
+            "anoint": [
+              "All Natural"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Linen Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+174 to maximum Life",
+              "+89 to maximum Energy Shield",
+              "40% increased Flask Mana Recovery rate",
+              "+36 to Strength",
+              "69% increased Mana Regeneration Rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Ngamahu's Chosen",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aspirational",
+        "label": "Aspirational",
+        "phase": "late",
+        "nodes": [
+          331,
+          2582,
+          3209,
+          3431,
+          3458,
+          3985,
+          4238,
+          4313,
+          5295,
+          5305,
+          5704,
+          5961,
+          6789,
+          9227,
+          9240,
+          9275,
+          9745,
+          10265,
+          11315,
+          11774,
+          11825,
+          12337,
+          13783,
+          13895,
+          14539,
+          17077,
+          17316,
+          17854,
+          18897,
+          18910,
+          19337,
+          19767,
+          19808,
+          20952,
+          21225,
+          21409,
+          23162,
+          23209,
+          23360,
+          24287,
+          24344,
+          24786,
+          24922,
+          25055,
+          26068,
+          27500,
+          27705,
+          28050,
+          28061,
+          28992,
+          29285,
+          29530,
+          30657,
+          30695,
+          30905,
+          31433,
+          32891,
+          34015,
+          34201,
+          35223,
+          35234,
+          35878,
+          35901,
+          36114,
+          36576,
+          36677,
+          37389,
+          38369,
+          38463,
+          38728,
+          39569,
+          40244,
+          41263,
+          41580,
+          42103,
+          42794,
+          43082,
+          43263,
+          43423,
+          44566,
+          44776,
+          45609,
+          46688,
+          46882,
+          47157,
+          47939,
+          47957,
+          48116,
+          48215,
+          48549,
+          48773,
+          48846,
+          50673,
+          50884,
+          51336,
+          51707,
+          53185,
+          53566,
+          53835,
+          53965,
+          54984,
+          55680,
+          56651,
+          56776,
+          56818,
+          58513,
+          59720,
+          60505,
+          61112,
+          61347,
+          62166,
+          62427,
+          62464,
+          63888,
+          64140,
+          64488,
+          64492,
+          64990,
+          65091,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          2582,
+          11825,
+          20952,
+          24287,
+          24786,
+          24922,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          48116,
+          48773,
+          54984,
+          60505,
+          63888
+        ],
+        "attributePicks": {
+          "str": 3,
+          "dex": 3,
+          "int": 6
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Lightning Spear",
+            "supports": [
+              "Rigwald's Ferocity",
+              "Fork",
+              "Elemental Armament II",
+              "Volt",
+              "Innervate"
+            ],
+            "weaponSet": 2
+          },
+          {
+            "skill": "Storm Lance",
+            "supports": [
+              "Multishot II",
+              "Lightning Attunement",
+              "Deliberation",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Explosive Spear",
+            "supports": [
+              "Elemental Armament II",
+              "Deliberation",
+              "Short Fuse II",
+              "Overabundance I",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Projected Mirage",
+            "supports": [
+              "Lightning Spear",
+              "Deliberation",
+              "Cooldown Recovery II",
+              "Elemental Armament II",
+              "Elemental Penetration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Eonyr's Thunder",
+              "Lightning Attunement",
+              "Elemental Armament II",
+              "Oisin's Oath",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Purity of Fire",
+            "supports": [
+              "Clarity II",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Sniper's Mark",
+            "supports": [
+              "Cooldown Recovery II",
+              "Mark of Siphoning II",
+              "Charged Mark",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area I",
+              "Maim",
+              "Blinding Potency"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Elemental Conflux",
+            "supports": [
+              "Prolonged Duration II",
+              "Fire Mastery"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Clarity I"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blazing Vortex",
+            "supports": [
+              "Durability II",
+              "Concentrated Area",
+              "Multishot II",
+              "Cooldown Recovery II",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Akoyan Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "179% increased Physical Damage",
+              "+550 to Accuracy Rating",
+              "28% increased Attack Speed",
+              "Adds 39 to 66 Physical Damage",
+              "66% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Sacred Flame",
+            "unique": true,
+            "itemClass": "Sceptres",
+            "mods": [],
+            "runes": [
+              "Perfect Adept Rune",
+              "Rabbit Idol"
+            ]
+          },
+          {
+            "place": "main2",
+            "name": "The Flame of Hope",
+            "unique": true,
+            "itemClass": "Bows",
+            "mods": []
+          },
+          {
+            "place": "off2",
+            "name": "Rearguard",
+            "unique": true,
+            "itemClass": "Quivers",
+            "mods": [
+              "Adds 11 to 20 Physical Damage to Attacks"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+40% to Lightning Resistance",
+              "+277 to Evasion Rating",
+              "109% increased Evasion Rating",
+              "+90 to Evasion Rating",
+              "42% increased Evasion Rating",
+              "Gain Deflection Rating equal to 23% of Evasion Rating"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+68 to maximum Energy Shield",
+              "100% increased Energy Shield",
+              "+550 to Accuracy Rating",
+              "34% increased Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Barbed Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "Adds 21 to 37 Cold damage to Attacks",
+              "Adds 1 to 71 Lightning damage to Attacks",
+              "39% increased Projectile Damage"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+32 to Dexterity",
+              "+43% to Lightning Resistance",
+              "+171 to Evasion Rating",
+              "18% increased Evasion Rating",
+              "+19 to Stun Threshold",
+              "30% increased Movement Speed",
+              "Gain Deflection Rating equal to 22% of Evasion Rating"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+15% to all Elemental Resistances",
+              "Adds 18 to 28 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "Adds 2 to 71 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+15% to all Elemental Resistances",
+              "Adds 18 to 28 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "Adds 2 to 71 Lightning damage to Attacks",
+              "Leech 6.9% of Physical Attack Damage as Mana"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Pearlescent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+3 to Level of all Projectile Skills",
+              "39% increased Critical Damage Bonus",
+              "+89 to maximum Energy Shield",
+              "50% increased maximum Energy Shield"
+            ],
+            "anoint": [
+              "All Natural"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Mageblood",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Rite of Passage",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          },
+          {
+            "name": "Emerald",
+            "mods": [
+              "Spear Damage",
+              "Attack Speed"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

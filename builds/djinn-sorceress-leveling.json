@@ -2024,5 +2024,1264 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "lvl-80",
+        "label": "~Lvl 80",
+        "phase": "early",
+        "source": {
+          "name": "Djinn Sorceress End Game Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/djinn-sorceress-end-game",
+          "author": "ds_lily"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          95,
+          517,
+          1433,
+          1928,
+          2254,
+          3215,
+          3251,
+          4345,
+          5314,
+          5695,
+          6077,
+          7104,
+          7960,
+          8616,
+          8737,
+          8983,
+          9642,
+          10131,
+          11376,
+          11672,
+          13537,
+          14258,
+          14598,
+          14666,
+          14686,
+          15408,
+          17061,
+          19318,
+          19355,
+          21984,
+          25927,
+          26926,
+          28092,
+          29009,
+          30346,
+          31238,
+          31773,
+          32309,
+          32847,
+          33240,
+          33612,
+          34006,
+          34199,
+          35560,
+          35645,
+          37594,
+          37974,
+          39037,
+          39567,
+          40200,
+          40313,
+          40929,
+          41394,
+          41511,
+          43557,
+          43633,
+          43842,
+          43979,
+          44299,
+          44871,
+          45333,
+          45885,
+          46554,
+          46819,
+          47168,
+          48030,
+          48552,
+          49455,
+          50104,
+          50720,
+          50816,
+          50837,
+          53795,
+          54521,
+          54733,
+          55938,
+          56284,
+          56349,
+          56844,
+          57710,
+          58363,
+          59070,
+          59362,
+          61403,
+          61419,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          8305,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [
+          8957,
+          45343,
+          50483,
+          57021
+        ],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          29009,
+          31238,
+          39037,
+          45885,
+          46554,
+          46819,
+          47168,
+          48552,
+          50104,
+          54521,
+          57710,
+          59362,
+          61403,
+          62677
+        ],
+        "attributes": {
+          "str": 30,
+          "dex": 40,
+          "int": 95
+        },
+        "gems": [
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Muster",
+              "Bidding II",
+              "Hulking Minions",
+              "Heft"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Muster",
+              "Bidding II",
+              "Long Fuse II",
+              "Hulking Minions"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Muster",
+              "Wildshards II",
+              "Pierce III",
+              "Feeding Frenzy II",
+              "Projectile Acceleration"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Storm Mage",
+            "supports": [
+              "Shock",
+              "Muster"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Rapid Casting II",
+              "Last Gasp",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Multishot II",
+              "Rapid Attacks II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Last Gasp",
+              "Feeding Frenzy II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Brute",
+            "supports": [
+              "Meat Shield II",
+              "Last Gasp",
+              "Elemental Army"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Pounce",
+            "supports": [
+              "Mark for Death II",
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence have 5% increased Cast Speed",
+              "Allies in your Presence have 10% increased Critical Damage Bonus",
+              "20% increased Spirit",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Leyline Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+30 to Spirit",
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "39% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Amanamus Gaze"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+80 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "45% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "23% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Evergrasping Ring",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+30 to Spirit",
+              "+2 to Level of all Minion Skills"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Double Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "Minions deal 13% increased Damage with Command Skills"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "fire-sand-pre-dominion",
+        "label": "Fire/Sand Pre Dominion",
+        "phase": "mid",
+        "source": {
+          "name": "Djinn Sorceress End Game Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/djinn-sorceress-end-game",
+          "author": "ds_lily"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          95,
+          116,
+          517,
+          1433,
+          1823,
+          1928,
+          2254,
+          3215,
+          3251,
+          4345,
+          5314,
+          5695,
+          6077,
+          6715,
+          7104,
+          7424,
+          7960,
+          8616,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          11376,
+          11672,
+          11679,
+          13537,
+          14258,
+          14598,
+          14666,
+          14686,
+          15408,
+          15809,
+          15885,
+          17061,
+          18160,
+          19318,
+          21984,
+          22783,
+          25363,
+          25927,
+          26926,
+          26945,
+          28092,
+          29009,
+          30346,
+          30720,
+          31175,
+          31238,
+          31773,
+          32309,
+          32847,
+          33240,
+          33612,
+          34006,
+          34199,
+          34531,
+          35560,
+          35645,
+          37594,
+          37974,
+          39037,
+          39567,
+          40200,
+          40313,
+          40929,
+          41372,
+          41394,
+          41511,
+          43557,
+          43633,
+          43842,
+          43979,
+          44299,
+          44871,
+          45343,
+          45885,
+          46554,
+          46819,
+          47168,
+          48030,
+          48552,
+          49455,
+          49512,
+          50104,
+          50483,
+          50720,
+          50816,
+          50837,
+          53795,
+          54036,
+          54521,
+          54733,
+          55938,
+          56284,
+          56349,
+          56844,
+          57021,
+          57710,
+          58363,
+          59070,
+          59362,
+          61403,
+          61419,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          8305,
+          13289,
+          23265,
+          30265,
+          34207,
+          46091,
+          56857,
+          64223,
+          64591
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11679,
+          15885,
+          29009,
+          31238,
+          39037,
+          45885,
+          46554,
+          46819,
+          47168,
+          48552,
+          49512,
+          50104,
+          54521,
+          57710,
+          59362,
+          61403,
+          62677
+        ],
+        "attributes": {
+          "str": 25,
+          "dex": 35,
+          "int": 105
+        },
+        "gems": [
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Muster",
+              "Bidding II",
+              "Hulking Minions",
+              "Heft",
+              "Kurgal's Leash"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Muster",
+              "Bidding II",
+              "Long Fuse II",
+              "Hulking Minions",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Muster",
+              "Wildshards II",
+              "Pierce III",
+              "Projectile Acceleration",
+              "Tecrod's Revenge"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Multishot II",
+              "Elemental Armament II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Storm Mage",
+            "supports": [
+              "Shock",
+              "Muster"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Rapid Casting II",
+              "Last Gasp",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Multishot II",
+              "Rapid Attacks II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Last Gasp",
+              "Feeding Frenzy II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Brute",
+            "supports": [
+              "Meat Shield II",
+              "Last Gasp",
+              "Elemental Army"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence have 5% increased Cast Speed",
+              "Allies in your Presence have 10% increased Critical Damage Bonus",
+              "20% increased Spirit",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Rune of Renown"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tasalian Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "33% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+30 to Spirit",
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "35% increased Archon Buff duration",
+              "+2 to Level of all Minion Skills",
+              "39% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Amanamus Gaze"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+80 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "45% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+30 to Spirit",
+              "+2 to Level of all Minion Skills"
+            ],
+            "anoint": [
+              "Warlord Leader"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Fine Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "Minions have 5% increased Area of Effect",
+              "Minions deal 13% increased Damage with Command Skills"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      },
+      {
+        "id": "triple-djinn-w-dominion-anoint-main-setup",
+        "label": "Triple Djinn w/ Dominion Anoint (main setup)",
+        "phase": "late",
+        "source": {
+          "name": "Djinn Sorceress End Game Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/djinn-sorceress-end-game",
+          "author": "ds_lily"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          95,
+          116,
+          338,
+          517,
+          1218,
+          1433,
+          1823,
+          2254,
+          3215,
+          3251,
+          4345,
+          5314,
+          5695,
+          6077,
+          6715,
+          7104,
+          7424,
+          7960,
+          8483,
+          8616,
+          8737,
+          8957,
+          8983,
+          9642,
+          10131,
+          11376,
+          11672,
+          11679,
+          13537,
+          14258,
+          14598,
+          14666,
+          14686,
+          14945,
+          15408,
+          15782,
+          15809,
+          15885,
+          18160,
+          19318,
+          21984,
+          22783,
+          25363,
+          25927,
+          26926,
+          26945,
+          29009,
+          29391,
+          29800,
+          30346,
+          30523,
+          30720,
+          31175,
+          31238,
+          32847,
+          33240,
+          33612,
+          34006,
+          34199,
+          34531,
+          35560,
+          35645,
+          37594,
+          37974,
+          39037,
+          39567,
+          40200,
+          40313,
+          40894,
+          41372,
+          41394,
+          41511,
+          43557,
+          43842,
+          43979,
+          44299,
+          44871,
+          45333,
+          45343,
+          45885,
+          46554,
+          46628,
+          46819,
+          47168,
+          47441,
+          48030,
+          48552,
+          49088,
+          49455,
+          49512,
+          50104,
+          50483,
+          50715,
+          50720,
+          50816,
+          50837,
+          53795,
+          54036,
+          54521,
+          54733,
+          55180,
+          55938,
+          56349,
+          57021,
+          57710,
+          58363,
+          59362,
+          59387,
+          61354,
+          61403,
+          61419,
+          61842,
+          62210,
+          62230,
+          62436,
+          62677,
+          8305,
+          13289,
+          23265,
+          30265,
+          32705,
+          34207,
+          36891,
+          46091,
+          56783
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          1433,
+          3251,
+          5314,
+          8616,
+          10131,
+          11672,
+          11679,
+          15782,
+          15885,
+          29009,
+          31238,
+          39037,
+          45885,
+          46554,
+          46628,
+          46819,
+          47168,
+          48552,
+          49512,
+          50104,
+          54521,
+          57710,
+          59362,
+          61403,
+          62677
+        ],
+        "attributes": {
+          "str": 70,
+          "dex": 30,
+          "int": 105
+        },
+        "gems": [
+          {
+            "skill": "Kelari, the Tainted Sands",
+            "supports": [
+              "Lightning Attunement",
+              "Bidding II",
+              "Hulking Minions",
+              "Magnified Area II",
+              "Kurgal's Leash"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Navira, the Last Mirage",
+            "supports": [
+              "Prolonged Duration II",
+              "Rapid Casting II",
+              "Bidding II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ruzhan, the Blazing Sword",
+            "supports": [
+              "Efficiency II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spectre: {0}",
+            "supports": [
+              "Muster",
+              "Wildshards II",
+              "Pierce III",
+              "Tecrod's Revenge"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Arsonist",
+            "supports": [
+              "Armour Break III",
+              "Armour Demolisher II",
+              "Last Gasp"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Storm Mage",
+            "supports": [
+              "Shock",
+              "Muster"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Overcharge (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Skeletal Cleric",
+            "supports": [
+              "Rapid Casting II",
+              "Last Gasp",
+              "Meat Shield II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Reaver",
+            "supports": [
+              "Armour Break III",
+              "Armour Demolisher II",
+              "Last Gasp"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Sniper",
+            "supports": [
+              "Armour Demolisher II",
+              "Armour Break III",
+              "Last Gasp"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Frost Mage",
+            "supports": [
+              "Last Gasp",
+              "Feeding Frenzy II",
+              "Muster"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Brute",
+            "supports": [
+              "Armour Demolisher II",
+              "Last Gasp",
+              "Armour Break III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Skeletal Warrior",
+            "supports": [
+              "Armour Break III",
+              "Armour Demolisher II",
+              "Last Gasp"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Refutation",
+            "supports": [
+              "Prolonged Duration II",
+              "Cooldown Recovery II",
+              "Rapid Casting II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Rattling Sceptre",
+            "itemClass": "Sceptres",
+            "mods": [
+              "Allies in your Presence have 5% increased Cast Speed",
+              "Allies in your Presence have 10% increased Critical Damage Bonus",
+              "20% increased Spirit",
+              "+3 to Level of all Minion Skills"
+            ],
+            "runes": [
+              "Primate Idol"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Tasalian Focus",
+            "itemClass": "Foci",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "+2 to Level of all Minion Skills",
+              "33% increased maximum Energy Shield"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Vile Robe",
+            "itemClass": "Body Armours",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+30 to Spirit",
+              "+8 to maximum Energy Shield",
+              "10% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+42 to maximum Energy Shield",
+              "35% increased Archon Buff duration",
+              "+2 to Level of all Minion Skills",
+              "39% increased maximum Energy Shield"
+            ],
+            "runes": [
+              "Amanamus Gaze"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Sirenscale Gloves",
+            "itemClass": "Gloves",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+8 to maximum Energy Shield",
+              "15% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Sekhema Sandals",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+80 to maximum Energy Shield",
+              "30% increased Movement Speed",
+              "15% increased Energy Shield"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "ringRight",
+            "name": "Ventor's Gamble",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+30 to Spirit",
+              "+2 to Level of all Minion Skills"
+            ],
+            "anoint": [
+              "Dominion"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Double Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "Minions have 5% increased Area of Effect",
+              "Minions deal 13% increased Damage with Command Skills"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Ultimate Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": [
+              "23% increased maximum Charges",
+              "41% increased Amount Recovered"
+            ]
+          },
+          {
+            "place": "charm1",
+            "name": "Silver Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Crafted Jewel Radius Extra Large Size",
+              "Radius Minion Critical Multiplier",
+              "Radius Minion Critical Chance"
+            ]
+          },
+          {
+            "name": "From Nothing",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Sapphire",
+            "mods": [
+              "20% increased maximum Energy Shield"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

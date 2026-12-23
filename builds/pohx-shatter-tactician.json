@@ -3131,5 +3131,941 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "early-mid-mapping",
+        "label": "Early/Mid Mapping",
+        "phase": "early",
+        "nodes": [
+          1221,
+          2455,
+          2847,
+          3717,
+          3985,
+          4364,
+          5332,
+          6660,
+          7062,
+          7218,
+          7526,
+          8092,
+          8697,
+          11825,
+          12611,
+          13081,
+          14045,
+          14340,
+          16484,
+          17077,
+          17702,
+          17854,
+          18923,
+          19998,
+          20952,
+          21495,
+          21572,
+          23736,
+          24922,
+          25700,
+          26068,
+          26786,
+          27500,
+          27853,
+          28061,
+          30905,
+          31433,
+          31683,
+          32155,
+          34201,
+          34813,
+          35743,
+          35878,
+          35901,
+          37389,
+          38779,
+          38895,
+          39050,
+          41096,
+          41210,
+          42250,
+          42794,
+          43044,
+          43578,
+          44430,
+          44605,
+          44836,
+          47150,
+          48588,
+          49657,
+          50884,
+          51048,
+          51336,
+          51463,
+          54127,
+          55802,
+          56818,
+          56910,
+          58109,
+          58814,
+          59028,
+          59281,
+          59915,
+          60203,
+          61976,
+          62237,
+          62464,
+          63888,
+          64140,
+          65176,
+          6935,
+          7120,
+          20830,
+          34501,
+          37078,
+          38601,
+          43131,
+          61897,
+          61973
+        ],
+        "weaponSet1": [
+          3365,
+          5704,
+          9275,
+          9472,
+          16680,
+          19337,
+          22532,
+          30082,
+          33848,
+          33887,
+          43423,
+          47677,
+          48137,
+          53683,
+          56818,
+          59289,
+          62166
+        ],
+        "weaponSet2": [
+          244,
+          5802,
+          9020,
+          18049,
+          19442,
+          24922,
+          25170,
+          30820,
+          37644,
+          37767,
+          46874,
+          47374,
+          52354,
+          52576,
+          62510,
+          63731,
+          64550
+        ],
+        "attributeNodes": [
+          2847,
+          7526,
+          11825,
+          14340,
+          16484,
+          17702,
+          18923,
+          20952,
+          24922,
+          26786,
+          27500,
+          34201,
+          35901,
+          42250,
+          43044,
+          49657,
+          51048,
+          55802,
+          58109,
+          58814,
+          61976,
+          63888
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 1,
+          "int": 2
+        },
+        "attributes": {
+          "str": 40,
+          "dex": 10,
+          "int": 70
+        },
+        "gems": [
+          {
+            "skill": "Crossbow Shot",
+            "supports": [
+              "Cold Attunement",
+              "Ice Bite I",
+              "Deep Freeze"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Oil Grenade",
+            "supports": [
+              "Potent Exposure",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Freezing Mark",
+            "supports": [
+              "Prolonged Duration II",
+              "Eternal Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Cold Attunement",
+              "Elemental Armament II",
+              "Elemental Focus"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Permafrost Bolts",
+            "supports": [
+              "Ice Bite II",
+              "Elemental Armament II",
+              "Cold Attunement",
+              "Projectile Acceleration",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Fragmentation Rounds",
+            "supports": [
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Elemental Focus",
+              "Rageforged II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Blazing Critical",
+              "Compressed Duration II",
+              "Expanse"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shard Scavenger",
+            "supports": [
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Cannonade Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "+20 to Accuracy Rating",
+              "Adds 2 to 5 Physical Damage",
+              "Adds 38 to 59 Cold Damage",
+              "84% increased Physical Damage",
+              "+3 to Level of all Projectile Skills",
+              "5% increased Light Radius",
+              "Grenades have 25% chance to activate a second time"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune",
+              "Soul Core of Topotante"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Dastard Armour",
+            "itemClass": "Body Armours",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+25% to Fire Resistance",
+              "+35% to Cold Resistance",
+              "+30% to Lightning Resistance",
+              "+109 to maximum Life",
+              "+27 to Armour",
+              "+24 to Evasion Rating",
+              "58% increased Armour and Evasion"
+            ],
+            "runes": [
+              "Greater Desert Rune",
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Gladiatoral Helm",
+            "itemClass": "Helmets",
+            "mods": [
+              "+43% of Armour also applies to Elemental Damage",
+              "+25% to Lightning Resistance",
+              "+149 to maximum Life",
+              "+24 to maximum Mana",
+              "Enemies you Mark take 8% increased Damage"
+            ],
+            "runes": [
+              "Lesser Glacial Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Plate Gauntlets",
+            "itemClass": "Gloves",
+            "defence": [
+              "armour",
+              "evasion"
+            ],
+            "mods": [
+              "+8 to Dexterity",
+              "+149 to maximum Life",
+              "Adds 15 to 26 Physical Damage to Attacks",
+              "Adds 24 to 37 Cold damage to Attacks",
+              "Leech 6.9% of Physical Attack Damage as Life",
+              "13% increased Attack Speed"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Elegant Greaves",
+            "itemClass": "Boots",
+            "defence": [
+              "armour"
+            ],
+            "mods": [
+              "+30% to Fire Resistance",
+              "+30% to Lightning Resistance",
+              "+11% to Chaos Resistance",
+              "+69 to maximum Life",
+              "+104 to maximum Mana",
+              "20% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Glacial Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+24 to Strength",
+              "+27 to Dexterity",
+              "+79 to maximum Mana",
+              "Adds 7 to 13 Physical Damage to Attacks",
+              "Adds 1 to 6 Lightning damage to Attacks",
+              "Gain 18 Life per enemy killed"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 8 to 13 Fire damage to Attacks",
+              "+16 to Dexterity",
+              "+10% to Fire Resistance",
+              "+25% to Cold Resistance",
+              "+69 to Evasion Rating"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Pearlescent Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+20 to Strength",
+              "+16 to Dexterity",
+              "+25% to Lightning Resistance",
+              "10% increased maximum Energy Shield",
+              "20% increased Spell Damage",
+              "+42 to Spirit"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Heavy Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "9 Life Regeneration per second",
+              "+138 to Armour",
+              "+20 to Strength",
+              "+174 to maximum Life",
+              "+14 to maximum Mana",
+              "+17% to Fire and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "90% more Recovery if used while on Low Life"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Breath of the Mountains",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Sanguis Heroum",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Emerald",
+            "mods": [
+              "Elemental Damage",
+              "Poison Damage",
+              "Chain From Terrain",
+              "Slow Effect On Self"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sorc-ward-swap",
+        "label": "Sorc Ward Swap",
+        "phase": "mid",
+        "nodes": [
+          1841,
+          2455,
+          2582,
+          2847,
+          3209,
+          3717,
+          3985,
+          4364,
+          5227,
+          5332,
+          5390,
+          7062,
+          7218,
+          8092,
+          8697,
+          9405,
+          9745,
+          11774,
+          11825,
+          12611,
+          13081,
+          14340,
+          16142,
+          16484,
+          17077,
+          17702,
+          17854,
+          17955,
+          18923,
+          19998,
+          20787,
+          20952,
+          23736,
+          24287,
+          24786,
+          24922,
+          25700,
+          26068,
+          26786,
+          27500,
+          27705,
+          27853,
+          28044,
+          28061,
+          28835,
+          29285,
+          30657,
+          30905,
+          31433,
+          31683,
+          32155,
+          34015,
+          34201,
+          34813,
+          35878,
+          35901,
+          37220,
+          37389,
+          38463,
+          38779,
+          38895,
+          41096,
+          41210,
+          42250,
+          42794,
+          43578,
+          44430,
+          44605,
+          44776,
+          44836,
+          46402,
+          47150,
+          48116,
+          48588,
+          48773,
+          49657,
+          50342,
+          50884,
+          51048,
+          51463,
+          51707,
+          54127,
+          54984,
+          55802,
+          56847,
+          56910,
+          58109,
+          58513,
+          58814,
+          59028,
+          59720,
+          59915,
+          60203,
+          62464,
+          63888,
+          64140,
+          64990,
+          65091,
+          6935,
+          7120,
+          20830,
+          34501,
+          37078,
+          38601,
+          43131,
+          61897,
+          61973
+        ],
+        "weaponSet1": [
+          3365,
+          3431,
+          3652,
+          5305,
+          9472,
+          14045,
+          16680,
+          17417,
+          22532,
+          24287,
+          27853,
+          30082,
+          33848,
+          33887,
+          42250,
+          43082,
+          43843,
+          44430,
+          47677,
+          48137,
+          53185,
+          53683,
+          55802,
+          56714,
+          59289,
+          60891,
+          62510,
+          64990,
+          65176
+        ],
+        "weaponSet2": [
+          244,
+          5802,
+          9020,
+          11825,
+          13624,
+          13799,
+          18049,
+          19442,
+          21495,
+          24922,
+          25055,
+          25170,
+          26786,
+          27853,
+          28258,
+          30657,
+          30820,
+          31433,
+          36576,
+          37767,
+          41580,
+          44841,
+          47374,
+          52354,
+          52576,
+          54984,
+          58814,
+          59064,
+          63731,
+          63830,
+          64550
+        ],
+        "attributeNodes": [
+          2582,
+          2847,
+          11825,
+          14340,
+          16484,
+          17702,
+          18923,
+          20952,
+          24287,
+          24786,
+          24922,
+          26786,
+          27500,
+          27705,
+          30657,
+          34015,
+          34201,
+          35901,
+          38463,
+          42250,
+          48116,
+          48773,
+          49657,
+          51048,
+          54984,
+          55802,
+          58109,
+          58814,
+          63888
+        ],
+        "attributePicks": {
+          "str": 10,
+          "dex": 2,
+          "int": 14
+        },
+        "attributes": {
+          "str": 45,
+          "dex": 30,
+          "int": 75
+        },
+        "gems": [
+          {
+            "skill": "Sorcery Ward",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderstorm",
+            "supports": [
+              "Magnified Area II",
+              "Blazing Critical",
+              "Prolonged Duration II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Eternal Rage",
+            "supports": [],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Elemental Armament II",
+              "Freeze",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Freezing Mark",
+            "supports": [
+              "Prolonged Duration II",
+              "Eternal Mark",
+              "Charged Mark",
+              "Lightning Exposure"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shard Scavenger",
+            "supports": [
+              "Prolonged Duration II",
+              "Precision II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Permafrost Bolts",
+            "supports": [
+              "Freeze",
+              "Elemental Armament II",
+              "Projectile Acceleration",
+              "Ice Bite II",
+              "Ricochet II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Focus",
+              "Elemental Armament II",
+              "Execute II",
+              "Cold Attunement"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Fragmentation Rounds",
+            "supports": [
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Elemental Focus",
+              "Rageforged II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Crossbow Shot",
+            "supports": [
+              "Cold Attunement",
+              "Ice Bite I",
+              "Deep Freeze"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Engraved Crossbow",
+            "itemClass": "Crossbows",
+            "mods": [
+              "Gain 10 Life per enemy killed",
+              "Adds 77 to 115 Cold Damage",
+              "155% increased Physical Damage",
+              "Adds 21 to 36 Physical Damage",
+              "+4 to Level of all Projectile Skills",
+              "20% chance to gain Onslaught on Killing Hits with this Weapon"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Slipstrike Vest",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+35% to Lightning Resistance",
+              "+23% to Chaos Resistance",
+              "+176 to Evasion Rating",
+              "+79 to Evasion Rating",
+              "121% increased Evasion Rating",
+              "Gain Deflection Rating equal to 20% of Evasion Rating"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Heatshiver",
+            "unique": true,
+            "itemClass": "Helmets",
+            "mods": [],
+            "runes": [
+              "Greater Storm Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Polished Bracers",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+33 to Dexterity",
+              "+20% to Cold Resistance",
+              "+35% to Lightning Resistance",
+              "+49 to maximum Life",
+              "+123 to Evasion Rating",
+              "42% increased Evasion Rating",
+              "Adds 1 to 6 Lightning damage to Attacks"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Drakeskin Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "23 Life Regeneration per second",
+              "+33 to Dexterity",
+              "+35% to Cold Resistance",
+              "+49 to maximum Life",
+              "84% increased Evasion Rating",
+              "30% increased Movement Speed"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Amethyst Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "+33 to Dexterity",
+              "+19% to Chaos Resistance",
+              "+119 to maximum Life",
+              "Adds 15 to 26 Physical Damage to Attacks",
+              "22% increased Cold Damage",
+              "+17% to Lightning and Chaos Resistances"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "2 Life Regeneration per second",
+              "+167 to Accuracy Rating",
+              "+35% to Fire Resistance",
+              "+45% to Cold Resistance",
+              "Adds 10 to 17 Physical Damage to Attacks",
+              "Adds 15 to 24 Cold damage to Attacks"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Solar Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+123 to Accuracy Rating",
+              "+27 to Strength",
+              "+40% to Fire Resistance",
+              "+11% to all Elemental Resistances",
+              "44% increased Armour",
+              "+50 to Spirit"
+            ],
+            "anoint": [
+              "Personal Touch"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Long Belt",
+            "itemClass": "Belts",
+            "mods": [
+              "+35% to Fire Resistance",
+              "+40% to Lightning Resistance",
+              "+174 to maximum Life",
+              "+104 to maximum Mana",
+              "+304 to Stun Threshold",
+              "28% increased Flask Life Recovery rate"
+            ]
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "Instant Recovery",
+              "50% reduced Amount Recovered"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Dousing Charm",
+            "itemClass": "Charms",
+            "mods": [
+              "Gains 0.25 Charges per Second",
+              "40% increased Duration"
+            ]
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      }
+    ]
   }
 }

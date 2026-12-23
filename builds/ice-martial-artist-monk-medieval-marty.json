@@ -1879,5 +1879,956 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "shatter-ice-strike",
+        "label": "Shatter + ICE Strike",
+        "phase": "early",
+        "source": {
+          "name": "COC Shattering Explosions",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shattering-explosions-scorpius",
+          "author": "Scorpius"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          517,
+          535,
+          722,
+          1420,
+          2113,
+          2732,
+          3215,
+          3640,
+          4157,
+          4346,
+          4519,
+          4536,
+          5257,
+          5703,
+          6891,
+          7054,
+          8569,
+          9642,
+          10364,
+          11598,
+          11604,
+          11672,
+          12249,
+          12761,
+          13724,
+          14262,
+          14267,
+          14446,
+          14539,
+          15343,
+          15775,
+          16367,
+          16705,
+          16790,
+          17088,
+          17101,
+          17367,
+          17724,
+          17973,
+          19156,
+          20024,
+          20677,
+          21336,
+          21945,
+          21984,
+          22691,
+          25362,
+          26034,
+          26556,
+          26572,
+          29959,
+          30808,
+          31765,
+          31950,
+          32763,
+          34168,
+          34324,
+          34621,
+          37250,
+          37514,
+          37691,
+          38338,
+          38342,
+          38541,
+          38728,
+          39037,
+          42078,
+          42750,
+          42805,
+          42857,
+          44223,
+          44516,
+          44776,
+          47009,
+          47177,
+          47514,
+          47976,
+          48030,
+          48773,
+          49220,
+          49356,
+          51707,
+          51741,
+          53941,
+          55088,
+          55507,
+          56045,
+          56265,
+          56349,
+          56453,
+          56838,
+          57821,
+          58329,
+          58692,
+          59538,
+          59657,
+          60239,
+          61196,
+          61403,
+          61601,
+          61718,
+          61834,
+          62436,
+          62841,
+          62984,
+          65393,
+          11495,
+          17356,
+          19370,
+          20437,
+          34081,
+          39552,
+          39595,
+          52295,
+          57449
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          8569,
+          11604,
+          11672,
+          14262,
+          14267,
+          14446,
+          15775,
+          16705,
+          17088,
+          30808,
+          31765,
+          31950,
+          39037,
+          47177,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          58329,
+          59538,
+          61196,
+          61403
+        ],
+        "attributePicks": {
+          "str": 1,
+          "dex": 13,
+          "int": 4
+        },
+        "attributes": {
+          "str": 65,
+          "dex": 85,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Ice Strike",
+            "supports": [
+              "Rapid Attacks II",
+              "Elemental Armament II",
+              "Rage III",
+              "Crescendo II",
+              "Close Combat II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Shattering Palm",
+            "supports": [
+              "Vorana's Siege",
+              "Rakiata's Flow",
+              "Ancestral Call II",
+              "Elemental Armament II",
+              "Culmination II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Prolonged Duration II",
+              "Innervate",
+              "Thrill of the Kill II",
+              "Blazing Critical",
+              "Culling Strike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Resonance",
+            "supports": [
+              "Magnified Area II",
+              "Cooldown Recovery II",
+              "Freeze",
+              "Cold Exposure",
+              "Mana Leech"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Focus",
+            "supports": [
+              "Cooldown Recovery II",
+              "Magnified Area II",
+              "Living Lightning II",
+              "Culmination II",
+              "Ailith's Chimes"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Midnight Zenith",
+            "supports": [
+              "Magnified Area II",
+              "Overabundance II",
+              "Elemental Focus",
+              "Embitter",
+              "Morrigan's Insight"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Tempest Bell",
+            "supports": [
+              "Elemental Armament II",
+              "Ancestral Call II",
+              "Close Combat II",
+              "Elemental Focus",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hand of Chayula",
+            "supports": [
+              "Freezing Mark",
+              "Elemental Weakness",
+              "Heightened Curse",
+              "Mark of Siphoning II",
+              "Charged Mark"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Armour Break III",
+              "Armour Explosion",
+              "Uruk's Smelting"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Maim",
+              "Clarity I",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Concentrated Area",
+              "Close Combat II",
+              "Esh's Prowess"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sinister Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "167% increased Physical Damage",
+              "Adds 13 to 298 Lightning Damage",
+              "106% increased Elemental Damage with Attacks",
+              "+3 to Level of all Melee Skills",
+              "Gain 37 Mana per enemy killed",
+              "+2.43% to Critical Hit Chance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+137 to Evasion Rating",
+              "+42 to maximum Energy Shield",
+              "146% increased Evasion and Energy Shield",
+              "+44 to maximum Life",
+              "26% increased Energy Shield Recharge Rate",
+              "+13% to Lightning and Chaos Resistances",
+              "{crafted}+33% to Cold Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune",
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Ancestral Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+73 to maximum Energy Shield",
+              "89% increased Energy Shield",
+              "+25% to Fire Resistance",
+              "+44% to Lightning Resistance",
+              "16% increased Rarity of Items found",
+              "{crafted}16% increased Rarity of Items found"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Fists of Stone",
+            "itemClass": "Gloves",
+            "mods": [
+              "24% more Attack damage while on Low Mana",
+              "+1 to Level of all Melee Skills",
+              "+10% to Quality of all Skills",
+              "+2.44% to Critical Hit Chance",
+              "Enemies you kill have a 31% chance to explode, dealing a tenth of their maximum Life as Physical damage",
+              "Enemies you kill have a 16% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
+              "15% increased Attack Speed if you haven't been Hit Recently"
+            ],
+            "runes": [
+              "Katla's Gloom"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Dragonscale Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "30% increased Movement Speed",
+              "+134 to Evasion Rating",
+              "97% increased Evasion Rating",
+              "+37% to Cold Resistance",
+              "Gain Deflection Rating equal to 17% of Evasion Rating",
+              "+17% to Cold and Chaos Resistances"
+            ],
+            "runes": [
+              "Greater Desert Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Breach Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 15 to 25 Physical Damage to Attacks",
+              "Adds 16 to 26 Fire damage to Attacks",
+              "+31 to Intelligence",
+              "+34% to Fire Resistance",
+              "+29% to Lightning Resistance",
+              "Adds 1 to 25 Lightning damage to Attacks"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Ruby Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 18 to 30 Physical Damage to Attacks",
+              "Adds 18 to 29 Fire damage to Attacks",
+              "+159 to maximum Mana",
+              "+30 to Strength",
+              "+16% to all Elemental Resistances",
+              "11% increased Rarity of Items found"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Eventide Petals",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Overwhelming Strike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Shavronne's Satchel",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "59% increased Amount Recovered",
+              "56% increased Charges gained"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Radius Large Size",
+              "Radius Critical Chance",
+              "Radius Notable Effect New"
+            ]
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Controlled Metamorphosis",
+            "unique": true,
+            "mods": []
+          }
+        ]
+      },
+      {
+        "id": "shatter-coc",
+        "label": "Shatter + COC",
+        "phase": "late",
+        "source": {
+          "name": "COC Shattering Explosions",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shattering-explosions-scorpius",
+          "author": "Scorpius"
+        },
+        "note": "Umstieg: Dieser Build hat kein eigenes Ziel für diese Phase, die Vorlage kommt aus einem anderen Guide.",
+        "nodes": [
+          535,
+          722,
+          1420,
+          2113,
+          2582,
+          3336,
+          3640,
+          4157,
+          4536,
+          6891,
+          7054,
+          10364,
+          11598,
+          11604,
+          12249,
+          12761,
+          14262,
+          14267,
+          14446,
+          14539,
+          15343,
+          15775,
+          15975,
+          16705,
+          17088,
+          17101,
+          17367,
+          17724,
+          19156,
+          20024,
+          20677,
+          21336,
+          21945,
+          21984,
+          25362,
+          26034,
+          26556,
+          26572,
+          27705,
+          28044,
+          28835,
+          28859,
+          29959,
+          30615,
+          30808,
+          31765,
+          32683,
+          32763,
+          34168,
+          34316,
+          34324,
+          34621,
+          36231,
+          37250,
+          37514,
+          38342,
+          38541,
+          38728,
+          40068,
+          41753,
+          42078,
+          42805,
+          42857,
+          44223,
+          44516,
+          44776,
+          45382,
+          46171,
+          47009,
+          47514,
+          47976,
+          48198,
+          48773,
+          49220,
+          49356,
+          51707,
+          51741,
+          53265,
+          53941,
+          55088,
+          56045,
+          56265,
+          56334,
+          56349,
+          56838,
+          56847,
+          57821,
+          58692,
+          59538,
+          59657,
+          59694,
+          60239,
+          61196,
+          61403,
+          61421,
+          61601,
+          61632,
+          61718,
+          61834,
+          62841,
+          62984,
+          64700,
+          65204,
+          11495,
+          17356,
+          19370,
+          20437,
+          34081,
+          39552,
+          39595,
+          52295,
+          57449
+        ],
+        "weaponSet1": [],
+        "weaponSet2": [],
+        "attributeNodes": [
+          722,
+          2582,
+          11604,
+          14262,
+          14267,
+          14446,
+          15775,
+          16705,
+          17088,
+          27705,
+          30808,
+          31765,
+          47976,
+          48773,
+          51741,
+          56045,
+          57821,
+          59538,
+          61196,
+          61403
+        ],
+        "attributePicks": {
+          "str": 1,
+          "dex": 13,
+          "int": 4
+        },
+        "attributes": {
+          "str": 50,
+          "dex": 50,
+          "int": 100
+        },
+        "gems": [
+          {
+            "skill": "Shattering Palm",
+            "supports": [
+              "Vorana's Siege",
+              "Rakiata's Flow",
+              "Ancestral Call II",
+              "Elemental Armament II",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Charged Staff",
+            "supports": [
+              "Prolonged Duration II",
+              "Innervate",
+              "Elemental Armament II",
+              "Blazing Critical",
+              "Bhatair's Vengeance"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Resonance",
+            "supports": [
+              "Cooldown Recovery II",
+              "Pinpoint Critical",
+              "Blindside",
+              "Concentrated Area",
+              "Embitter"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Hollow Focus",
+            "supports": [
+              "Cooldown Recovery II",
+              "Living Lightning II",
+              "Culmination II",
+              "Ailith's Chimes",
+              "Charge Profusion II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Midnight Zenith",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Focus",
+              "Execute II",
+              "Crystalline Shards",
+              "Breachlord's Rift"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Cast on Critical",
+            "supports": [
+              "Frost Wall",
+              "Boundless Energy II",
+              "Spell Cascade",
+              "Ahn's Citadel",
+              "Kaom's Madness"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Ice",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Armament II",
+              "Elemental Focus",
+              "Cold Mastery",
+              "Pinpoint Critical"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Thunder",
+            "supports": [
+              "Magnified Area II",
+              "Elemental Focus",
+              "Elemental Armament II",
+              "Living Lightning II"
+            ],
+            "weaponSet": "both",
+            "note": "Der Guide nennt auch Blind II (in den Gem-Daten unbekannt)."
+          },
+          {
+            "skill": "Mana Remnants",
+            "supports": [
+              "Harmonic Remnants II",
+              "Remnant Potency III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Ghost Dance",
+            "supports": [
+              "Cooldown Recovery II"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Sinister Quarterstaff",
+            "itemClass": "Quarterstaves",
+            "mods": [
+              "+4.83% to Critical Hit Chance",
+              "161% increased Physical Damage",
+              "Adds 122 to 191 Fire Damage",
+              "Adds 111 to 147 Cold Damage",
+              "16% increased Attack Speed",
+              "{crafted}+4 to Level of all Attack Skills",
+              "Sanctified"
+            ],
+            "runes": [
+              "Soul Core of Azcapa",
+              "Soul Core of Azcapa"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Sleek Jacket",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "+154 to Evasion Rating",
+              "+45 to maximum Energy Shield",
+              "+50 to Spirit",
+              "+40% to Fire Resistance",
+              "+33% to Lightning Resistance",
+              "26% increased Energy Shield Recharge Rate",
+              "97% increased Evasion and Energy Shield"
+            ],
+            "runes": [
+              "Perfect Iron Rune",
+              "Perfect Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Kamasan Tiara",
+            "itemClass": "Helmets",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "+52 to maximum Energy Shield",
+              "21% increased Energy Shield",
+              "+20 to maximum Life",
+              "+22 to Intelligence",
+              "+36% to Fire Resistance",
+              "+40% to Cold Resistance",
+              "90% increased Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "Fists of Stone",
+            "itemClass": "Gloves",
+            "mods": [
+              "Attacks Gain 20% of Damage as Extra Physical Damage",
+              "+1 to Level of all Melee Skills",
+              "+11% to Quality of all Skills",
+              "22% chance to gain Onslaught for 4 seconds on Hit",
+              "+2.46% to Critical Hit Chance",
+              "Enemies you kill have a 22% chance to explode, dealing a tenth of their maximum Life as Physical damage",
+              "6% of Damage Taken Recouped as Life, Mana and Energy Shield"
+            ],
+            "runes": [
+              "Katla's Gloom"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Luxurious Slippers",
+            "itemClass": "Boots",
+            "defence": [
+              "energyShield"
+            ],
+            "mods": [
+              "35% increased Movement Speed",
+              "100% increased Energy Shield",
+              "+25 to Intelligence",
+              "+28% to Cold Resistance",
+              "+42% to Lightning Resistance",
+              "+54 to maximum Energy Shield"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Gold Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 18 to 32 Physical Damage to Attacks",
+              "Adds 28 to 40 Fire damage to Attacks",
+              "Adds 28 to 43 Cold damage to Attacks",
+              "+44% to Fire Resistance",
+              "+36% to Cold Resistance",
+              "+34% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Kalandra's Touch",
+            "unique": true,
+            "itemClass": "Rings",
+            "mods": []
+          },
+          {
+            "place": "amulet",
+            "name": "Eventide Petals",
+            "unique": true,
+            "itemClass": "Amulets",
+            "mods": [],
+            "anoint": [
+              "Overwhelming Strike"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Shavronne's Satchel",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Ultimate Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": [
+              "30% of Recovery applied Instantly",
+              "19% reduced Charges per use"
+            ]
+          },
+          {
+            "place": "manaFlask",
+            "name": "Lavianga's Spirits",
+            "unique": true,
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Nascent Hope",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "The Fall of the Axe",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Beira's Anguish",
+            "unique": true,
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": [
+          {
+            "name": "Controlled Metamorphosis",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Heart of the Well",
+            "unique": true,
+            "mods": []
+          },
+          {
+            "name": "Time Lost Sapphire",
+            "mods": [
+              "Radius Large Size",
+              "Radius Critical Chance",
+              "Radius Notable Effect New"
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

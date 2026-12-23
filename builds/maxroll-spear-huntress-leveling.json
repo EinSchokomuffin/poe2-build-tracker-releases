@@ -2138,5 +2138,481 @@
         "action": "für Identifizieren/Portale aufheben"
       }
     ]
+  },
+  "endgame": {
+    "targets": [
+      {
+        "id": "bleed-huntress-leveling-endgame-gear-example",
+        "label": "Bleed Huntress Leveling: Endgame Gear Example",
+        "phase": "early",
+        "nodes": [
+          55,
+          331,
+          544,
+          1773,
+          2334,
+          2582,
+          3209,
+          3431,
+          4378,
+          5305,
+          6330,
+          8510,
+          9085,
+          9227,
+          9240,
+          9532,
+          11774,
+          11825,
+          11882,
+          12329,
+          13030,
+          13783,
+          13895,
+          14418,
+          14539,
+          15207,
+          16602,
+          16871,
+          17523,
+          17854,
+          18548,
+          18624,
+          18923,
+          19183,
+          19767,
+          19808,
+          21225,
+          24240,
+          24287,
+          24525,
+          24786,
+          25055,
+          27500,
+          27705,
+          28050,
+          28835,
+          28992,
+          30657,
+          30695,
+          32891,
+          33342,
+          33391,
+          33838,
+          34015,
+          35223,
+          35234,
+          35660,
+          35901,
+          36298,
+          36576,
+          36677,
+          37242,
+          38728,
+          39570,
+          40918,
+          41263,
+          41580,
+          42032,
+          42103,
+          42460,
+          43082,
+          43088,
+          44776,
+          46182,
+          46882,
+          48116,
+          48773,
+          49661,
+          50673,
+          51213,
+          51707,
+          54031,
+          54984,
+          56270,
+          56330,
+          56651,
+          56847,
+          57517,
+          58397,
+          58513,
+          59368,
+          59720,
+          60034,
+          60505,
+          60735,
+          61104,
+          61112,
+          61976,
+          62427,
+          62464,
+          63086,
+          63888,
+          64747,
+          65059,
+          65091,
+          528,
+          9294,
+          35033,
+          35187,
+          41008,
+          43095,
+          46071,
+          55796
+        ],
+        "weaponSet1": [
+          10265,
+          10576,
+          18910,
+          22817,
+          22962,
+          28268,
+          36630,
+          38369,
+          42714,
+          49473,
+          55724,
+          58644,
+          58848
+        ],
+        "weaponSet2": [
+          13624,
+          21279,
+          23305,
+          28258,
+          31647,
+          35534,
+          36976,
+          44280,
+          44756,
+          44841,
+          51602,
+          59064,
+          63830
+        ],
+        "attributeNodes": [
+          2582,
+          11825,
+          18923,
+          24287,
+          24786,
+          27500,
+          27705,
+          28050,
+          30657,
+          34015,
+          35901,
+          48116,
+          48773,
+          54984,
+          60505,
+          61976,
+          63888
+        ],
+        "attributePicks": {
+          "str": 11,
+          "dex": 3,
+          "int": 1
+        },
+        "attributes": {
+          "str": 0,
+          "dex": 0,
+          "int": 0
+        },
+        "gems": [
+          {
+            "skill": "Rake",
+            "supports": [
+              "Heft",
+              "Pure Brutality",
+              "Close Combat II",
+              "Deep Cuts II",
+              "Open Wound II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Spearfield",
+            "supports": [
+              "Pure Brutality",
+              "Rage III",
+              "Rearm II",
+              "Haemocrystals",
+              "Magnified Area II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Bloodhound's Mark",
+            "supports": [
+              "Mark of Siphoning II",
+              "Compound Fracture",
+              "Charged Mark",
+              "Concentrated Area"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Blood Hunt",
+            "supports": [
+              "Impaling Blade III",
+              "Pure Brutality",
+              "Vampirism",
+              "Impale",
+              "Rapid Attacks II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Herald of Blood",
+            "supports": [
+              "Magnified Area II",
+              "Life Leech III",
+              "Execute II",
+              "Culling Strike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Companion: {0}",
+            "supports": [
+              "Loyalty",
+              "Last Gasp",
+              "Meat Shield II",
+              "Culling Strike II"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Wind Dancer",
+            "supports": [
+              "Magnified Area II",
+              "Life Leech III",
+              "Maim",
+              "Knockback"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Disengage",
+            "supports": [
+              "Holy Descent",
+              "Cooldown Recovery II",
+              "Rage III",
+              "Impaling Blade III"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Thunderous Leap",
+            "supports": [
+              "Knockback",
+              "Holy Descent",
+              "Rage III",
+              "Brambleslam"
+            ],
+            "weaponSet": "both"
+          },
+          {
+            "skill": "Parry",
+            "supports": [
+              "Mobility",
+              "Prolonged Duration II",
+              "Steadfast II",
+              "Blinding Potency",
+              "Rage III"
+            ],
+            "weaponSet": "both"
+          }
+        ],
+        "gear": [
+          {
+            "place": "main1",
+            "name": "Bladed Spear",
+            "itemClass": "Spears",
+            "mods": [
+              "134% increased Physical Damage",
+              "Adds 24 to 42 Physical Damage",
+              "+421 to Accuracy Rating",
+              "+27 to Strength",
+              "22% increased Attack Speed",
+              "+3.8% to Critical Hit Chance"
+            ]
+          },
+          {
+            "place": "off1",
+            "name": "Ornate Buckler",
+            "itemClass": "Bucklers",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "91% increased Evasion Rating",
+              "+170 to maximum Life",
+              "+41% to Cold Resistance",
+              "+38% to Fire Resistance",
+              "+44% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "body",
+            "name": "Swiftstalker Coat",
+            "itemClass": "Body Armours",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "37% increased Evasion Rating",
+              "+38 to maximum Life",
+              "+207 to Evasion Rating",
+              "+224 to maximum Life",
+              "+26% to Cold Resistance",
+              "+22% to Fire Resistance",
+              "+35% to Lightning Resistance"
+            ],
+            "runes": [
+              "Greater Iron Rune"
+            ]
+          },
+          {
+            "place": "helmet",
+            "name": "Trapper Hood",
+            "itemClass": "Helmets",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "+176 to Evasion Rating",
+              "+542 to Accuracy Rating",
+              "+146 to maximum Life",
+              "+26% to Chaos Resistance",
+              "+37% to Cold Resistance",
+              "+34% to Fire Resistance"
+            ],
+            "runes": [
+              "Greater Body Rune"
+            ]
+          },
+          {
+            "place": "gloves",
+            "name": "War Wraps",
+            "itemClass": "Gloves",
+            "defence": [
+              "evasion",
+              "energyShield"
+            ],
+            "mods": [
+              "Adds 14 to 25 Physical Damage to Attacks",
+              "+276 to Accuracy Rating",
+              "+99 to maximum Life",
+              "10% increased Critical Damage Bonus",
+              "+2 to Level of all Melee Skills",
+              "7% increased Attack Speed"
+            ],
+            "runes": [
+              "Wolf Idol",
+              "Wolf Idol"
+            ]
+          },
+          {
+            "place": "boots",
+            "name": "Cavalry Boots",
+            "itemClass": "Boots",
+            "defence": [
+              "evasion"
+            ],
+            "mods": [
+              "42% increased Evasion Rating",
+              "+108 to Stun Threshold",
+              "+149 to maximum Life",
+              "13 Life Regeneration per second",
+              "25% reduced Attribute Requirements",
+              "35% increased Movement Speed",
+              "+28% to Fire Resistance"
+            ]
+          },
+          {
+            "place": "ringLeft",
+            "name": "Sapphire Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 10 to 17 Physical Damage to Attacks",
+              "+19 to Dexterity",
+              "+304 to Accuracy Rating",
+              "+167 to maximum Mana",
+              "Leech 7.9% of Physical Attack Damage as Life",
+              "+40% to Lightning Resistance"
+            ]
+          },
+          {
+            "place": "ringRight",
+            "name": "Prismatic Ring",
+            "itemClass": "Rings",
+            "mods": [
+              "Adds 12 to 21 Physical Damage to Attacks",
+              "+325 to Accuracy Rating",
+              "+62 to maximum Life",
+              "6 Life Regeneration per second",
+              "Leech 5.9% of Physical Attack Damage as Mana",
+              "+26 to Strength"
+            ]
+          },
+          {
+            "place": "amulet",
+            "name": "Jade Amulet",
+            "itemClass": "Amulets",
+            "mods": [
+              "+19 to all Attributes",
+              "+36% to Cold Resistance",
+              "+160 to Accuracy Rating",
+              "+139 to maximum Life",
+              "+80 to maximum Mana",
+              "24% of Damage taken Recouped as Life"
+            ],
+            "anoint": [
+              "Dizzying Sweep"
+            ]
+          },
+          {
+            "place": "belt",
+            "name": "Ryslatha's Coil",
+            "unique": true,
+            "itemClass": "Belts",
+            "mods": []
+          },
+          {
+            "place": "lifeFlask",
+            "name": "Transcendent Life Flask",
+            "itemClass": "Life Flasks",
+            "mods": []
+          },
+          {
+            "place": "manaFlask",
+            "name": "Transcendent Mana Flask",
+            "itemClass": "Mana Flasks",
+            "mods": []
+          },
+          {
+            "place": "charm1",
+            "name": "Stone Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm2",
+            "name": "Thawing Charm",
+            "itemClass": "Charms",
+            "mods": []
+          },
+          {
+            "place": "charm3",
+            "name": "Amethyst Charm",
+            "itemClass": "Charms",
+            "mods": []
+          }
+        ],
+        "jewels": []
+      }
+    ]
   }
 }
